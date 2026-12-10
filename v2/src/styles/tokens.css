@@ -1,0 +1,47 @@
+/* Style B validé (maquettes « B · Jour » et « B · Sombre »). */
+:root {
+  --radius-card: 20px;
+  --radius-field: 16px;
+  --font: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+:root,
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f3f5f9;
+  --surface: #ffffff;
+  --surface-2: #eef2f8;
+  --nav-bg: #ffffff;
+  --border: #e3e7ee;
+  --text: #0f172a;
+  --text-muted: #5b6577;
+  --accent: #1d4ed8;
+  --accent-soft: #e0e8ff;
+  --accent-strong: #1d4ed8;
+  --on-accent: #ffffff;
+  --danger-bg: #fdecef;
+  --danger-text: #b4233c;
+  --warn-bg: #fff1db;
+  --warn-text: #8a4b00;
+  --shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0b1220;
+  --surface: #151e30;
+  --surface-2: #1c2740;
+  --nav-bg: #111a2c;
+  --border: #1f2a40;
+  --text: #e8ecf4;
+  --text-muted: #9aa6bd;
+  --accent: #7fa6ff;
+  --accent-soft: #1e2d52;
+  --accent-strong: #2f5fe0;
+  --on-accent: #ffffff;
+  --danger-bg: #3a1720;
+  --danger-text: #ff9eae;
+  --warn-bg: #3a2a12;
+  --warn-text: #ffc266;
+  --shadow: none;
+}

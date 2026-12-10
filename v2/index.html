@@ -10,7 +10,20 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <meta name="apple-mobile-web-app-title" content="GendKit β" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <title>GendKit bêta</title>
+    <script>
+      // Pose le thème avant le rendu React pour éviter un flash clair/sombre.
+      (function () {
+        var pref = 'auto'
+        try { pref = JSON.parse(localStorage.getItem('gk2-theme')) || 'auto' } catch (e) {}
+        var dark = pref === 'sombre' || (pref === 'auto' && window.matchMedia('(prefers-color-scheme: dark)').matches)
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+        document.querySelector('meta[name=theme-color]').setAttribute('content', dark ? '#0B1220' : '#F3F5F9')
+      })()
+    </script>
   </head>
   <body>
     <div id="root"></div>
