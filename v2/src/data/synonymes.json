@@ -49,7 +49,7 @@
   "surteinte": ["transparence vitre"],
   "surteintee": ["transparence vitre"],
   "pot": ["echappement"],
-  "phare": ["feu", "eclairage"],
+  "phare": ["eclairage", "feu croisement", "feu route"],
   "antibrouillard": ["brouillard"],
   "gilet jaune": ["gilet haute visibilite"],
   "clignotant": ["changement direction", "indicateur direction"],

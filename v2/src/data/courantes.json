@@ -313,6 +313,14 @@
     "cpp-529-7": {
       "label": "Code de procédure pénale, art. 529-7",
       "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033459168"
+    },
+    "route-R412-8": {
+      "label": "Code de la route, art. R412-8",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025111522"
+    },
+    "route-R416-6": {
+      "label": "Code de la route, art. R416-6",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842262"
     }
   },
   "entries": [
@@ -377,7 +385,7 @@
         "source": "route-L224-1"
       },
       "suspension": {
-        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention (autre infraction de la liste en même temps, ou accident corporel), il peut aussi la prononcer dans les 72 h : 6 mois au plus, pouvant être portée à 1 an en cas d'accident corporel ou mortel (art. L224-2 I 4°, 5° et II). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention (autre infraction de la liste en même temps, ou accident corporel), il peut aussi la prononcer dans les 72 h : 6 mois au plus, pouvant être portée à 1 an en cas d'accident corporel ou mortel ; durées portées au double lorsque le conducteur est un professionnel chargé du transport de personnes (art. L224-2 I 4°, 5° et II). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
         "source": "route-R412-6-1"
       },
       "immobilisation": {
@@ -516,7 +524,7 @@
         "source": "route-L224-1"
       },
       "suspension": {
-        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention pour usage simultané du téléphone tenu en main, il peut aussi la prononcer dans les 72 h, 6 mois au plus (art. L224-2 I 5° et II). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention pour usage simultané du téléphone tenu en main, il peut aussi la prononcer dans les 72 h, 6 mois au plus ; durées portées au double lorsque le conducteur est un professionnel chargé du transport de personnes (art. L224-2 I 5° et II). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
         "source": "route-R412-30"
       },
       "immobilisation": {
@@ -552,7 +560,7 @@
         "source": "route-L224-1"
       },
       "suspension": {
-        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention (téléphone tenu en main en même temps ou accident corporel), il peut aussi la prononcer dans les 72 h : 6 mois au plus, pouvant être portée à 1 an en cas d'accident corporel ou mortel (art. L224-2). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention (téléphone tenu en main en même temps ou accident corporel), il peut aussi la prononcer dans les 72 h : 6 mois au plus, pouvant être portée à 1 an en cas d'accident corporel ou mortel ; durées portées au double lorsque le conducteur est un professionnel chargé du transport de personnes (art. L224-2). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
         "source": "route-R415-6"
       },
       "immobilisation": {
@@ -712,7 +720,7 @@
         "source": "route-L224-1"
       },
       "suspension": {
-        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention pour usage simultané du téléphone tenu en main, il peut aussi la prononcer dans les 72 h, 6 mois au plus (art. L224-2 I 5° et II). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention pour usage simultané du téléphone tenu en main, il peut aussi la prononcer dans les 72 h, 6 mois au plus ; durées portées au double lorsque le conducteur est un professionnel chargé du transport de personnes (art. L224-2 I 5° et II). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
         "source": "route-R412-19"
       },
       "immobilisation": {
@@ -886,7 +894,7 @@
         "source": "route-L224-1"
       },
       "suspension": {
-        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention (téléphone tenu en main en même temps ou accident corporel), il peut aussi la prononcer dans les 72 h : 6 mois au plus, pouvant être portée à 1 an en cas d'accident corporel ou mortel (art. L224-2). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention (téléphone tenu en main en même temps ou accident corporel), il peut aussi la prononcer dans les 72 h : 6 mois au plus, pouvant être portée à 1 an en cas d'accident corporel ou mortel ; durées portées au double lorsque le conducteur est un professionnel chargé du transport de personnes (art. L224-2). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
         "source": "route-R415-11"
       },
       "immobilisation": {
@@ -986,7 +994,7 @@
         "source": "route-L224-1"
       },
       "suspension": {
-        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention (téléphone tenu en main en même temps ou accident corporel), il peut aussi la prononcer dans les 72 h : 6 mois au plus, pouvant être portée à 1 an en cas d'accident corporel ou mortel (art. L224-2). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention (téléphone tenu en main en même temps ou accident corporel), il peut aussi la prononcer dans les 72 h : 6 mois au plus, pouvant être portée à 1 an en cas d'accident corporel ou mortel ; durées portées au double lorsque le conducteur est un professionnel chargé du transport de personnes (art. L224-2). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
         "source": "route-R415-7"
       },
       "immobilisation": {
@@ -1293,7 +1301,7 @@
         "source": "route-L224-1"
       },
       "suspension": {
-        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention pour usage simultané du téléphone tenu en main, il peut aussi la prononcer dans les 72 h, 6 mois au plus (art. L224-2 I 5° et II). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention pour usage simultané du téléphone tenu en main, il peut aussi la prononcer dans les 72 h, 6 mois au plus ; durées portées au double lorsque le conducteur est un professionnel chargé du transport de personnes (art. L224-2 I 5° et II). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
         "source": "route-R412-19"
       },
       "immobilisation": {
@@ -1327,7 +1335,7 @@
         "source": "route-L224-1"
       },
       "suspension": {
-        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention pour accident corporel ou mortel, il peut aussi la prononcer dans les 72 h : 6 mois au plus, pouvant être portée à 1 an (art. L224-2 I 4° et II). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention pour accident corporel ou mortel, il peut aussi la prononcer dans les 72 h : 6 mois au plus, pouvant être portée à 1 an ; durées portées au double lorsque le conducteur est un professionnel chargé du transport de personnes (art. L224-2 I 4° et II). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
         "source": "route-R415-5"
       },
       "immobilisation": {
@@ -1558,7 +1566,7 @@
         "source": "route-L224-1"
       },
       "suspension": {
-        "texte": "Pas de suspension judiciaire (art. R412-31). Administrative seulement après une rétention pour usage simultané du téléphone tenu en main : le préfet peut la prononcer dans les 72 h, 6 mois au plus (art. L224-2 I 5° et II).",
+        "texte": "Pas de suspension judiciaire (art. R412-31). Administrative seulement après une rétention pour usage simultané du téléphone tenu en main : le préfet peut la prononcer dans les 72 h, 6 mois au plus ; durées portées au double lorsque le conducteur est un professionnel chargé du transport de personnes (art. L224-2 I 5° et II).",
         "source": "route-R412-31"
       },
       "immobilisation": {
@@ -1593,7 +1601,7 @@
         "source": "route-L224-1"
       },
       "suspension": {
-        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention (téléphone tenu en main en même temps ou accident corporel), il peut aussi la prononcer dans les 72 h : 6 mois au plus, pouvant être portée à 1 an en cas d'accident corporel ou mortel (art. L224-2). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention (téléphone tenu en main en même temps ou accident corporel), il peut aussi la prononcer dans les 72 h : 6 mois au plus, pouvant être portée à 1 an en cas d'accident corporel ou mortel ; durées portées au double lorsque le conducteur est un professionnel chargé du transport de personnes (art. L224-2). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
         "source": "route-R414-6"
       },
       "immobilisation": {
@@ -1664,7 +1672,7 @@
         "source": "route-L224-1"
       },
       "suspension": {
-        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention pour usage simultané du téléphone tenu en main, il peut aussi la prononcer dans les 72 h, 6 mois au plus (art. L224-2 I 5° et II). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention pour usage simultané du téléphone tenu en main, il peut aussi la prononcer dans les 72 h, 6 mois au plus ; durées portées au double lorsque le conducteur est un professionnel chargé du transport de personnes (art. L224-2 I 5° et II). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
         "source": "route-R412-10"
       },
       "immobilisation": {
@@ -1709,7 +1717,7 @@
         "precision": "Pas d'immobilisation : l'art. R412-6-2 ne la prévoit pas (seul l'appareil est saisi) ; la confiscation du véhicule n'est pas encourue (art. L325-1-1) et le cas n'est pas visé par l'art. L325-1-2.",
         "source": "route-R412-6-2"
       },
-      "note": "Contravention de 5e classe : amende forfaitaire prévue par l'art. R48-1 II 7° CPP (200 €, majorée 450 € : art. R49 et R49-7 CPP). Minorée non indiquée : le renvoi de l'art. R49-8-5 CPP (R48-1 II 6°) ne vise plus l'art. R412-6-2. L'appareil est saisi ; sa confiscation est de plein droit en cas de condamnation. Les aides à la conduite ou à la navigation (GPS) ne sont pas visées."
+      "note": "Contravention de 5e classe : amende forfaitaire prévue par l'art. R48-1 II 7° CPP (200 €, majorée 450 € : art. R49 et R49-7 CPP). Minorée non confirmée : l'art. R49-8-5 CPP renvoie au II 6° de l'art. R48-1, qui ne cite pas l'art. R412-6-2 (cité au II 7°). L'appareil est saisi ; sa confiscation est de plein droit en cas de condamnation. Les aides à la conduite ou à la navigation (GPS) ne sont pas visées."
     },
     {
       "natinf": "11052",
@@ -1815,14 +1823,50 @@
       }
     },
     {
-      "natinf": "28649",
-      "titre": "Bande d'arrêt d'urgence : ligne franchie sans nécessité",
+      "natinf": "6292",
+      "titre": "Circulation sur la bande d'arrêt d'urgence (BAU)",
       "theme": "signalisation",
       "rang": 46,
       "motsCles": [
         "bau",
+        "rouler sur la bau",
         "bande d arret d urgence",
-        "rouler sur la bau"
+        "doubler par la bau"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1 (l'art. R412-8 n'est pas dans la liste de l'art. R224-19-1).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
+        "source": "route-R412-8"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R412-8 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R412-8"
+      },
+      "note": "Franchir ou chevaucher sans nécessité absolue la ligne qui délimite la bande d'arrêt d'urgence : NATINF 28649 (art. R412-22)."
+    },
+    {
+      "natinf": "28649",
+      "titre": "Bande d'arrêt d'urgence : ligne franchie sans nécessité",
+      "theme": "signalisation",
+      "rang": 47,
+      "motsCles": [
+        "bau",
+        "bande d arret d urgence",
+        "ligne de la bau"
       ],
       "amende": {
         "type": "AF",
@@ -1837,7 +1881,7 @@
         "source": "route-L224-1"
       },
       "suspension": {
-        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention pour usage simultané du téléphone tenu en main, il peut aussi la prononcer dans les 72 h, 6 mois au plus (art. L224-2 I 5° et II). Judiciaire : 3 ans au plus (peine complémentaire).",
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention pour usage simultané du téléphone tenu en main, il peut aussi la prononcer dans les 72 h, 6 mois au plus ; durées portées au double lorsque le conducteur est un professionnel chargé du transport de personnes (art. L224-2 I 5° et II). Judiciaire : 3 ans au plus (peine complémentaire).",
         "source": "route-R412-22"
       },
       "immobilisation": {
@@ -1853,7 +1897,7 @@
       "natinf": "8544",
       "titre": "Récidive d'alcool au volant (0,8 g/l ou plus)",
       "theme": "alcool-stup",
-      "rang": 47,
+      "rang": 48,
       "motsCles": [
         "recidive alcool"
       ],
@@ -1883,7 +1927,7 @@
       "natinf": "6091",
       "titre": "Refus de priorité à l'entrée d'un rond-point",
       "theme": "signalisation",
-      "rang": 48,
+      "rang": 49,
       "motsCles": [
         "rond point",
         "giratoire",
@@ -1902,7 +1946,7 @@
         "source": "route-L224-1"
       },
       "suspension": {
-        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention pour accident corporel ou mortel, il peut aussi la prononcer dans les 72 h : 6 mois au plus, pouvant être portée à 1 an (art. L224-2 I 4° et II). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention pour accident corporel ou mortel, il peut aussi la prononcer dans les 72 h : 6 mois au plus, pouvant être portée à 1 an ; durées portées au double lorsque le conducteur est un professionnel chargé du transport de personnes (art. L224-2 I 4° et II). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
         "source": "route-R415-10"
       },
       "immobilisation": {
@@ -1917,7 +1961,7 @@
       "natinf": "24090",
       "titre": "Circulation dans un couloir de bus",
       "theme": "signalisation",
-      "rang": 49,
+      "rang": 50,
       "motsCles": [
         "couloir de bus",
         "voie de bus",
@@ -1951,7 +1995,7 @@
       "natinf": "28031",
       "titre": "Refus de priorité à un piéton qui veut traverser",
       "theme": "signalisation",
-      "rang": 50,
+      "rang": 51,
       "motsCles": [
         "pieton qui attend",
         "intention de traverser"
@@ -1969,7 +2013,7 @@
         "source": "route-L224-1"
       },
       "suspension": {
-        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention (téléphone tenu en main en même temps ou accident corporel), il peut aussi la prononcer dans les 72 h : 6 mois au plus, pouvant être portée à 1 an en cas d'accident corporel ou mortel (art. L224-2). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention (téléphone tenu en main en même temps ou accident corporel), il peut aussi la prononcer dans les 72 h : 6 mois au plus, pouvant être portée à 1 an en cas d'accident corporel ou mortel ; durées portées au double lorsque le conducteur est un professionnel chargé du transport de personnes (art. L224-2). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
         "source": "route-R415-11"
       },
       "immobilisation": {
@@ -1984,7 +2028,7 @@
       "natinf": "40246",
       "titre": "Conduite en ayant manifestement consommé des stupéfiants",
       "theme": "alcool-stup",
-      "rang": 51,
+      "rang": 52,
       "motsCles": [
         "stup manifeste",
         "defonce au volant"
@@ -2015,7 +2059,7 @@
       "natinf": "11057",
       "titre": "Dépassement sans visibilité (virage, sommet de côte)",
       "theme": "signalisation",
-      "rang": 52,
+      "rang": 53,
       "motsCles": [
         "depassement dangereux",
         "doubler dans un virage",
@@ -2034,7 +2078,7 @@
         "source": "route-L224-1"
       },
       "suspension": {
-        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention (téléphone tenu en main en même temps ou accident corporel), il peut aussi la prononcer dans les 72 h : 6 mois au plus, pouvant être portée à 1 an en cas d'accident corporel ou mortel (art. L224-2). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention (téléphone tenu en main en même temps ou accident corporel), il peut aussi la prononcer dans les 72 h : 6 mois au plus, pouvant être portée à 1 an en cas d'accident corporel ou mortel ; durées portées au double lorsque le conducteur est un professionnel chargé du transport de personnes (art. L224-2). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
         "source": "route-R414-11"
       },
       "immobilisation": {
@@ -2049,7 +2093,7 @@
       "natinf": "10097",
       "titre": "Dépassement malgré un panneau d'interdiction",
       "theme": "signalisation",
-      "rang": 53,
+      "rang": 54,
       "motsCles": [
         "interdiction de depasser",
         "panneau interdiction de doubler"
@@ -2067,7 +2111,7 @@
         "source": "route-L224-1"
       },
       "suspension": {
-        "texte": "Pas de suspension judiciaire (art. R414-14). Administrative seulement après une rétention pour accident corporel ou mortel : le préfet peut la prononcer dans les 72 h, 6 mois au plus, pouvant être portée à 1 an (art. L224-2 I 4° et II).",
+        "texte": "Pas de suspension judiciaire (art. R414-14). Administrative seulement après une rétention pour accident corporel ou mortel : le préfet peut la prononcer dans les 72 h, 6 mois au plus, pouvant être portée à 1 an ; durées portées au double lorsque le conducteur est un professionnel chargé du transport de personnes (art. L224-2 I 4° et II).",
         "source": "route-R414-14"
       },
       "immobilisation": {
@@ -2082,7 +2126,7 @@
       "natinf": "29256",
       "titre": "Récidive de conduite après usage de stupéfiants",
       "theme": "alcool-stup",
-      "rang": 54,
+      "rang": 55,
       "motsCles": [
         "recidive stup"
       ],
@@ -2112,7 +2156,7 @@
       "natinf": "6093",
       "titre": "Circulation à gauche sur une route à double sens",
       "theme": "signalisation",
-      "rang": 55,
+      "rang": 56,
       "motsCles": [
         "rouler a gauche",
         "circulation a gauche"
@@ -2130,7 +2174,7 @@
         "source": "route-L224-1"
       },
       "suspension": {
-        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention pour usage simultané du téléphone tenu en main, il peut aussi la prononcer dans les 72 h, 6 mois au plus (art. L224-2 I 5° et II). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention pour usage simultané du téléphone tenu en main, il peut aussi la prononcer dans les 72 h, 6 mois au plus ; durées portées au double lorsque le conducteur est un professionnel chargé du transport de personnes (art. L224-2 I 5° et II). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
         "source": "route-R412-9"
       },
       "immobilisation": {
@@ -2146,7 +2190,7 @@
       "natinf": "10093",
       "titre": "Intersection bloquée (engagé sans pouvoir dégager)",
       "theme": "signalisation",
-      "rang": 56,
+      "rang": 57,
       "motsCles": [
         "bloquer le carrefour",
         "carrefour bloque",
@@ -2165,7 +2209,7 @@
         "source": "route-L224-1"
       },
       "suspension": {
-        "texte": "Pas de suspension judiciaire (art. R415-2). Administrative seulement après une rétention pour accident corporel ou mortel : le préfet peut la prononcer dans les 72 h, 6 mois au plus, pouvant être portée à 1 an (art. L224-2 I 4° et II).",
+        "texte": "Pas de suspension judiciaire (art. R415-2). Administrative seulement après une rétention pour accident corporel ou mortel : le préfet peut la prononcer dans les 72 h, 6 mois au plus, pouvant être portée à 1 an ; durées portées au double lorsque le conducteur est un professionnel chargé du transport de personnes (art. L224-2 I 4° et II).",
         "source": "route-R415-2"
       },
       "immobilisation": {
@@ -2181,7 +2225,7 @@
       "natinf": "11077",
       "titre": "Refus de priorité à un véhicule prioritaire (sirène)",
       "theme": "signalisation",
-      "rang": 57,
+      "rang": 58,
       "motsCles": [
         "vehicule prioritaire",
         "gyrophare",
@@ -2203,7 +2247,7 @@
         "source": "route-L224-1"
       },
       "suspension": {
-        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention pour accident corporel ou mortel, il peut aussi la prononcer dans les 72 h : 6 mois au plus, pouvant être portée à 1 an (art. L224-2 I 4° et II). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention pour accident corporel ou mortel, il peut aussi la prononcer dans les 72 h : 6 mois au plus, pouvant être portée à 1 an ; durées portées au double lorsque le conducteur est un professionnel chargé du transport de personnes (art. L224-2 I 4° et II). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
         "source": "route-R415-12"
       },
       "immobilisation": {
@@ -2218,7 +2262,7 @@
       "natinf": "7557",
       "titre": "Usage d'un détecteur de radars",
       "theme": "vitesse",
-      "rang": 58,
+      "rang": 59,
       "motsCles": [
         "detecteur de radar",
         "anti radar"
@@ -2252,7 +2296,7 @@
       "natinf": "22037",
       "titre": "Récidive de grand excès de vitesse (50 km/h ou plus)",
       "theme": "vitesse",
-      "rang": 59,
+      "rang": 60,
       "motsCles": [
         "recidive grand exces"
       ],
@@ -2285,7 +2329,7 @@
       "natinf": "26987",
       "titre": "Absence de gilet jaune dans le véhicule",
       "theme": "telephone-equipements",
-      "rang": 60,
+      "rang": 61,
       "motsCles": [
         "gilet jaune",
         "gilet haute visibilite"
@@ -2319,7 +2363,7 @@
       "natinf": "26986",
       "titre": "Absence de triangle de présignalisation",
       "theme": "telephone-equipements",
-      "rang": 61,
+      "rang": 62,
       "motsCles": [
         "triangle",
         "triangle de signalisation"
@@ -2350,10 +2394,47 @@
       "note": "Non exigé des deux ou trois-roues à moteur et quadricycles à moteur non carrossés (art. R416-19 III)."
     },
     {
+      "natinf": "6114",
+      "titre": "Feux de route maintenus en croisant un véhicule",
+      "theme": "telephone-equipements",
+      "rang": 63,
+      "motsCles": [
+        "pleins phares",
+        "feux de route",
+        "eblouissement",
+        "eblouir",
+        "appels de phares"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R416-6).",
+        "source": "route-R416-6"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R416-6 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R416-6"
+      },
+      "note": "Feux de croisement obligatoires, à la place des feux de route, au moment de croiser un autre véhicule ; le changement doit se faire suffisamment à l'avance (art. R416-6 II 1° et III). Suivre à faible distance en feux de route : NATINF 22897."
+    },
+    {
       "natinf": "22890",
       "titre": "Feux de brouillard allumés sans raison",
       "theme": "telephone-equipements",
-      "rang": 62,
+      "rang": 64,
       "motsCles": [
         "antibrouillard",
         "feu de brouillard",
@@ -2388,7 +2469,7 @@
       "natinf": "6090",
       "titre": "Conducteur gêné pour conduire (passagers, objets)",
       "theme": "telephone-equipements",
-      "rang": 63,
+      "rang": 65,
       "motsCles": [
         "champ de vision",
         "objet genant",
@@ -2424,7 +2505,7 @@
       "natinf": "40248",
       "titre": "Ivresse manifeste et stupéfiants manifestes au volant",
       "theme": "alcool-stup",
-      "rang": 64,
+      "rang": 66,
       "motsCles": [
         "ivresse et stup"
       ],
@@ -2454,7 +2535,7 @@
       "natinf": "9009",
       "titre": "Récidive de conduite en état d'ivresse manifeste",
       "theme": "alcool-stup",
-      "rang": 65,
+      "rang": 67,
       "motsCles": [
         "recidive ivresse"
       ],
@@ -2484,7 +2565,7 @@
       "natinf": "22909",
       "titre": "Détecteur de radars dans le véhicule (détention)",
       "theme": "vitesse",
-      "rang": 66,
+      "rang": 68,
       "motsCles": [
         "detecteur de radar",
         "transport detecteur"
@@ -2518,7 +2599,7 @@
       "natinf": "6212",
       "titre": "Demi-tour ou marche arrière sur autoroute",
       "theme": "signalisation",
-      "rang": 67,
+      "rang": 69,
       "motsCles": [
         "demi tour autoroute",
         "marche arriere autoroute"
@@ -2551,7 +2632,7 @@
       "natinf": "25434",
       "titre": "Alcool au volant d'un bus ou d'un car (0,2 g/l ou plus)",
       "theme": "alcool-stup",
-      "rang": 68,
+      "rang": 70,
       "motsCles": [
         "transport en commun",
         "chauffeur de bus",
@@ -2585,7 +2666,7 @@
       "natinf": "6289",
       "titre": "Vitesse anormalement réduite (gêne la circulation)",
       "theme": "vitesse",
-      "rang": 69,
+      "rang": 71,
       "motsCles": [
         "trop lent",
         "voie de gauche"
