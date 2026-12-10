@@ -15,7 +15,6 @@
             "Circulation sur les routes limitées à 50 km/h ou moins",
             "Conducteur âgé d’au moins 14 ans",
             "Bridage à 25 km/h",
-            "Port obligatoire du casque pour les mineurs",
             "Port d’un GHV de nuit ou lorsque la visibilité n’est pas suffisante",
             "Feux avant et arrière, avertisseur sonore, dispositifs réfléchissants",
             "Assurance responsabilité civile prenant en charge l’EDPM"
@@ -44,7 +43,7 @@
       ],
       "natinf": [
         { "numero": "33350", "classe": 4, "infraction": "Transformation d’un EDPM pour dépasser la limite de 25 km/h" },
-        { "numero": "33352", "classe": 2, "infraction": "Circulation de front sur une chaussée en agglomération" },
+        { "numero": "33352", "classe": 4, "infraction": "Circulation de front sur une chaussée en agglomération" },
         { "numero": "33353", "classe": 4, "infraction": "Circulation hors piste/bande cyclable si elle existe" },
         { "numero": "33354", "classe": 4, "infraction": "Circulation sur une voie interdite à ces véhicules (+ 50 km/h)" },
         { "numero": "33355", "classe": 2, "infraction": "Circulation sur un trottoir (si autorisé), à une allure excédant le pas" },

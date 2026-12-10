@@ -43,6 +43,6 @@ test('fiche : mesures avec précision, y compris quand ce n\'est pas possible', 
   const l = sanctionsFor(tel, c)
   const r = l.find((x) => x.titre === 'Rétention du permis')
   assert.equal(r.texte, 'Non. Possible si autre infraction.')
-  assert.equal(l.find((x) => x.titre === 'Suspension').texte, '3 ans au plus')
+  assert.equal(l.some((x) => x.titre === 'Suspension'), false, 'la suspension relève du préfet ou du juge : pas affichée')
   assert.equal(l.find((x) => x.titre === 'Immobilisation').texte, 'Possible, dont immobilisation provisoire. Mise en fourrière possible.')
 })

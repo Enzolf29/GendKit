@@ -4,6 +4,7 @@
 
 - **Points de permis revérifiés** : les 46 infractions dont les points venaient du référentiel ONISR ont été recoupées une à une avec leur article réprimant en vigueur (décembre 2026) ; toutes concordent.
 - **Conduite en ayant manifestement fait usage de stupéfiants** (NATINF 40246 à 40249) : retrait de 6 points désormais affiché.
+- **Fiche mémo trottinette (EDPM)** : la circulation de front (33352) est une contravention de 4e classe, et non de 2e ; suppression de la mention « casque obligatoire pour les mineurs », que le code ne prévoit pas (le casque n'est exigé que hors agglomération, sur autorisation).
 
 ## 0.11.5 - 2026-12-10
 

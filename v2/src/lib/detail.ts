@@ -37,8 +37,6 @@ export function sanctionsFor(entry: NatinfEntry, courante?: Courante): SanctionL
   if (!courante) return out
   const r = courante.retention
   if (r) out.push({ titre: 'Rétention du permis', texte: withPrecision(r.possible ? 'Possible.' : 'Non.', r.precision), source: src(r.source) })
-  const s = courante.suspension
-  if (s) out.push({ titre: 'Suspension', texte: s.texte, source: src(s.source) })
   const im = courante.immobilisation
   if (im) {
     let t = im.possible ? (im.provisoire ? 'Possible, dont immobilisation provisoire.' : 'Possible.') : 'Non.'

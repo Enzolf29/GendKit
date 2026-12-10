@@ -41,22 +41,21 @@ const out = []
 out.push('# GendKit bêta — relecture des données juridiques (étape 2)', '')
 out.push(`Généré le ${new Date().toISOString().slice(0, 10)} à partir de \`v2/src/data/courantes.json\` (${courantes.entries.length} infractions courantes) et de \`src/data/points-rules.json\`.`)
 out.push('Textes lus : éditions codes.droit.org (données Légifrance) de fin novembre / début décembre 2026. Rien n\'est publié avant ta validation.', '')
-out.push('Comment relire : pour chaque ligne, vérifier l\'amende (minorée / forfaitaire / majorée), les points, la rétention, la suspension et l\'immobilisation. Les questions ouvertes sont regroupées à la fin.', '')
+out.push('Comment relire : pour chaque ligne, vérifier l\'amende (minorée / forfaitaire / majorée), les points, la rétention et l\'immobilisation. Les décisions prises à la relecture sont listées ci-dessous.', '')
 
-out.push('## Questions à trancher', '')
-const QUESTIONS = [
-  'Détecteur de radar (7557, 22909) et écran dans le champ de vision (26963) : amende forfaitaire de 5e classe à 200 € (majorée 450 €). L\'amende minorée de 150 € s\'applique-t-elle ? Le texte de renvoi (R49-8-5 CPP) est ambigu ; la bêta n\'affiche pas de minorée.',
-  'Alcool contraventionnel (13322, 31060, 25434) : la bêta indique « pas de rétention » (L224-1 ne vise que le seuil délictuel). Conforme à ta pratique ?',
-  'Suspension administrative de 1 an (L224-2 II) : le texte cite l\'état alcoolique, les stupéfiants et le refus, pas l\'ivresse manifeste (41, 9009, 40246, 40248). La bêta écrit « 6 mois au plus, pouvant être portés à 1 an notamment en cas d\'état alcoolique… » sans trancher pour l\'ivresse manifeste. Faut-il dire clairement 6 mois ou 1 an ?',
-  'Le plafond de 1 an de L224-8 doit-il être mentionné pour l\'alcool contraventionnel ?',
-  'Conduite malgré suspension (5707) et malgré invalidation (22873) : la bêta dit « immobilisation provisoire non » (L325-1-2 ne vise pas ces cas). Conforme ?',
-  'Casque non attaché en cyclomoteur (12932) : 0 point d\'après le texte réprimant. Conforme ?',
-  'Ivresse publique manifeste (6252) : pas d\'amende forfaitaire (R3353-1 CSP absent de la liste de R48-1 CPP). Une pratique locale existe-t-elle ?',
-  'Fiche mémo EDPM de l\'app actuelle : 33352 (circulation de front) y est en 2e classe alors que la nomenclature le classe en 4e ; et « casque obligatoire pour les mineurs » est faux — R412-43-1 impose le casque seulement hors agglomération sur arrêté. À corriger lors de la refonte des mémos (étape 4).',
-  'Ordre public et rodéos (40250, 40251) : quand une mesure ne s\'applique pas (rétention, immobilisation), la bêta affiche « non renseigné » plutôt que « Non ». Préfères-tu « Non » ?',
-  'Les doutes détaillés des rapports de contenu (sources multiples, rétention désormais obligatoire depuis la loi 2026-798, etc.) restent valables ; ils figurent dans les notes des fiches concernées.',
+out.push('## Décisions de relecture', '')
+const DECISIONS = [
+  "Détecteur de radar (7557, 22909) et écran allumé (26963) : minorée non affichée ; la fiche précise que la procédure est ambiguë et qu'il faut contacter l'OPJ.",
+  "Alcool contraventionnel (13322, 31060, 25434) : pas de rétention. Confirmé.",
+  "Suspension : retirée des fiches. Elle relève du préfet ou du juge ; pour le gendarme, seule compte la rétention.",
+  "Plafond de L224-8 : non mentionné.",
+  "Conduite malgré suspension ou invalidation (5707, 22873) : pas d'immobilisation provisoire. Conservé.",
+  "Casque non attaché en cyclomoteur (12932) : 0 point. Confirmé.",
+  "Ivresse publique manifeste (6252) : contravention de 2e classe (art. R3353-1 du code de la santé publique), pas un délit ; pas d'amende forfaitaire.",
+  "Fiche mémo EDPM de l'app actuelle : 33352 passé en 4e classe, mention « casque obligatoire pour les mineurs » supprimée (0.11.6).",
+  "Mesure sans objet (ordre public, rodéos) : « non renseigné » conservé."
 ]
-QUESTIONS.forEach((q, i) => out.push(`${i + 1}. ${q}`))
+DECISIONS.forEach((q, i) => out.push(`${i + 1}. ${q}`))
 out.push('')
 
 out.push('## Points de permis', '')
@@ -66,11 +65,11 @@ for (const [id, label] of Object.entries(THEMES)) {
   const rows = courantes.entries.filter((e) => e.theme === id).sort((a, b) => a.rang - b.rang)
   if (!rows.length) continue
   out.push(`## ${label} (${rows.length})`, '')
-  out.push('| NATINF | Titre | Classe | Amende | Points | Rétention | Suspension | Immobilisation |')
-  out.push('|---|---|---|---|---|---|---|---|')
+  out.push('| NATINF | Titre | Classe | Amende | Points | Rétention | Immobilisation |')
+  out.push('|---|---|---|---|---|---|---|')
   for (const e of rows) {
     const p = pts.get(e.natinf)
-    out.push(`| ${e.natinf} | ${cell(e.titre)} | ${cell((nature.get(e.natinf) ?? '').replace('Contravention de classe ', 'C'))} | ${cell(amende(e.amende))} | ${p === undefined ? '—' : p} | ${cell(mesure(e.retention))} | ${cell(e.suspension?.texte ?? 'non renseigné')} | ${cell(immo(e.immobilisation))} |`)
+    out.push(`| ${e.natinf} | ${cell(e.titre)} | ${cell((nature.get(e.natinf) ?? '').replace('Contravention de classe ', 'C'))} | ${cell(amende(e.amende))} | ${p === undefined ? '—' : p} | ${cell(mesure(e.retention))} | ${cell(immo(e.immobilisation))} |`)
   }
   out.push('')
 }
