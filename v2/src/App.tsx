@@ -1,16 +1,22 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import BetaNotice from './components/BetaNotice.tsx'
+import FavoriteButton from './components/FavoriteButton.tsx'
 import LocationBar from './components/LocationBar.tsx'
 import TabBar from './components/TabBar.tsx'
 import { IconBack, IconGear } from './components/icons.tsx'
+import { COURANTES, SYNONYMES } from './lib/courantes.ts'
+import { useNatinf } from './lib/natinfData.ts'
 import { parseTab, type TabId } from './lib/navigation.ts'
+import { buildIndex } from './lib/search.ts'
 import { usePersistentState } from './lib/storage.ts'
 import { useTheme } from './lib/theme.ts'
 import CalculsScreen from './screens/CalculsScreen.tsx'
+import InfractionDetail from './screens/InfractionDetail.tsx'
 import InfractionsScreen from './screens/InfractionsScreen.tsx'
 import MemosScreen from './screens/MemosScreen.tsx'
 import PveScreen from './screens/PveScreen.tsx'
 import ReglagesScreen from './screens/ReglagesScreen.tsx'
+import { useV1Import } from './lib/v1Import.ts'
 import './styles/app.css'
 
 const TITLES: Record<TabId, string> = {
@@ -20,8 +26,7 @@ const TITLES: Record<TabId, string> = {
   memos: 'Fiches mémo',
 }
 
-const SCREENS: Record<TabId, () => React.JSX.Element> = {
-  infractions: InfractionsScreen,
+const OTHER_SCREENS: Record<Exclude<TabId, 'infractions'>, () => React.JSX.Element> = {
   pve: PveScreen,
   calculs: CalculsScreen,
   memos: MemosScreen,
@@ -32,47 +37,93 @@ export default function App() {
   const [storedTab, setTab] = usePersistentState<string>('tab', 'infractions')
   const tab = parseTab(storedTab)
   const [reglages, setReglages] = useState(false)
+  const [ouvert, setOuvert] = useState<string | null>(null)
+  const natinf = useNatinf()
+  const index = useMemo(
+    () => (natinf.status === 'ready' ? buildIndex(natinf.entries, COURANTES, SYNONYMES) : null),
+    [natinf.status, natinf.entries],
+  )
+  useV1Import()
 
-  // Le bouton retour du téléphone ferme les réglages au lieu de quitter l'app.
+  // Le bouton retour du téléphone ferme l'écran ouvert (réglages ou fiche) au lieu de quitter l'app.
+  const overlay = reglages || ouvert !== null
   useEffect(() => {
-    if (!reglages) return
-    history.pushState({ reglages: true }, '')
-    const onPop = () => setReglages(false)
+    if (!overlay) return
+    history.pushState({ overlay: true }, '')
+    const onPop = () => {
+      setReglages(false)
+      setOuvert(null)
+    }
     window.addEventListener('popstate', onPop)
     return () => window.removeEventListener('popstate', onPop)
-  }, [reglages])
+  }, [overlay])
+  const closeOverlay = () => history.back()
 
-  const closeReglages = () => history.back()
-  const Screen = SCREENS[tab]
+  const back = (titre: string) => (
+    <header className="screen-header">
+      <button type="button" className="icon-btn" aria-label="Retour" onClick={closeOverlay}>
+        <IconBack />
+      </button>
+      <h1>{titre}</h1>
+    </header>
+  )
 
+  if (reglages) {
+    return (
+      <div className="app">
+        <BetaNotice />
+        <LocationBar />
+        <main className="content">
+          {back('Réglages')}
+          <ReglagesScreen pref={pref} onPref={setPref} />
+        </main>
+      </div>
+    )
+  }
+
+  if (ouvert !== null) {
+    const entry = natinf.byNumero.get(ouvert)
+    return (
+      <div className="app">
+        <BetaNotice />
+        <LocationBar />
+        <main className="content">
+          {back('Infraction')}
+          <InfractionDetail
+            numero={ouvert}
+            entry={entry}
+            favorite={entry && <FavoriteButton entry={entry} />}
+          />
+        </main>
+      </div>
+    )
+  }
+
+  const Other = tab === 'infractions' ? null : OTHER_SCREENS[tab]
   return (
     <div className="app">
       <BetaNotice />
       <LocationBar />
-      {reglages ? (
-        <main className="content">
-          <header className="screen-header">
-            <button type="button" className="icon-btn" aria-label="Retour" onClick={closeReglages}>
-              <IconBack />
-            </button>
-            <h1>Réglages</h1>
-          </header>
-          <ReglagesScreen pref={pref} onPref={setPref} />
-        </main>
-      ) : (
-        <>
-          <main className="content">
-            <header className="screen-header">
-              <h1>{TITLES[tab]}</h1>
-              <button type="button" className="icon-btn" aria-label="Réglages" onClick={() => setReglages(true)}>
-                <IconGear />
-              </button>
-            </header>
-            <Screen />
-          </main>
-          <TabBar active={tab} onSelect={setTab} />
-        </>
-      )}
+      <main className="content">
+        <header className="screen-header">
+          <h1>{TITLES[tab]}</h1>
+          <button type="button" className="icon-btn" aria-label="Réglages" onClick={() => setReglages(true)}>
+            <IconGear />
+          </button>
+        </header>
+        {Other ? (
+          <Other />
+        ) : (
+          <InfractionsScreen
+            index={index}
+            byNumero={natinf.byNumero}
+            status={natinf.status}
+            retry={natinf.retry}
+            onOpen={setOuvert}
+          />
+        )}
+      </main>
+      <TabBar active={tab} onSelect={setTab} />
     </div>
   )
 }

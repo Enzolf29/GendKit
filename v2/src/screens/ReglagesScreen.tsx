@@ -1,5 +1,7 @@
 import { BETA_NOTICE } from '../components/BetaNotice.tsx'
+import { useState } from 'react'
 import type { ThemePref } from '../lib/theme.ts'
+import { importFromV1 } from '../lib/v1Import.ts'
 
 const CHOIX: { value: ThemePref; label: string }[] = [
   { value: 'auto', label: 'Automatique' },
@@ -8,8 +10,24 @@ const CHOIX: { value: ThemePref; label: string }[] = [
 ]
 
 export default function ReglagesScreen({ pref, onPref }: { pref: ThemePref; onPref: (p: ThemePref) => void }) {
+  const [copie, setCopie] = useState<string | null>(null)
+  const recopier = async () => {
+    if (!confirm('Remplacer les favoris de la bêta par ceux de l\'app actuelle ?')) return
+    try {
+      const r = await importFromV1()
+      setCopie(r === 'copie' ? 'Favoris recopiés.' : 'Aucun favori trouvé dans l\'app actuelle.')
+    } catch {
+      setCopie('La copie a échoué.')
+    }
+  }
   return (
     <div className="stack">
+      <section className="card">
+        <h2 className="card-title">Favoris</h2>
+        <p className="muted small">Les favoris de l'app actuelle ont été copiés au premier lancement. L'app actuelle n'est jamais modifiée.</p>
+        <button type="button" className="primary-btn" onClick={recopier}>Recopier mes favoris depuis l'app actuelle</button>
+        {copie && <p className="small" role="status">{copie}</p>}
+      </section>
       <section className="card">
         <h2 className="card-title">Apparence</h2>
         <div className="segmented" role="group" aria-label="Thème">
