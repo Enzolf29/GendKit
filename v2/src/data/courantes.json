@@ -743,7 +743,7 @@
         "precision": "Immobilisation possible (art. L324-2 III). Immobilisation et mise en fourrière avec l'autorisation préalable du procureur de la République, la confiscation du véhicule étant encourue (art. L324-2 II 7° et L325-1-1). Pas d'immobilisation provisoire sur autorisation du préfet : le défaut d'assurance seul n'est pas visé par l'art. L325-1-2.",
         "source": "route-L325-1-1"
       },
-      "note": "Délit : 3 750 € d'amende (art. L324-2 I). Les amendes forfaitaires pour défaut d'assurance sont affectées d'une majoration de 50 % perçue au profit du Fonds de garantie lors de leur recouvrement (art. L211-27 C. assurances). Les peines se cumulent, sans confusion, avec celles des autres infractions commises en conduisant (art. L324-2 I bis)."
+      "note": "À payer avec la majoration de 50 % au profit du Fonds de garantie : soit 600 / 750 / 1 500 € (minorée / forfaitaire / majorée) (art. L324-2 IV et L211-27 C. assurances). Délit : 3 750 € d'amende (art. L324-2 I). Les peines se cumulent, sans confusion, avec celles des autres infractions commises en conduisant (art. L324-2 I bis)."
     },
     {
       "natinf": "7536",
@@ -914,7 +914,7 @@
         "possible": true,
         "provisoire": false,
         "fourriere": true,
-        "precision": "Immobilisation possible (art. L224-16 IV). Mise en fourrière avec l'autorisation préalable du procureur, la confiscation étant encourue (art. L325-1-1). Immobilisation et fourrière provisoires sur autorisation du préfet (art. L325-1-2 I 1°) seulement si la confiscation est obligatoire : elle ne l'est pas après une rétention ou une suspension administrative (art. L224-16 II 1°), elle l'est après une suspension judiciaire.",
+        "precision": "Suspension judiciaire : immobilisation et mise en fourrière provisoires possibles avec l'autorisation préalable du préfet, la confiscation étant obligatoire (art. L325-1-2 I 1°) ; sans autorisation du procureur dans les 7 jours, le véhicule est restitué. Suspension administrative : non, la confiscation n'est pas obligatoire (art. L224-16 II 1°). Dans les deux cas : immobilisation possible (art. L224-16 IV) et mise en fourrière avec l'autorisation préalable du procureur (art. L325-1-1).",
         "source": "route-L224-16"
       },
       "note": "Vise la suspension administrative ou judiciaire notifiée. Conduite pendant la rétention du permis : NATINF 6246 (même article)."
@@ -1341,7 +1341,8 @@
       "motsCles": [
         "stationnement dangereux",
         "arret dangereux",
-        "gare dans un virage"
+        "gare dans un virage",
+        "mal gare"
       ],
       "amende": {
         "type": "AF",
@@ -1377,7 +1378,8 @@
         "trottoir",
         "gare sur le trottoir",
         "stationnement trottoir",
-        "voiture sur le trottoir"
+        "voiture sur le trottoir",
+        "mal gare"
       ],
       "amende": {
         "type": "AF",
@@ -1449,7 +1451,8 @@
         "pmr",
         "place pmr",
         "stationnement handicape",
-        "carte handicape"
+        "carte handicape",
+        "gare sur une place handicape"
       ],
       "amende": {
         "type": "AF",
@@ -2583,7 +2586,8 @@
         "bateau",
         "entree carrossable",
         "sortie de garage",
-        "devant un garage"
+        "devant un garage",
+        "gare devant un garage"
       ],
       "amende": {
         "type": "AF",
@@ -2898,7 +2902,8 @@
       "motsCles": [
         "stationnement interdit",
         "panneau stationnement interdit",
-        "arrete municipal"
+        "arrete municipal",
+        "mal gare"
       ],
       "amende": {
         "type": "AF",
@@ -2923,7 +2928,7 @@
         "precision": "Pas d'immobilisation : l'art. R417-6 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
         "source": "route-R417-6"
       },
-      "note": "Arrêt ou stationnement gratuit contraire à un règlement de police autre que ceux prévus aux art. R417-1 à R417-13 (art. R417-6). Arrêt interdit : NATINF 32531. Si le stationnement est aussi gênant ou très gênant, voir les NATINF correspondants."
+      "note": "Arrêt ou stationnement gratuit contraire à un règlement de police autre que ceux prévus aux art. R417-1 à R417-13 (art. R417-6). Arrêt interdit : NATINF 32531. Voie publique spécialement désignée par arrêté du maire comme gênante : NATINF 7588 (art. R417-10 II 10°, 2e classe, immobilisation et fourrière possibles, art. R417-10 V). Si le stationnement est aussi gênant ou très gênant, voir les NATINF correspondants."
     },
     {
       "natinf": "5708",
@@ -2959,10 +2964,44 @@
       "note": "Vise l'annulation judiciaire. Interdiction judiciaire d'obtenir le permis : NATINF 5709."
     },
     {
+      "natinf": "6246",
+      "titre": "Conduite pendant la rétention du permis",
+      "theme": "papiers",
+      "rang": 74,
+      "motsCles": [
+        "permis retenu",
+        "retention du permis",
+        "conduite pendant la retention",
+        "roule avec permis retenu"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 2 ans d'emprisonnement et 4 500 € d'amende.",
+        "source": "route-L224-16"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative possible sur PV : le préfet peut prononcer à titre provisoire la suspension du permis, ou l'interdiction de sa délivrance si le conducteur n'en est pas titulaire (art. L224-7), 6 mois au plus (art. L224-8). Judiciaire : 3 ans au plus, sans possibilité de la limiter à la conduite en dehors de l'activité professionnelle (art. L224-16 II 2°) ; annulation possible avec interdiction de solliciter un nouveau permis pendant 3 ans au plus (art. L224-16 III).",
+        "source": "route-L224-16"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation possible (art. L224-16 IV). Mise en fourrière avec l'autorisation préalable du procureur, la confiscation étant encourue (art. L325-1-1). Pas d'immobilisation provisoire sur autorisation du préfet : après une rétention (art. L224-1), la confiscation n'est pas obligatoire (art. L224-16 II 1°), et le cas n'est pas visé par l'art. L325-1-2.",
+        "source": "route-L224-16"
+      },
+      "note": "Conduite malgré la notification de la rétention conservatoire du permis (art. L224-16 I et L224-1). Après la suspension : NATINF 5707. Refus de remettre le permis retenu : NATINF 6247."
+    },
+    {
       "natinf": "8544",
       "titre": "Récidive d'alcool au volant (0,8 g/l ou plus)",
       "theme": "alcool-stup",
-      "rang": 74,
+      "rang": 75,
       "motsCles": [
         "recidive alcool"
       ],
@@ -2992,7 +3031,7 @@
       "natinf": "6091",
       "titre": "Refus de priorité à l'entrée d'un rond-point",
       "theme": "signalisation",
-      "rang": 75,
+      "rang": 76,
       "motsCles": [
         "rond point",
         "giratoire",
@@ -3026,7 +3065,7 @@
       "natinf": "24090",
       "titre": "Circulation dans un couloir de bus",
       "theme": "signalisation",
-      "rang": 76,
+      "rang": 77,
       "motsCles": [
         "couloir de bus",
         "voie de bus",
@@ -3060,7 +3099,7 @@
       "natinf": "24030",
       "titre": "Plaque d'immatriculation non conforme",
       "theme": "papiers",
-      "rang": 77,
+      "rang": 78,
       "motsCles": [
         "plaque non conforme",
         "plaque fantaisie",
@@ -3095,7 +3134,7 @@
       "natinf": "28031",
       "titre": "Refus de priorité à un piéton qui veut traverser",
       "theme": "signalisation",
-      "rang": 78,
+      "rang": 79,
       "motsCles": [
         "pieton qui attend",
         "intention de traverser"
@@ -3128,7 +3167,7 @@
       "natinf": "40246",
       "titre": "Conduite en ayant manifestement consommé des stupéfiants",
       "theme": "alcool-stup",
-      "rang": 79,
+      "rang": 80,
       "motsCles": [
         "stup manifeste",
         "defonce au volant"
@@ -3159,7 +3198,7 @@
       "natinf": "35613",
       "titre": "Moto ou scooter sans contrôle technique",
       "theme": "papiers",
-      "rang": 80,
+      "rang": 81,
       "motsCles": [
         "ct moto",
         "controle technique moto",
@@ -3195,7 +3234,7 @@
       "natinf": "11057",
       "titre": "Dépassement sans visibilité (virage, sommet de côte)",
       "theme": "signalisation",
-      "rang": 81,
+      "rang": 82,
       "motsCles": [
         "depassement dangereux",
         "doubler dans un virage",
@@ -3229,7 +3268,7 @@
       "natinf": "10097",
       "titre": "Dépassement malgré un panneau d'interdiction",
       "theme": "signalisation",
-      "rang": 82,
+      "rang": 83,
       "motsCles": [
         "interdiction de depasser",
         "panneau interdiction de doubler"
@@ -3262,7 +3301,7 @@
       "natinf": "7543",
       "titre": "Véhicule jamais immatriculé (sans carte grise)",
       "theme": "papiers",
-      "rang": 83,
+      "rang": 84,
       "motsCles": [
         "sans carte grise",
         "pas de carte grise",
@@ -3298,7 +3337,7 @@
       "natinf": "31092",
       "titre": "Stationnement à moins de 5 m avant un passage piéton",
       "theme": "stationnement",
-      "rang": 84,
+      "rang": 85,
       "motsCles": [
         "5 metres passage pieton",
         "avant le passage pieton"
@@ -3332,7 +3371,7 @@
       "natinf": "29256",
       "titre": "Récidive de conduite après usage de stupéfiants",
       "theme": "alcool-stup",
-      "rang": 85,
+      "rang": 86,
       "motsCles": [
         "recidive stup"
       ],
@@ -3362,7 +3401,7 @@
       "natinf": "6093",
       "titre": "Circulation à gauche sur une route à double sens",
       "theme": "signalisation",
-      "rang": 86,
+      "rang": 87,
       "motsCles": [
         "rouler a gauche",
         "circulation a gauche"
@@ -3396,7 +3435,7 @@
       "natinf": "10093",
       "titre": "Intersection bloquée (engagé sans pouvoir dégager)",
       "theme": "signalisation",
-      "rang": 87,
+      "rang": 88,
       "motsCles": [
         "bloquer le carrefour",
         "carrefour bloque",
@@ -3431,7 +3470,7 @@
       "natinf": "21290",
       "titre": "Stationnement sur une place de livraison",
       "theme": "stationnement",
-      "rang": 88,
+      "rang": 89,
       "motsCles": [
         "livraison",
         "place livraison",
@@ -3466,7 +3505,7 @@
       "natinf": "11077",
       "titre": "Refus de priorité à un véhicule prioritaire (sirène)",
       "theme": "signalisation",
-      "rang": 89,
+      "rang": 90,
       "motsCles": [
         "vehicule prioritaire",
         "gyrophare",
@@ -3503,7 +3542,7 @@
       "natinf": "7557",
       "titre": "Usage d'un détecteur de radars",
       "theme": "vitesse",
-      "rang": 90,
+      "rang": 91,
       "motsCles": [
         "detecteur de radar",
         "anti radar"
@@ -3537,7 +3576,7 @@
       "natinf": "31093",
       "titre": "Stationnement devant une bouche d'incendie",
       "theme": "stationnement",
-      "rang": 91,
+      "rang": 92,
       "motsCles": [
         "bouche d incendie",
         "borne incendie",
@@ -3573,7 +3612,7 @@
       "natinf": "7560",
       "titre": "Stationnement abusif (plus de 7 jours)",
       "theme": "stationnement",
-      "rang": 92,
+      "rang": 93,
       "motsCles": [
         "stationnement abusif",
         "ventouse",
@@ -3609,7 +3648,7 @@
       "natinf": "22037",
       "titre": "Récidive de grand excès de vitesse (50 km/h ou plus)",
       "theme": "vitesse",
-      "rang": 93,
+      "rang": 94,
       "motsCles": [
         "recidive grand exces"
       ],
@@ -3642,7 +3681,7 @@
       "natinf": "26987",
       "titre": "Absence de gilet jaune dans le véhicule",
       "theme": "telephone-equipements",
-      "rang": 94,
+      "rang": 95,
       "motsCles": [
         "gilet jaune",
         "gilet haute visibilite"
@@ -3676,7 +3715,7 @@
       "natinf": "26986",
       "titre": "Absence de triangle de présignalisation",
       "theme": "telephone-equipements",
-      "rang": 95,
+      "rang": 96,
       "motsCles": [
         "triangle",
         "triangle de signalisation"
@@ -3710,7 +3749,7 @@
       "natinf": "7599",
       "titre": "Zone bleue : pas de disque de stationnement",
       "theme": "stationnement",
-      "rang": 96,
+      "rang": 97,
       "motsCles": [
         "zone bleue",
         "disque",
@@ -3744,9 +3783,9 @@
     },
     {
       "natinf": "31085",
-      "titre": "Moto ou scooter garé sur le trottoir",
+      "titre": "Moto ou scooter stationné sur le trottoir",
       "theme": "stationnement",
-      "rang": 97,
+      "rang": 98,
       "motsCles": [
         "moto sur le trottoir",
         "scooter sur le trottoir",
@@ -3781,7 +3820,7 @@
       "natinf": "6114",
       "titre": "Feux de route maintenus en croisant un véhicule",
       "theme": "telephone-equipements",
-      "rang": 98,
+      "rang": 99,
       "motsCles": [
         "pleins phares",
         "feux de route",
@@ -3818,7 +3857,7 @@
       "natinf": "22890",
       "titre": "Feux de brouillard allumés sans raison",
       "theme": "telephone-equipements",
-      "rang": 99,
+      "rang": 100,
       "motsCles": [
         "antibrouillard",
         "feu de brouillard",
@@ -3853,7 +3892,7 @@
       "natinf": "6090",
       "titre": "Conducteur gêné pour conduire (passagers, objets)",
       "theme": "telephone-equipements",
-      "rang": 100,
+      "rang": 101,
       "motsCles": [
         "champ de vision",
         "objet genant",
@@ -3889,7 +3928,7 @@
       "natinf": "22812",
       "titre": "Stationnement devant une borne de recharge",
       "theme": "stationnement",
-      "rang": 101,
+      "rang": 102,
       "motsCles": [
         "borne de recharge",
         "borne electrique",
@@ -3924,7 +3963,7 @@
       "natinf": "40248",
       "titre": "Ivresse manifeste et stupéfiants manifestes au volant",
       "theme": "alcool-stup",
-      "rang": 102,
+      "rang": 103,
       "motsCles": [
         "ivresse et stup"
       ],
@@ -3954,7 +3993,7 @@
       "natinf": "9009",
       "titre": "Récidive de conduite en état d'ivresse manifeste",
       "theme": "alcool-stup",
-      "rang": 103,
+      "rang": 104,
       "motsCles": [
         "recidive ivresse"
       ],
@@ -3984,7 +4023,7 @@
       "natinf": "6168",
       "titre": "Pas d'attestation d'assurance (véhicule non immatriculé)",
       "theme": "papiers",
-      "rang": 104,
+      "rang": 105,
       "motsCles": [
         "attestation d assurance",
         "justificatif d assurance",
@@ -4019,7 +4058,7 @@
       "natinf": "22909",
       "titre": "Détecteur de radars dans le véhicule (détention)",
       "theme": "vitesse",
-      "rang": 105,
+      "rang": 106,
       "motsCles": [
         "detecteur de radar",
         "transport detecteur"
@@ -4053,7 +4092,7 @@
       "natinf": "6212",
       "titre": "Demi-tour ou marche arrière sur autoroute",
       "theme": "signalisation",
-      "rang": 106,
+      "rang": 107,
       "motsCles": [
         "demi tour autoroute",
         "marche arriere autoroute"
@@ -4086,7 +4125,7 @@
       "natinf": "32042",
       "titre": "Conduite sans permis avec un faux permis",
       "theme": "papiers",
-      "rang": 107,
+      "rang": 108,
       "motsCles": [
         "faux permis",
         "permis falsifie",
@@ -4119,7 +4158,7 @@
       "natinf": "25434",
       "titre": "Alcool au volant d'un bus ou d'un car (0,2 g/l ou plus)",
       "theme": "alcool-stup",
-      "rang": 108,
+      "rang": 109,
       "motsCles": [
         "transport en commun",
         "chauffeur de bus",
@@ -4153,7 +4192,7 @@
       "natinf": "6289",
       "titre": "Vitesse anormalement réduite (gêne la circulation)",
       "theme": "vitesse",
-      "rang": 109,
+      "rang": 110,
       "motsCles": [
         "trop lent",
         "voie de gauche"
@@ -4186,7 +4225,7 @@
       "natinf": "40276",
       "titre": "Véhicule immatriculé sur fausse déclaration (SIV)",
       "theme": "papiers",
-      "rang": 110,
+      "rang": 111,
       "motsCles": [
         "siv",
         "fausse declaration carte grise",

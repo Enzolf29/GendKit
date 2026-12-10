@@ -69,7 +69,5 @@
   "bateau": ["entree carrossable"],
   "zone bleue": ["dispositif controle duree"],
   "ventouse": ["stationnement abusif"],
-  "doublette": ["usurpation plaque"],
-  "gare": ["stationnement"],
-  "garee": ["stationnement"]
+  "doublette": ["usurpation plaque"]
 }
