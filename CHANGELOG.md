@@ -1,5 +1,10 @@
 # Journal des versions - GendKit
 
+## 0.11.6 - 2026-12-10
+
+- **Points de permis revérifiés** : les 46 infractions dont les points venaient du référentiel ONISR ont été recoupées une à une avec leur article réprimant en vigueur (décembre 2026) ; toutes concordent.
+- **Conduite en ayant manifestement fait usage de stupéfiants** (NATINF 40246 à 40249) : retrait de 6 points désormais affiché.
+
 ## 0.11.5 - 2026-12-10
 
 - **Nomenclature NATINF d'octobre 2026** (17 239 infractions, contre 17 163 en juillet) : 113 ajouts, dont la conduite en ayant manifestement fait usage de stupéfiants (NATINF 40246 à 40249), l'organisation ou la participation à un rassemblement de type rodéo motorisé (40250, 40251), la fausse déclaration ou le maintien en circulation lié au SIV (40275, 40276) ; 37 suppressions. Aucune infraction utilisée par l'app (barèmes, points, observations, mémos) n'a été supprimée ni requalifiée.

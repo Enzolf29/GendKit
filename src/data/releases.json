@@ -1,5 +1,12 @@
 [
   {
+    "version": "0.11.6", "date": "2026-12-10", "title": "Points revérifiés",
+    "changes": [
+      "Points de permis recoupés un à un avec les textes en vigueur (décembre 2026).",
+      "Conduite en ayant manifestement fait usage de stupéfiants (40246 à 40249) : 6 points."
+    ]
+  },
+  {
     "version": "0.11.5", "date": "2026-12-10", "title": "NATINF octobre 2026",
     "changes": [
       "Nomenclature NATINF d'octobre 2026 : 113 infractions ajoutées (dont conduite en ayant manifestement fait usage de stupéfiants, rodéos motorisés, fausse déclaration SIV), 37 supprimées.",
