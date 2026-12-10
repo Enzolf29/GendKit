@@ -38,3 +38,20 @@ test('Distance entre deux positions (pour garder ou non l\'ancienne adresse)', (
   const d = distanceMeters({ lat: 48.3904, lng: -4.4861 }, { lat: 48.3834, lng: -4.495 })
   assert.ok(d > 950 && d < 1050, String(d))
 })
+
+test("Texte de la barre : l'indication « retour du réseau » seulement hors-ligne", async () => {
+  const { describeLocationBar } = await import('../src/lib/location.ts')
+  const base = { status: 'ok', address: null, lat: 48.3834, lng: -4.495, capturedAt: 0, geocoding: false }
+  const offline = describeLocationBar({ ...base, online: false }, 0)
+  assert.equal(offline.main, '48.38340, -4.49500')
+  assert.match(offline.sub, /retour du réseau/)
+  const atSea = describeLocationBar({ ...base, online: true }, 0)
+  assert.equal(atSea.main, '48.38340, -4.49500')
+  assert.doesNotMatch(atSea.sub, /réseau/)
+  const searching = describeLocationBar({ ...base, online: true, geocoding: true }, 0)
+  assert.match(searching.sub, /Recherche de l'adresse/)
+  const found = describeLocationBar({ ...base, online: true, address: 'Rue de Siam, 29200 Brest' }, 60_000)
+  assert.deepEqual(found, { main: 'Rue de Siam, 29200 Brest', sub: 'il y a 1 min · toucher pour actualiser' })
+  const denied = describeLocationBar({ status: 'error', errorCode: 1, address: null, online: true, geocoding: false }, 0)
+  assert.equal(denied.main, 'Localisation bloquée pour cette application.')
+})

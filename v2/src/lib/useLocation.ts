@@ -22,6 +22,8 @@ export interface LocationState {
   address: string | null
   capturedAt?: number
   errorCode?: number
+  /** Requête au service d'adresses en cours. */
+  geocoding: boolean
   refresh: () => void
 }
 
@@ -34,13 +36,16 @@ export function useLocation(): LocationState {
   const [last, setLast] = usePersistentState<LastPosition | null>('last-position', null)
   const [status, setStatus] = useState<LocationState['status']>('idle')
   const [errorCode, setErrorCode] = useState<number | undefined>()
+  const [geocoding, setGeocoding] = useState(false)
   const lastRef = useRef(last)
   lastRef.current = last
 
   const geocode = useCallback(
     async (pos: LastPosition) => {
       // Échec (hors réseau…) : on garde l'adresse encore valable, s'il y en a une.
+      setGeocoding(true)
       const address = (await reverseGeocode(pos.lat, pos.lng)) ?? pos.address
+      setGeocoding(false)
       // Ne pas écraser une position plus récente arrivée entre-temps.
       if (lastRef.current && lastRef.current.capturedAt !== pos.capturedAt) return
       const next = { ...pos, address }
@@ -104,6 +109,7 @@ export function useLocation(): LocationState {
     address: last?.address ?? null,
     capturedAt: last?.capturedAt,
     errorCode,
+    geocoding,
     refresh,
   }
 }

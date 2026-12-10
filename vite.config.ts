@@ -47,7 +47,11 @@ export default defineConfig({
         maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
         // La bêta v2 est servie sous /GendKit/beta/ : sans cette exclusion, le
         // service worker de la v1 répondrait à sa place avec l'index de la v1.
-        navigateFallbackDenylist: [/\/beta\//],
+        navigateFallbackDenylist: [/\/beta(\/|$)/],
+        // Même origine et portée englobante : le nettoyage automatique de
+        // Workbox effacerait aussi le cache hors-ligne de la bêta (son nom
+        // contient la portée /GendKit/). Le nom du cache v1 ne change jamais.
+        cleanupOutdatedCaches: false,
       },
       devOptions: {
         enabled: true,

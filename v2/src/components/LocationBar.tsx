@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { describeAgo, describeLocationError, formatCoords, LOCATION_DENIED_HELP } from '../lib/location.ts'
+import { describeLocationBar, formatCoords, LOCATION_DENIED_HELP } from '../lib/location.ts'
 import { useLocation } from '../lib/useLocation.ts'
 import { IconPin } from './icons.tsx'
 
@@ -22,23 +22,20 @@ export default function LocationBar() {
   const pressTimer = useRef<number | undefined>(undefined)
   const longPressed = useRef(false)
 
+  const [online, setOnline] = useState(() => navigator.onLine)
+  useEffect(() => {
+    const update = () => setOnline(navigator.onLine)
+    window.addEventListener('online', update)
+    window.addEventListener('offline', update)
+    return () => {
+      window.removeEventListener('online', update)
+      window.removeEventListener('offline', update)
+    }
+  }, [])
+
+  const { main, sub } = describeLocationBar({ ...loc, online }, now)
   const hasPosition = loc.lat !== undefined && loc.lng !== undefined
   const label = loc.address ?? (hasPosition ? formatCoords(loc.lat!, loc.lng!) : null)
-
-  let main: string
-  let sub: string
-  if (label) {
-    main = label
-    if (loc.status === 'locating') sub = 'Actualisation de la position…'
-    else if (loc.status === 'error') sub = `${describeLocationError(loc.errorCode ?? 0)} Dernière position ${describeAgo(loc.capturedAt!, now)}`
-    else sub = `${describeAgo(loc.capturedAt!, now)} · toucher pour actualiser${loc.address ? '' : ' · adresse dès le retour du réseau'}`
-  } else if (loc.status === 'error') {
-    main = describeLocationError(loc.errorCode ?? 0)
-    sub = 'Toucher pour réessayer'
-  } else {
-    main = 'Localisation…'
-    sub = 'Recherche de la position'
-  }
 
   async function copy() {
     if (!label) return

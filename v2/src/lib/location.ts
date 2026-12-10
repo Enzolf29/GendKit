@@ -77,3 +77,33 @@ export function distanceMeters(a: { lat: number; lng: number }, b: { lat: number
   const h = Math.sin(dLat / 2) ** 2 + Math.cos(rad(a.lat)) * Math.cos(rad(b.lat)) * Math.sin(dLng / 2) ** 2
   return Math.round(2 * R * Math.asin(Math.sqrt(h)))
 }
+
+export interface LocationBarInput {
+  status: 'idle' | 'locating' | 'ok' | 'error'
+  address: string | null
+  lat?: number
+  lng?: number
+  capturedAt?: number
+  errorCode?: number
+  online: boolean
+  geocoding: boolean
+}
+
+/** Textes des deux lignes de la barre d'adresse. */
+export function describeLocationBar(s: LocationBarInput, now: number): { main: string; sub: string } {
+  const hasPosition = s.lat !== undefined && s.lng !== undefined
+  const label = s.address ?? (hasPosition ? formatCoords(s.lat!, s.lng!) : null)
+  if (!label) {
+    if (s.status === 'error') return { main: describeLocationError(s.errorCode ?? 0), sub: 'Toucher pour réessayer' }
+    return { main: 'Localisation…', sub: 'Recherche de la position' }
+  }
+  const ago = describeAgo(s.capturedAt ?? now, now)
+  if (s.status === 'locating') return { main: label, sub: 'Actualisation de la position…' }
+  if (s.status === 'error') return { main: label, sub: `${describeLocationError(s.errorCode ?? 0)} Dernière position ${ago}` }
+  let sub = `${ago} · toucher pour actualiser`
+  if (s.address === null) {
+    if (s.geocoding) sub = `${ago} · Recherche de l'adresse…`
+    else if (!s.online) sub += ' · adresse dès le retour du réseau'
+  }
+  return { main: label, sub }
+}
