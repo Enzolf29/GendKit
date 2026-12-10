@@ -34,3 +34,21 @@ test('mapV1Favorites : renumérote, remappe, dédoublonne, garde les orphelins',
   assert.equal(by.get('210').folderId, null, 'dossier inconnu → sans dossier')
   assert.ok(r.favorites.every((f) => f.id === undefined))
 })
+
+test('mapV1Pve : statuts, plaque et photos rattachées', async () => {
+  const { mapV1Pve } = await import('../src/lib/v1Map.ts')
+  const drafts = [
+    { id: 10, createdAt: 'c', updatedAt: 'u', heure: '2026-11-01T08:00:00Z', immatriculation: 'ab123cd', natinfs: [{ numero: '210', qualification: 'FEU' }], observations: 'obs', lieu: { lat: 1, lng: 2, capturedAt: 'x', adresse: 'Brest' }, statut: 'brouillon' },
+    { id: 11, createdAt: 'c', updatedAt: 'u', heure: '2026-10-01T08:00:00Z', immatriculation: '', natinfs: [], observations: '', lieu: null, statut: 'archive' },
+  ]
+  const photos = [{ id: 1, draftId: 10, blob: 'b1', name: 'p.jpg', createdAt: 'p' }, { id: 2, draftId: 99, blob: 'b2', name: 'q.jpg', createdAt: 'q' }]
+  const r = mapV1Pve(drafts, photos)
+  assert.equal(r.length, 2)
+  assert.equal(r[0].fiche.statut, 'en-cours')
+  assert.equal(r[0].fiche.plaque, 'AB-123-CD')
+  assert.deepEqual(r[0].fiche.reporte, {})
+  assert.equal(r[0].fiche.id, undefined)
+  assert.deepEqual(r[0].photos.map((p) => p.blob), ['b1'])
+  assert.equal(r[1].fiche.statut, 'reportee')
+  assert.equal(r[1].photos.length, 0)
+})

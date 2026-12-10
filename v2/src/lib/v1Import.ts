@@ -2,7 +2,7 @@ import { useEffect } from 'react'
 import { db } from './db.ts'
 import type { Favorite, FavoriteFolder } from './favoriteTypes.ts'
 import { storageKey } from './storage.ts'
-import { mapV1Favorites } from './v1Map.ts'
+import { mapV1Favorites, mapV1Pve, type V1PveDraft, type V1PvePhoto } from './v1Map.ts'
 
 const V1_DB = 'gendkit'
 const DONE_KEY = storageKey('v1-import-done')
@@ -14,11 +14,18 @@ function request<T>(r: IDBRequest<T>): Promise<T> {
   })
 }
 
+interface V1Data {
+  folders: FavoriteFolder[]
+  favorites: Favorite[]
+  drafts: V1PveDraft[]
+  photos: V1PvePhoto[]
+}
+
 /**
- * Lit les favoris de l'app actuelle sans jamais rien y écrire.
+ * Lit les favoris et les PVE de l'app actuelle sans jamais rien y écrire.
  * La base n'est ouverte que si elle existe déjà : l'ouvrir sinon la créerait.
  */
-export async function readV1Favorites(): Promise<{ folders: FavoriteFolder[]; favorites: Favorite[] } | null> {
+export async function readV1(): Promise<V1Data | null> {
   if (!indexedDB.databases) return null
   const dbs = await indexedDB.databases()
   if (!dbs.some((d) => d.name === V1_DB)) return null
@@ -33,28 +40,37 @@ export async function readV1Favorites(): Promise<{ folders: FavoriteFolder[]; fa
   }
   try {
     const names = Array.from(v1.objectStoreNames)
-    if (!names.includes('favorites') || !names.includes('favoriteFolders')) return null
-    const tx = v1.transaction(['favoriteFolders', 'favorites'], 'readonly')
-    const [folders, favorites] = await Promise.all([
-      request(tx.objectStore('favoriteFolders').getAll() as IDBRequest<FavoriteFolder[]>),
-      request(tx.objectStore('favorites').getAll() as IDBRequest<Favorite[]>),
+    const wanted = ['favoriteFolders', 'favorites', 'pveDrafts', 'pvePhotos'].filter((n) => names.includes(n))
+    if (!wanted.length) return null
+    const tx = v1.transaction(wanted, 'readonly')
+    const all = async <T,>(name: string): Promise<T[]> =>
+      wanted.includes(name) ? request(tx.objectStore(name).getAll() as IDBRequest<T[]>) : []
+    const [folders, favorites, drafts, photos] = await Promise.all([
+      all<FavoriteFolder>('favoriteFolders'),
+      all<Favorite>('favorites'),
+      all<V1PveDraft>('pveDrafts'),
+      all<V1PvePhoto>('pvePhotos'),
     ])
-    return { folders, favorites }
+    return { folders, favorites, drafts, photos }
   } finally {
     v1.close()
   }
 }
 
-/** Remplace entièrement les favoris de la bêta par ceux de l'app actuelle. */
+/** Remplace entièrement les favoris et les PVE de la bêta par ceux de l'app actuelle. */
 export async function importFromV1(): Promise<'copie' | 'rien'> {
-  const data = await readV1Favorites()
+  const data = await readV1()
   if (!data) return 'rien'
-  const mapped = mapV1Favorites(data.folders, data.favorites)
-  await db.transaction('rw', db.favoriteFolders, db.favorites, async () => {
-    await db.favorites.clear()
-    await db.favoriteFolders.clear()
-    await db.favoriteFolders.bulkAdd(mapped.folders)
-    await db.favorites.bulkAdd(mapped.favorites)
+  const favs = mapV1Favorites(data.folders, data.favorites)
+  const pve = mapV1Pve(data.drafts, data.photos)
+  await db.transaction('rw', [db.favoriteFolders, db.favorites, db.pveFiches, db.pvePhotos], async () => {
+    await Promise.all([db.favorites.clear(), db.favoriteFolders.clear(), db.pveFiches.clear(), db.pvePhotos.clear()])
+    await db.favoriteFolders.bulkAdd(favs.folders)
+    await db.favorites.bulkAdd(favs.favorites)
+    for (const { fiche, photos } of pve) {
+      const ficheId = (await db.pveFiches.add(fiche)) as number
+      if (photos.length) await db.pvePhotos.bulkAdd(photos.map((p) => ({ ...p, ficheId })))
+    }
   })
   return 'copie'
 }

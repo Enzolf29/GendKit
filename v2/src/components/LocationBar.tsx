@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { describeLocationBar, formatCoords, LOCATION_DENIED_HELP } from '../lib/location.ts'
-import { useLocation } from '../lib/useLocation.ts'
+import type { LocationState } from '../lib/useLocation.ts'
 import { IconPin } from './icons.tsx'
 
 const LONG_PRESS_MS = 500
@@ -14,8 +14,7 @@ function useNow(intervalMs: number): number {
   return now
 }
 
-export default function LocationBar() {
-  const loc = useLocation()
+export default function LocationBar({ loc }: { loc: LocationState }) {
   const now = useNow(30_000)
   const [toast, setToast] = useState<string | null>(null)
   const [help, setHelp] = useState(false)

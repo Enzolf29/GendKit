@@ -1,19 +1,22 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useMemo, useState } from 'react'
 import BetaNotice from './components/BetaNotice.tsx'
 import FavoriteButton from './components/FavoriteButton.tsx'
 import LocationBar from './components/LocationBar.tsx'
 import TabBar from './components/TabBar.tsx'
 import { IconBack, IconGear } from './components/icons.tsx'
+import { useBackClose } from './lib/backStack.ts'
 import { COURANTES, SYNONYMES } from './lib/courantes.ts'
 import { useNatinf } from './lib/natinfData.ts'
 import { parseTab, type TabId } from './lib/navigation.ts'
 import { buildIndex } from './lib/search.ts'
 import { usePersistentState } from './lib/storage.ts'
 import { useTheme } from './lib/theme.ts'
+import { useLocation } from './lib/useLocation.ts'
 import CalculsScreen from './screens/CalculsScreen.tsx'
 import InfractionDetail from './screens/InfractionDetail.tsx'
 import InfractionsScreen from './screens/InfractionsScreen.tsx'
 import MemosScreen from './screens/MemosScreen.tsx'
+import PveFiche from './screens/PveFiche.tsx'
 import PveScreen from './screens/PveScreen.tsx'
 import ReglagesScreen from './screens/ReglagesScreen.tsx'
 import { useV1Import } from './lib/v1Import.ts'
@@ -26,8 +29,7 @@ const TITLES: Record<TabId, string> = {
   memos: 'Fiches mémo',
 }
 
-const OTHER_SCREENS: Record<Exclude<TabId, 'infractions'>, () => React.JSX.Element> = {
-  pve: PveScreen,
+const OTHER_SCREENS: Record<Exclude<TabId, 'infractions' | 'pve'>, () => React.JSX.Element> = {
   calculs: CalculsScreen,
   memos: MemosScreen,
 }
@@ -45,18 +47,13 @@ export default function App() {
   )
   useV1Import()
 
-  // Le bouton retour du téléphone ferme l'écran ouvert (réglages ou fiche) au lieu de quitter l'app.
-  const overlay = reglages || ouvert !== null
-  useEffect(() => {
-    if (!overlay) return
-    history.pushState({ overlay: true }, '')
-    const onPop = () => {
-      setReglages(false)
-      setOuvert(null)
-    }
-    window.addEventListener('popstate', onPop)
-    return () => window.removeEventListener('popstate', onPop)
-  }, [overlay])
+  const [pveOuvert, setPveOuvert] = useState<number | null>(null)
+  const loc = useLocation()
+
+  // Le bouton retour du téléphone ferme l'écran ouvert au lieu de quitter l'app.
+  useBackClose(reglages, () => setReglages(false))
+  useBackClose(ouvert !== null, () => setOuvert(null))
+  useBackClose(pveOuvert !== null, () => setPveOuvert(null))
   const closeOverlay = () => history.back()
 
   const back = (titre: string) => (
@@ -72,7 +69,7 @@ export default function App() {
     return (
       <div className="app">
         <BetaNotice />
-        <LocationBar />
+        <LocationBar loc={loc} />
         <main className="content">
           {back('Réglages')}
           <ReglagesScreen pref={pref} onPref={setPref} />
@@ -86,7 +83,7 @@ export default function App() {
     return (
       <div className="app">
         <BetaNotice />
-        <LocationBar />
+        <LocationBar loc={loc} />
         <main className="content">
           {back('Infraction')}
           <InfractionDetail
@@ -99,11 +96,24 @@ export default function App() {
     )
   }
 
-  const Other = tab === 'infractions' ? null : OTHER_SCREENS[tab]
+  if (pveOuvert !== null) {
+    return (
+      <div className="app">
+        <BetaNotice />
+        <LocationBar loc={loc} />
+        <main className="content">
+          {back('Fiche PVE')}
+          <PveFiche key={pveOuvert} id={pveOuvert} index={index} byNumero={natinf.byNumero} loc={loc} />
+        </main>
+      </div>
+    )
+  }
+
+  const Other = tab === 'infractions' || tab === 'pve' ? null : OTHER_SCREENS[tab]
   return (
     <div className="app">
       <BetaNotice />
-      <LocationBar />
+      <LocationBar loc={loc} />
       <main className="content">
         <header className="screen-header">
           <h1>{TITLES[tab]}</h1>
@@ -113,6 +123,8 @@ export default function App() {
         </header>
         {Other ? (
           <Other />
+        ) : tab === 'pve' ? (
+          <PveScreen loc={loc} onOpen={setPveOuvert} />
         ) : (
           <InfractionsScreen
             index={index}
