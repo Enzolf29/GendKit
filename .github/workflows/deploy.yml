@@ -23,11 +23,21 @@ jobs:
         with:
           node-version: 24
           cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            v2/package-lock.json
       - run: npm ci
       - run: npm test
       - run: npm run build
         env:
           VITE_BASE_PATH: /${{ github.event.repository.name }}/
+      # Bêta GendKit v2 (dossier v2/), servie sous /<repo>/beta/.
+      - run: npm ci --prefix v2
+      - run: npm test --prefix v2
+      - run: npm run build --prefix v2
+        env:
+          VITE_BASE_PATH: /${{ github.event.repository.name }}/beta/
+      - run: cp -r v2/dist dist/beta
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

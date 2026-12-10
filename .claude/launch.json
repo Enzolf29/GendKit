@@ -4,14 +4,36 @@
     {
       "name": "gendkit-dev",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "dev"],
+      "runtimeArgs": [
+        "run",
+        "dev"
+      ],
       "port": 5173
     },
     {
       "name": "gendkit-v2-dev",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["--prefix", "v2", "run", "dev"],
+      "runtimeArgs": [
+        "--prefix",
+        "v2",
+        "run",
+        "dev"
+      ],
       "port": 5174
+    },
+    {
+      "name": "gendkit-site-preview",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": [
+        "vite",
+        "preview",
+        "--base",
+        "/GendKit/",
+        "--port",
+        "4173",
+        "--strictPort"
+      ],
+      "port": 4173
     }
   ]
 }

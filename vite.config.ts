@@ -45,6 +45,9 @@ export default defineConfig({
         globPatterns: ['**/*.{js,css,html,png,svg,json,ico}'],
         // Le dataset NATINF (~4 Mo) doit être précaché pour la recherche offline dès l'installation.
         maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
+        // La bêta v2 est servie sous /GendKit/beta/ : sans cette exclusion, le
+        // service worker de la v1 répondrait à sa place avec l'index de la v1.
+        navigateFallbackDenylist: [/\/beta\//],
       },
       devOptions: {
         enabled: true,

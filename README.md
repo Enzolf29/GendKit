@@ -26,6 +26,10 @@ npm run update-natinf
 
 Puis vérifiez le résultat (`git diff public/data/natinf.json`), mettez à jour `CHANGELOG.md` et republiez une nouvelle version (voir ci-dessous).
 
+## Bêta de GendKit v2
+
+La nouvelle version de GendKit est développée dans le dossier `v2/` (projet Vite indépendant : `npm --prefix v2 install`, `npm --prefix v2 run dev`, `npm --prefix v2 test`). Le workflow de déploiement la publie à côté de la v1, sous `https://<compte>.github.io/<repo>/beta/`. Elle s'installe comme une app séparée (« GendKit bêta ») et utilise sa propre mémoire : les données saisies dans la bêta ne sont pas conservées.
+
 ## Publier une nouvelle version
 
 1. Faites vos modifications.

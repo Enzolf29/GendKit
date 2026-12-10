@@ -17,7 +17,9 @@ export default defineConfig({
   plugins: [
     react(),
     VitePWA({
-      registerType: 'prompt',
+      // Bêta : chaque nouvelle étape publiée s'installe d'elle-même au prochain
+      // lancement (pas de bannière « Mettre à jour » à gérer pendant les essais).
+      registerType: 'autoUpdate',
       includeAssets: ['favicon.png', 'icons/*.png'],
       manifest: {
         id: base,

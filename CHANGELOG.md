@@ -1,5 +1,10 @@
 # Journal des versions - GendKit
 
+## 0.11.5 - 2026-12-10
+
+- **Nomenclature NATINF d'octobre 2026** (17 239 infractions, contre 17 163 en juillet) : 113 ajouts, dont la conduite en ayant manifestement fait usage de stupéfiants (NATINF 40246 à 40249), l'organisation ou la participation à un rassemblement de type rodéo motorisé (40250, 40251), la fausse déclaration ou le maintien en circulation lié au SIV (40275, 40276) ; 37 suppressions. Aucune infraction utilisée par l'app (barèmes, points, observations, mémos) n'a été supprimée ni requalifiée.
+- Préparation de la bêta de la nouvelle GendKit, servie à part sous /GendKit/beta/ : l'app actuelle ne l'intercepte plus.
+
 ## 0.11.4 - 2026-10-03
 
 - **Sous-catégories de recherche classées par ordre alphabétique** (par exemple dans Code de la route : Accidents et fuite, Âge minimum de conduite, Alcool et stupéfiants, Amende du titulaire...), à tous les niveaux. « Autres » reste toujours en dernier.

@@ -1,5 +1,12 @@
 [
   {
+    "version": "0.11.5", "date": "2026-12-10", "title": "NATINF octobre 2026",
+    "changes": [
+      "Nomenclature NATINF d'octobre 2026 : 113 infractions ajoutées (dont conduite en ayant manifestement fait usage de stupéfiants, rodéos motorisés, fausse déclaration SIV), 37 supprimées.",
+      "Préparation de la bêta de la nouvelle GendKit."
+    ]
+  },
+  {
     "version": "0.11.4", "date": "2026-10-03", "title": "Tri alphabétique",
     "changes": [
       "Les sous-catégories de recherche sont classées par ordre alphabétique, « Autres » toujours en dernier.",
