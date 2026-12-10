@@ -12,14 +12,13 @@ function Heading({ r }: { r: SearchResult }) {
   )
 }
 
-/** Premier résultat : titre courant, intitulé officiel et repères en grille. */
+/** Premier résultat : intitulé officiel et repères en grille. */
 export function ResultCard({ r, onOpen }: { r: SearchResult; onOpen: (numero: string) => void }) {
   const badges = badgesFor(r.entry, r.courante)
   return (
     <button type="button" className="card result-card" onClick={() => onOpen(r.entry.numero)}>
       <Heading r={r} />
-      <span className="result-title">{r.courante?.titre ?? r.entry.qualification}</span>
-      {r.courante && <span className="result-official">{r.entry.qualification}</span>}
+      <span className="result-title">{r.entry.qualification}</span>
       {badges.length > 0 && (
         <span className="badges">
           {badges.map((b) => (
@@ -42,7 +41,7 @@ export function ResultRow({ r, onOpen }: { r: SearchResult; onOpen: (numero: str
       <button type="button" className="result-row" onClick={() => onOpen(r.entry.numero)}>
         <span className="result-row-main">
           <Heading r={r} />
-          <span className="result-row-title">{r.courante?.titre ?? r.entry.qualification}</span>
+          <span className="result-row-title">{r.entry.qualification}</span>
         </span>
         {pts && <span className={`pts pts-${pts.ton}`}>{pts.valeur} pt{pts.valeur === '−1' || pts.valeur === '0' ? '' : 's'}</span>}
         <IconChevron size={18} className="chevron" />

@@ -29,8 +29,7 @@ export default function InfractionDetail({ entry, numero, favorite }: Props) {
           <span className="spacer" />
           {favorite}
         </div>
-        {courante && <h2 className="detail-title">{courante.titre}</h2>}
-        <p className={courante ? 'result-official' : 'detail-title'}>{entry.qualification}</p>
+        <h2 className="detail-title">{entry.qualification}</h2>
       </div>
 
       {lignes.length > 0 && (
