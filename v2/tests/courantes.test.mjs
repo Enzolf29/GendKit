@@ -71,11 +71,16 @@ test('AFD : délit seulement, minoree < forfaitaire < majoree', () => {
   assert.match(errs([base({ natinf: '6163', amende: { ...afd, minoree: 800 } })]).join(), /minoree/)
   assert.match(errs([base({ natinf: '6163', amende: { ...afd, majoree: 800 } })]).join(), /majoree/)
 })
-test('contravention de 5e classe : amende null ou aucune', () => {
+test('contravention de 5e classe : amende null, aucune ou AF à montants explicites', () => {
   const c5 = natinf.find((e) => e.nature === 'Contravention de classe 5').numero.trim()
   assert.deepEqual(errs([base({ natinf: c5 })]), [])
   assert.deepEqual(errs([base({ natinf: c5, amende: { type: 'aucune', precision: 'p', source: 's' } })]), [])
-  assert.match(errs([base({ natinf: c5, amende: af4 })]).join(), /classe 5|AF/)
+  // CPP R48-1 II : certaines contraventions de 5e classe sont éligibles à l'amende forfaitaire
+  const af5 = { type: 'AF', minoree: null, forfaitaire: 200, majoree: 450, source: 's' }
+  assert.deepEqual(errs([base({ natinf: c5, amende: af5 })]), [])
+  assert.deepEqual(errs([base({ natinf: c5, amende: { ...af5, minoree: 150 } })]), [])
+  assert.match(errs([base({ natinf: c5, amende: { ...af5, forfaitaire: 450 } })]).join(), /classe 5|majoree/)
+  assert.match(errs([base({ natinf: c5, amende: { ...af5, minoree: 200 } })]).join(), /classe 5|minoree/)
 })
 test('immobilisation : provisoire ou fourrière => possible', () => {
   const imm = (o) => ({ possible: true, provisoire: false, fourriere: false, source: 's', ...o })

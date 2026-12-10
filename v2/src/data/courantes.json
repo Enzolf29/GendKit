@@ -321,10 +321,43 @@
       "immobilisation": null
     },
     {
+      "natinf": "23761",
+      "titre": "Conduite après usage de stupéfiants",
+      "theme": "alcool-stup",
+      "rang": 9,
+      "motsCles": [
+        "stup au volant",
+        "cannabis au volant",
+        "drogue au volant",
+        "test salivaire positif"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 3 ans d'emprisonnement et 9 000 € d'amende.",
+        "source": "route-L235-1"
+      },
+      "retention": {
+        "possible": true,
+        "precision": "Le permis est retenu à titre conservatoire si le dépistage est positif ou s'il existe des raisons plausibles de soupçonner un usage de stupéfiants (art. L224-1 I 3° et 4°).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative : le préfet doit la prononcer dans les 72 h de la rétention (120 h si des vérifications ont été faites), 1 an au plus (art. L224-2). Judiciaire : 5 ans au plus, sans sursis ni aménagement ; annulation possible.",
+        "source": "route-L235-1"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": true,
+        "fourriere": true,
+        "precision": "Immobilisation possible (art. L235-1 III). Immobilisation et mise en fourrière à titre provisoire avec l'autorisation du préfet si le dépistage est positif, levées immédiatement si l'analyse ne confirme pas l'usage (art. L325-1-2 I 4°) ; sans autorisation du procureur dans les 7 jours, le véhicule est restitué.",
+        "source": "route-L325-1-2"
+      }
+    },
+    {
       "natinf": "1247",
       "titre": "Alcool au volant : 0,8 g/l ou plus (0,4 mg/l air)",
       "theme": "alcool-stup",
-      "rang": 9,
+      "rang": 10,
       "motsCles": [
         "alcoolemie delictuelle",
         "taux delictuel",
@@ -356,7 +389,7 @@
       "natinf": "12522",
       "titre": "Voiture sans contrôle technique",
       "theme": "papiers",
-      "rang": 10,
+      "rang": 11,
       "motsCles": [
         "controle technique"
       ],
@@ -369,7 +402,7 @@
       "natinf": "11301",
       "titre": "Excès de vitesse de 30 à moins de 40 km/h",
       "theme": "vitesse",
-      "rang": 11,
+      "rang": 12,
       "motsCles": [
         "exces de vitesse 30 km h"
       ],
@@ -395,7 +428,7 @@
       "natinf": "180",
       "titre": "Usage de stupéfiants",
       "theme": "alcool-stup",
-      "rang": 12,
+      "rang": 13,
       "motsCles": [
         "consommation de stupefiant",
         "fumer un joint",
@@ -420,7 +453,7 @@
       "natinf": "21527",
       "titre": "Excès de vitesse de 40 à moins de 50 km/h",
       "theme": "vitesse",
-      "rang": 13,
+      "rang": 14,
       "motsCles": [
         "exces de vitesse 40 km h"
       ],
@@ -446,7 +479,7 @@
       "natinf": "6252",
       "titre": "Ivresse publique manifeste (IPM)",
       "theme": "alcool-stup",
-      "rang": 14,
+      "rang": 15,
       "motsCles": [
         "ivresse publique",
         "degrisement",
@@ -466,7 +499,7 @@
       "natinf": "21526",
       "titre": "Grand excès de vitesse : 50 km/h ou plus",
       "theme": "vitesse",
-      "rang": 15,
+      "rang": 16,
       "motsCles": [
         "grand exces",
         "exces de vitesse 50 km h",
@@ -501,7 +534,7 @@
       "natinf": "35274",
       "titre": "Excès de vitesse de moins de 5 km/h, limite au-dessus de 50",
       "theme": "vitesse",
-      "rang": 16,
+      "rang": 17,
       "motsCles": [
         "tres petit exces",
         "moins de 5 km h"
@@ -525,7 +558,7 @@
       "natinf": "35273",
       "titre": "Excès de vitesse de moins de 5 km/h, limite de 50 ou moins",
       "theme": "vitesse",
-      "rang": 17,
+      "rang": 18,
       "motsCles": [
         "tres petit exces"
       ],
@@ -548,7 +581,7 @@
       "natinf": "51",
       "titre": "Refus de se soumettre au contrôle d'alcoolémie",
       "theme": "alcool-stup",
-      "rang": 18,
+      "rang": 19,
       "motsCles": [
         "refus de souffler",
         "refus ethylometre",
@@ -580,7 +613,7 @@
       "natinf": "31060",
       "titre": "Alcool au volant en permis probatoire (0,2 g/l ou plus)",
       "theme": "alcool-stup",
-      "rang": 19,
+      "rang": 20,
       "motsCles": [
         "jeune permis",
         "permis probatoire",
@@ -614,7 +647,7 @@
       "natinf": "22988",
       "titre": "Refus de se soumettre au contrôle de stupéfiants",
       "theme": "alcool-stup",
-      "rang": 20,
+      "rang": 21,
       "motsCles": [
         "refus test salivaire",
         "refus depistage stupefiant",
@@ -643,10 +676,41 @@
       }
     },
     {
+      "natinf": "23762",
+      "titre": "Conduite après usage de stupéfiants et alcool",
+      "theme": "alcool-stup",
+      "rang": 22,
+      "motsCles": [
+        "stup et alcool",
+        "alcool et cannabis"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 5 ans d'emprisonnement et 15 000 € d'amende.",
+        "source": "route-L235-1"
+      },
+      "retention": {
+        "possible": true,
+        "precision": "Le permis est retenu à titre conservatoire si le dépistage est positif ou s'il existe des raisons plausibles de soupçonner un usage de stupéfiants (art. L224-1 I 3° et 4°).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative : le préfet doit la prononcer dans les 72 h de la rétention (120 h si des vérifications ont été faites), 1 an au plus (art. L224-2). Judiciaire : 5 ans au plus, sans sursis ni aménagement ; annulation possible.",
+        "source": "route-L235-1"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": true,
+        "fourriere": true,
+        "precision": "Immobilisation et mise en fourrière à titre provisoire avec l'autorisation du préfet : confiscation obligatoire (art. L235-1 II 8°) et dépistage positif (art. L325-1-2 I 1° et 4°) ; de plein droit si l'état alcoolique délictuel est aussi établi à l'éthylomètre ; sans autorisation du procureur dans les 7 jours, le véhicule est restitué.",
+        "source": "route-L325-1-2"
+      }
+    },
+    {
       "natinf": "41",
       "titre": "Conduite en état d'ivresse manifeste",
       "theme": "alcool-stup",
-      "rang": 21,
+      "rang": 23,
       "motsCles": [
         "ivresse au volant",
         "ivre au volant"
@@ -677,7 +741,7 @@
       "natinf": "213",
       "titre": "Vitesse non adaptée aux circonstances",
       "theme": "vitesse",
-      "rang": 22,
+      "rang": 24,
       "motsCles": [
         "vitesse excessive",
         "vitesse inadaptee",
@@ -702,7 +766,7 @@
       "natinf": "6096",
       "titre": "Distance de sécurité non respectée",
       "theme": "vitesse",
-      "rang": 23,
+      "rang": 25,
       "motsCles": [
         "interdistance",
         "coller",
@@ -730,7 +794,7 @@
       "natinf": "8544",
       "titre": "Récidive d'alcool au volant (0,8 g/l ou plus)",
       "theme": "alcool-stup",
-      "rang": 24,
+      "rang": 26,
       "motsCles": [
         "recidive alcool"
       ],
@@ -760,7 +824,7 @@
       "natinf": "40246",
       "titre": "Conduite en ayant manifestement consommé des stupéfiants",
       "theme": "alcool-stup",
-      "rang": 25,
+      "rang": 27,
       "motsCles": [
         "stup manifeste",
         "defonce au volant"
@@ -791,7 +855,7 @@
       "natinf": "29256",
       "titre": "Récidive de conduite après usage de stupéfiants",
       "theme": "alcool-stup",
-      "rang": 26,
+      "rang": 28,
       "motsCles": [
         "recidive stup"
       ],
@@ -821,12 +885,18 @@
       "natinf": "7557",
       "titre": "Usage d'un détecteur de radars",
       "theme": "vitesse",
-      "rang": 27,
+      "rang": 29,
       "motsCles": [
         "detecteur de radar",
         "anti radar"
       ],
-      "amende": null,
+      "amende": {
+        "type": "AF",
+        "minoree": null,
+        "forfaitaire": 200,
+        "majoree": 450,
+        "source": "cpp-R48-1"
+      },
       "retention": null,
       "suspension": {
         "texte": "Judiciaire : 3 ans au plus (peine complémentaire), aménageable hors activité professionnelle.",
@@ -839,13 +909,13 @@
         "precision": "Immobilisation et mise en fourrière avec l'autorisation préalable du procureur lorsque le dispositif est placé sur le véhicule (confiscation encourue, art. R413-15 III). Le dispositif est saisi.",
         "source": "route-L325-1-1"
       },
-      "note": "Contravention de 5e classe : amende forfaitaire prévue par l'art. R48-1 II 7° CPP (200 €, majorée 450 € : art. R49 et R49-7 CPP)."
+      "note": "Amende forfaitaire de 5e classe : éligibilité art. R48-1 II 7° CPP, montants art. R49 (200 €) et R49-7 (450 €) CPP. Minorée non indiquée : le renvoi de l'art. R49-8-5 CPP (R48-1 II 6°) ne vise plus l'art. R413-15."
     },
     {
       "natinf": "22037",
       "titre": "Récidive de grand excès de vitesse (50 km/h ou plus)",
       "theme": "vitesse",
-      "rang": 28,
+      "rang": 30,
       "motsCles": [
         "recidive grand exces"
       ],
@@ -878,7 +948,7 @@
       "natinf": "40248",
       "titre": "Ivresse manifeste et stupéfiants manifestes au volant",
       "theme": "alcool-stup",
-      "rang": 29,
+      "rang": 31,
       "motsCles": [
         "ivresse et stup"
       ],
@@ -908,7 +978,7 @@
       "natinf": "9009",
       "titre": "Récidive de conduite en état d'ivresse manifeste",
       "theme": "alcool-stup",
-      "rang": 30,
+      "rang": 32,
       "motsCles": [
         "recidive ivresse"
       ],
@@ -938,12 +1008,18 @@
       "natinf": "22909",
       "titre": "Détecteur de radars dans le véhicule (détention)",
       "theme": "vitesse",
-      "rang": 31,
+      "rang": 33,
       "motsCles": [
         "detecteur de radar",
         "transport detecteur"
       ],
-      "amende": null,
+      "amende": {
+        "type": "AF",
+        "minoree": null,
+        "forfaitaire": 200,
+        "majoree": 450,
+        "source": "cpp-R48-1"
+      },
       "retention": null,
       "suspension": {
         "texte": "Judiciaire : 3 ans au plus (peine complémentaire), aménageable hors activité professionnelle.",
@@ -956,13 +1032,13 @@
         "precision": "Immobilisation et mise en fourrière avec l'autorisation préalable du procureur lorsque le dispositif est placé sur le véhicule (confiscation encourue, art. R413-15 III). Le dispositif est saisi.",
         "source": "route-L325-1-1"
       },
-      "note": "Contravention de 5e classe : amende forfaitaire prévue par l'art. R48-1 II 7° CPP (200 €, majorée 450 € : art. R49 et R49-7 CPP)."
+      "note": "Amende forfaitaire de 5e classe : éligibilité art. R48-1 II 7° CPP, montants art. R49 (200 €) et R49-7 (450 €) CPP. Minorée non indiquée : le renvoi de l'art. R49-8-5 CPP (R48-1 II 6°) ne vise plus l'art. R413-15."
     },
     {
       "natinf": "25434",
       "titre": "Alcool au volant d'un bus ou d'un car (0,2 g/l ou plus)",
       "theme": "alcool-stup",
-      "rang": 32,
+      "rang": 34,
       "motsCles": [
         "transport en commun",
         "chauffeur de bus",
@@ -996,7 +1072,7 @@
       "natinf": "6289",
       "titre": "Vitesse anormalement réduite (gêne la circulation)",
       "theme": "vitesse",
-      "rang": 33,
+      "rang": 35,
       "motsCles": [
         "trop lent",
         "voie de gauche"

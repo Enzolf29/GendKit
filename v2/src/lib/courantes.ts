@@ -102,10 +102,14 @@ export function validateCourantes(data: CourantesFile, natinf: NatinfEntry[]): s
         }
       } else if (a.type !== 'aucune') errors.push(`${at} amende type inconnu "${String((a as { type?: unknown }).type)}"`)
     }
-    if (a?.type === 'AF') {
+    if (a?.type === 'AF' && nat === 'Contravention de classe 5') {
+      // CPP R48-1 II : AF de 5e classe pour certaines contraventions — montants explicites et cohérents
+      if (a.minoree !== null && !(a.minoree < a.forfaitaire)) errors.push(`${at} AF classe 5 : minoree doit être < forfaitaire`)
+      if (!(a.forfaitaire < a.majoree)) errors.push(`${at} AF classe 5 : majoree doit être > forfaitaire`)
+    } else if (a?.type === 'AF') {
       const m = /^Contravention de classe ([1-4])$/.exec(nat ?? '')
       const cl = m ? getAmendeClasse(nat as string) : undefined
-      if (!cl || 'note' in cl) errors.push(`${at} amende AF réservée aux contraventions de classe 1 à 4`)
+      if (!cl || 'note' in cl) errors.push(`${at} amende AF réservée aux contraventions (classes 1 à 5)`)
       else {
         if (a.forfaitaire !== cl.forfaitaire) errors.push(`${at} AF forfaitaire ${a.forfaitaire} != ${cl.forfaitaire}`)
         if (a.majoree !== cl.majoree) errors.push(`${at} AF majoree ${a.majoree} != ${cl.majoree}`)
@@ -116,7 +120,6 @@ export function validateCourantes(data: CourantesFile, natinf: NatinfEntry[]): s
       if (!(a.minoree < a.forfaitaire)) errors.push(`${at} AFD minoree doit être < forfaitaire`)
       if (!(a.forfaitaire < a.majoree)) errors.push(`${at} AFD majoree doit être > forfaitaire`)
     }
-    if (nat === 'Contravention de classe 5' && a && a.type !== 'aucune') errors.push(`${at} contravention de classe 5 : pas d'amende forfaitaire (null ou aucune)`)
 
     const i = c.immobilisation
     if (i && (i.provisoire || i.fourriere) && !i.possible) errors.push(`${at} immobilisation provisoire ou fourrière sans possible`)
