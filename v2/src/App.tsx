@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import BetaNotice from './components/BetaNotice.tsx'
+import LocationBar from './components/LocationBar.tsx'
 import TabBar from './components/TabBar.tsx'
 import { IconBack, IconGear } from './components/icons.tsx'
 import { parseTab, type TabId } from './lib/navigation.ts'
@@ -47,6 +48,7 @@ export default function App() {
   return (
     <div className="app">
       <BetaNotice />
+      <LocationBar />
       {reglages ? (
         <main className="content">
           <header className="screen-header">
