@@ -1,0 +1,21 @@
+{
+  "portable": ["telephone"],
+  "smartphone": ["telephone"],
+  "gsm": ["telephone"],
+  "stup": ["stupefiant"],
+  "cannabis": ["stupefiant"],
+  "shit": ["stupefiant"],
+  "beuh": ["stupefiant"],
+  "drogue": ["stupefiant"],
+  "bourre": ["alcool"],
+  "alcoolemie": ["alcool"],
+  "alcolemie": ["alcool"],
+  "feu grille": ["feu rouge"],
+  "feu rouge grille": ["feu rouge"],
+  "ct": ["controle technique"],
+  "plaque": ["immatriculation"],
+  "trottinette": ["engin de deplacement personnel motorise"],
+  "trottinette electrique": ["engin de deplacement personnel motorise"],
+  "sans permis": ["sans permis de conduire"],
+  "volant": ["conduisant", "conducteur", "conduite"]
+}

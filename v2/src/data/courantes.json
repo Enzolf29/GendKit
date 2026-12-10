@@ -1,0 +1,73 @@
+{
+  "edition": "Liste Natinf_octobre2026.csv",
+  "updatedAt": "2026-12-10",
+  "sources": {},
+  "entries": [
+    {
+      "natinf": "23800",
+      "titre": "Téléphone tenu en main en conduisant",
+      "theme": "telephone-equipements",
+      "rang": 1,
+      "motsCles": [
+        "telephone",
+        "portable"
+      ],
+      "amende": null,
+      "retention": null,
+      "suspension": null,
+      "immobilisation": null
+    },
+    {
+      "natinf": "210",
+      "titre": "Feu rouge non respecté",
+      "theme": "signalisation",
+      "rang": 2,
+      "motsCles": [
+        "feu rouge"
+      ],
+      "amende": null,
+      "retention": null,
+      "suspension": null,
+      "immobilisation": null
+    },
+    {
+      "natinf": "203",
+      "titre": "Stop non respecté",
+      "theme": "signalisation",
+      "rang": 3,
+      "motsCles": [
+        "stop"
+      ],
+      "amende": null,
+      "retention": null,
+      "suspension": null,
+      "immobilisation": null
+    },
+    {
+      "natinf": "6163",
+      "titre": "Défaut d'assurance",
+      "theme": "papiers",
+      "rang": 4,
+      "motsCles": [
+        "assurance"
+      ],
+      "amende": null,
+      "retention": null,
+      "suspension": null,
+      "immobilisation": null
+    },
+    {
+      "natinf": "12522",
+      "titre": "Voiture sans contrôle technique",
+      "theme": "papiers",
+      "rang": 5,
+      "motsCles": [
+        "controle technique"
+      ],
+      "amende": null,
+      "retention": null,
+      "suspension": null,
+      "immobilisation": null
+    }
+  ]
+}
