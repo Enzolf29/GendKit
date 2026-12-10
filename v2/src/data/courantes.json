@@ -421,6 +421,162 @@
     "assurances-L211-27": {
       "label": "Code des assurances, art. L211-27",
       "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048523661"
+    },
+    "route-L231-1": {
+      "label": "Code de la route, art. L231-1",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051877424"
+    },
+    "route-L231-2": {
+      "label": "Code de la route, art. L231-2",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039099721"
+    },
+    "route-L233-1": {
+      "label": "Code de la route, art. L233-1",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724469"
+    },
+    "route-L233-1-1": {
+      "label": "Code de la route, art. L233-1-1",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045071436"
+    },
+    "route-L233-1-2": {
+      "label": "Code de la route, art. L233-1-2",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045071427"
+    },
+    "route-L233-2": {
+      "label": "Code de la route, art. L233-2",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039099703"
+    },
+    "route-L236-1": {
+      "label": "Code de la route, art. L236-1",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724438"
+    },
+    "route-L236-2": {
+      "label": "Code de la route, art. L236-2",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037286092"
+    },
+    "route-L236-3": {
+      "label": "Code de la route, art. L236-3",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054786576"
+    },
+    "route-L412-1": {
+      "label": "Code de la route, art. L412-1",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047053592"
+    },
+    "route-L431-1": {
+      "label": "Code de la route, art. L431-1",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006841246"
+    },
+    "route-R311-1": {
+      "label": "Code de la route, art. R311-1",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054478354"
+    },
+    "route-R317-23-1": {
+      "label": "Code de la route, art. R317-23-1",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042266055"
+    },
+    "route-R321-4-2": {
+      "label": "Code de la route, art. R321-4-2",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039276031"
+    },
+    "route-R412-34": {
+      "label": "Code de la route, art. R412-34",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051526001"
+    },
+    "route-R412-43-1": {
+      "label": "Code de la route, art. R412-43-1",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048035783"
+    },
+    "route-R412-43-2": {
+      "label": "Code de la route, art. R412-43-2",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039276191"
+    },
+    "route-R412-43-3": {
+      "label": "Code de la route, art. R412-43-3",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050678293"
+    },
+    "route-R431-1": {
+      "label": "Code de la route, art. R431-1",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842331"
+    },
+    "route-R431-1-2": {
+      "label": "Code de la route, art. R431-1-2",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033132243"
+    },
+    "route-R431-1-3": {
+      "label": "Code de la route, art. R431-1-3",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033669070"
+    },
+    "route-R431-5": {
+      "label": "Code de la route, art. R431-5",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842337"
+    },
+    "route-R431-11": {
+      "label": "Code de la route, art. R431-11",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842344"
+    },
+    "penal-433-5": {
+      "label": "Code pénal, art. 433-5",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054716075"
+    },
+    "penal-433-6": {
+      "label": "Code pénal, art. 433-6",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006418557"
+    },
+    "penal-433-7": {
+      "label": "Code pénal, art. 433-7",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034114914"
+    },
+    "penal-222-12": {
+      "label": "Code pénal, art. 222-12",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051876313"
+    },
+    "penal-222-14-5": {
+      "label": "Code pénal, art. 222-14-5",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049312685"
+    },
+    "penal-433-3": {
+      "label": "Code pénal, art. 433-3",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044376066"
+    },
+    "penal-222-37": {
+      "label": "Code pénal, art. 222-37",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006417724"
+    },
+    "penal-434-10": {
+      "label": "Code pénal, art. 434-10",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051877532"
+    },
+    "penal-434-45": {
+      "label": "Code pénal, art. 434-45",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006418713"
+    },
+    "penal-223-1": {
+      "label": "Code pénal, art. 223-1",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000024042637"
+    },
+    "penal-223-18": {
+      "label": "Code pénal, art. 223-18",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038313170"
+    },
+    "penal-131-21": {
+      "label": "Code pénal, art. 131-21",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049778726"
+    },
+    "penal-R623-2": {
+      "label": "Code pénal, art. R623-2",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006419495"
+    },
+    "csi-L317-8": {
+      "label": "Code de la sécurité intérieure, art. L317-8",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047053570"
+    },
+    "csi-L211-17": {
+      "label": "Code de la sécurité intérieure, art. L211-17",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724331"
+    },
+    "csi-L211-18": {
+      "label": "Code de la sécurité intérieure, art. L211-18",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724327"
     }
   },
   "entries": [
@@ -470,7 +626,9 @@
         "portable",
         "telephone au volant",
         "texto",
-        "sms"
+        "sms",
+        "telephone en trottinette",
+        "telephone a velo"
       ],
       "amende": {
         "type": "AF",
@@ -717,7 +875,9 @@
         "sans assurance",
         "pas assure",
         "non assure",
-        "afd assurance"
+        "afd assurance",
+        "trottinette sans assurance",
+        "scooter sans assurance"
       ],
       "amende": {
         "type": "AFD",
@@ -1022,10 +1182,32 @@
       }
     },
     {
+      "natinf": "7991",
+      "titre": "Détention de stupéfiants",
+      "theme": "ordre-public",
+      "rang": 18,
+      "motsCles": [
+        "detention de stupefiant",
+        "possession de drogue",
+        "barrette",
+        "boulette",
+        "detention de shit"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 10 ans d'emprisonnement et 7 500 000 € d'amende (art. 222-37 C. pénal).",
+        "source": "penal-222-37"
+      },
+      "retention": null,
+      "suspension": null,
+      "immobilisation": null,
+      "note": "Usage illicite de stupéfiants : NATINF 180 (amende forfaitaire délictuelle possible, art. L3421-1 CSP). Achat : NATINF 7993 ; transport : 7990."
+    },
+    {
       "natinf": "22873",
       "titre": "Conduite malgré un permis invalidé (plus de points)",
       "theme": "papiers",
-      "rang": 18,
+      "rang": 19,
       "motsCles": [
         "permis invalide",
         "solde nul",
@@ -1058,10 +1240,44 @@
       "note": "Après le retrait de la totalité des points, l'intéressé reçoit l'injonction de remettre son permis au préfet et perd le droit de conduire (art. L223-5 I). Refus de remettre le permis : NATINF 11049."
     },
     {
+      "natinf": "50",
+      "titre": "Refus d'obtempérer",
+      "theme": "comportements",
+      "rang": 20,
+      "motsCles": [
+        "refus d obtemperer",
+        "refus de s arreter",
+        "fuite au controle",
+        "forcer le barrage"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 2 ans d'emprisonnement et 15 000 € d'amende (art. L233-1 I).",
+        "source": "route-L233-1"
+      },
+      "retention": {
+        "possible": true,
+        "precision": "Le permis est retenu à titre conservatoire en cas de refus d'obtempérer (art. L224-1 I 8°).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative : après la rétention, le préfet peut la prononcer dans les 72 h, 6 mois au plus, durées portées au double lorsque le conducteur est un professionnel chargé du transport de personnes (art. L224-2 I 6° et II) ; sur PV, il peut aussi la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Judiciaire : 3 ans au plus, sans sursis ni limitation à la conduite en dehors de l'activité professionnelle ; annulation possible avec interdiction de solliciter un nouveau permis pendant 3 ans au plus (art. L233-1 III).",
+        "source": "route-L233-1"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": true,
+        "fourriere": true,
+        "precision": "Immobilisation possible (art. L233-1 IV). Immobilisation et mise en fourrière à titre provisoire avec l'autorisation préalable du préfet (art. L325-1-2 I 8° ; la confiscation est en outre obligatoire : art. L233-1 III 5° et L325-1-2 I 1°) ; sans autorisation du procureur dans les 7 jours, le véhicule est restitué (art. L325-1-2 II).",
+        "source": "route-L325-1-2"
+      },
+      "note": "Les peines se cumulent, sans confusion, avec celles des autres infractions commises en conduisant (art. L233-1 II). Autrui mis en danger : NATINF 25124 ; agents mis en danger : 34489. Récidive : NATINF 34490 (annulation de plein droit, art. L233-1-2)."
+    },
+    {
       "natinf": "6227",
       "titre": "Permis de conduire non présenté au contrôle",
       "theme": "papiers",
-      "rang": 19,
+      "rang": 21,
       "motsCles": [
         "permis non presente",
         "oubli du permis",
@@ -1096,7 +1312,7 @@
       "natinf": "12930",
       "titre": "Ceinture non attachée par un passager",
       "theme": "telephone-equipements",
-      "rang": 20,
+      "rang": 22,
       "motsCles": [
         "ceinture passager",
         "passager non attache"
@@ -1130,7 +1346,7 @@
       "natinf": "11065",
       "titre": "Enfant non attaché ou sans siège auto",
       "theme": "telephone-equipements",
-      "rang": 21,
+      "rang": 23,
       "motsCles": [
         "siege auto",
         "rehausseur",
@@ -1167,7 +1383,7 @@
       "natinf": "202",
       "titre": "Refus de priorité à un piéton engagé",
       "theme": "signalisation",
-      "rang": 22,
+      "rang": 24,
       "motsCles": [
         "pieton",
         "passage pieton",
@@ -1203,7 +1419,7 @@
       "natinf": "21527",
       "titre": "Excès de vitesse de 40 à moins de 50 km/h",
       "theme": "vitesse",
-      "rang": 23,
+      "rang": 25,
       "motsCles": [
         "exces de vitesse 40 km h"
       ],
@@ -1235,7 +1451,7 @@
       "natinf": "6252",
       "titre": "Ivresse publique manifeste (IPM)",
       "theme": "alcool-stup",
-      "rang": 24,
+      "rang": 26,
       "motsCles": [
         "ivresse publique",
         "degrisement",
@@ -1265,10 +1481,35 @@
       "note": "Mesure de police : conduite au local de police ou en chambre de sûreté après examen médical, jusqu'à ce que la personne ait recouvré la raison (art. L3341-1 CSP)."
     },
     {
+      "natinf": "6068",
+      "titre": "Tapage nocturne (bruit la nuit)",
+      "theme": "ordre-public",
+      "rang": 27,
+      "motsCles": [
+        "tapage nocturne",
+        "tapage",
+        "bruit",
+        "nuisance sonore",
+        "musique trop forte",
+        "fete bruyante"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": null,
+        "forfaitaire": 68,
+        "majoree": 180,
+        "source": "cpp-R48-1"
+      },
+      "retention": null,
+      "suspension": null,
+      "immobilisation": null,
+      "note": "Bruits ou tapages nocturnes troublant la tranquillité d'autrui : contravention de 3e classe (art. R623-2 C. pénal). Amende forfaitaire : art. R48-1 I 9° a CPP ; pas de minorée (l'art. 529-7 CPP ne vise que le code de la route). Confiscation possible de la chose qui a servi à commettre l'infraction (art. R623-2)."
+    },
+    {
       "natinf": "6111",
       "titre": "Cédez-le-passage non respecté",
       "theme": "signalisation",
-      "rang": 25,
+      "rang": 28,
       "motsCles": [
         "cedez le passage",
         "refus de priorite cedez",
@@ -1299,10 +1540,43 @@
       }
     },
     {
+      "natinf": "42",
+      "titre": "Délit de fuite après un accident",
+      "theme": "comportements",
+      "rang": 29,
+      "motsCles": [
+        "delit de fuite",
+        "fuite apres accident",
+        "accident sans s arreter"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 3 ans d'emprisonnement et 75 000 € d'amende (art. 434-10 C. pénal, reproduit à l'art. L231-1 C. route).",
+        "source": "penal-434-10"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention pour le délit de fuite lui-même : cas non prévu à l'art. L224-1. Après un accident corporel ou mortel, rétention possible s'il existe des raisons plausibles de soupçonner une infraction au téléphone tenu en main, aux vitesses ou aux règles de croisement, de dépassement, d'intersection et de priorité (art. L224-1 I 6°).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 1 an au plus en cas de délit de fuite (art. L224-8). Judiciaire : 5 ans au plus, sans limitation à la conduite en dehors de l'activité professionnelle (art. 434-45 C. pénal) ; annulation possible avec interdiction de solliciter un nouveau permis pendant 3 ans au plus (art. L231-2).",
+        "source": "penal-434-45"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Confiscation du véhicule encourue (art. L231-2 6°) : immobilisation et mise en fourrière avec l'autorisation préalable du procureur de la République (art. L325-1-1). Pas d'immobilisation provisoire sur autorisation du préfet : la confiscation n'est pas obligatoire et le cas n'est pas visé par l'art. L325-1-2.",
+        "source": "route-L325-1-1"
+      },
+      "note": "Le conducteur qui sait qu'il vient de causer ou d'occasionner un accident ne s'arrête pas et tente ainsi d'échapper à sa responsabilité pénale ou civile (art. 434-10 C. pénal) ; dégâts matériels seuls compris. Avec des blessures ou un décès : NATINF 24000, 34 et 35 (blessures ou homicide routiers avec délit de fuite)."
+    },
+    {
       "natinf": "21526",
       "titre": "Grand excès de vitesse : 50 km/h ou plus",
       "theme": "vitesse",
-      "rang": 26,
+      "rang": 30,
       "motsCles": [
         "grand exces",
         "exces de vitesse 50 km h",
@@ -1334,10 +1608,32 @@
       }
     },
     {
+      "natinf": "7886",
+      "titre": "Outrage à agent (gendarme, policier)",
+      "theme": "ordre-public",
+      "rang": 31,
+      "motsCles": [
+        "outrage",
+        "insulte gendarme",
+        "insulte policier",
+        "insulter un agent",
+        "doigt d honneur"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 1 an d'emprisonnement et 15 000 € d'amende (art. 433-5, 2e alinéa, C. pénal).",
+        "source": "penal-433-5"
+      },
+      "retention": null,
+      "suspension": null,
+      "immobilisation": null,
+      "note": "Paroles, gestes ou menaces, écrits ou images non rendus publics, ou envoi d'objets, adressés à une personne dépositaire de l'autorité publique dans l'exercice ou à l'occasion de ses missions, de nature à porter atteinte à sa dignité ou au respect dû à sa fonction (art. 433-5, rédaction issue de la loi n° 2026-796). En réunion : NATINF 20719."
+    },
+    {
       "natinf": "201",
       "titre": "Arrêt ou stationnement dangereux",
       "theme": "stationnement",
-      "rang": 27,
+      "rang": 32,
       "motsCles": [
         "stationnement dangereux",
         "arret dangereux",
@@ -1373,7 +1669,7 @@
       "natinf": "31089",
       "titre": "Stationnement sur le trottoir (voiture, utilitaire)",
       "theme": "stationnement",
-      "rang": 28,
+      "rang": 33,
       "motsCles": [
         "trottoir",
         "gare sur le trottoir",
@@ -1410,7 +1706,7 @@
       "natinf": "6124",
       "titre": "Pneu lisse ou déchiré",
       "theme": "telephone-equipements",
-      "rang": 29,
+      "rang": 34,
       "motsCles": [
         "pneu lisse",
         "pneu use",
@@ -1445,7 +1741,7 @@
       "natinf": "21200",
       "titre": "Stationnement sur une place handicapé (PMR)",
       "theme": "stationnement",
-      "rang": 30,
+      "rang": 35,
       "motsCles": [
         "place handicape",
         "pmr",
@@ -1483,7 +1779,7 @@
       "natinf": "6204",
       "titre": "Carte grise non présentée au contrôle",
       "theme": "papiers",
-      "rang": 31,
+      "rang": 36,
       "motsCles": [
         "carte grise non presentee",
         "oubli carte grise",
@@ -1515,10 +1811,47 @@
       "note": "Certificat d'immatriculation, récépissé provisoire ou photocopie dans les cas prévus par arrêté (art. R233-1 I 2°). Non présenté dans les 5 jours après invitation : NATINF 7554."
     },
     {
+      "natinf": "12931",
+      "titre": "Casque moto non porté ou non attaché (conducteur)",
+      "theme": "deux-roues-edpm",
+      "rang": 37,
+      "motsCles": [
+        "casque",
+        "sans casque",
+        "casque moto",
+        "casque non attache",
+        "moto sans casque"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R431-1).",
+        "source": "route-R431-1"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation possible du deux-roues à moteur dont le conducteur circule sans casque homologué ou sans l'avoir attaché (art. L431-1 et R431-1) ; sans justification de la cessation de l'infraction dans les 48 h, l'officier de police judiciaire peut la transformer en mise en fourrière (art. L431-1).",
+        "source": "route-L431-1"
+      },
+      "note": "Ne s'applique pas au conducteur qui porte la ceinture de sécurité d'un véhicule réceptionné avec ce dispositif (art. R431-1). Passager : NATINF 12933 ; cyclomoteur : 12932 ; tricycle ou quadricycle à moteur : 22921."
+    },
+    {
       "natinf": "256",
       "titre": "Circulation en sens interdit",
       "theme": "signalisation",
-      "rang": 32,
+      "rang": 38,
       "motsCles": [
         "sens interdit",
         "contresens",
@@ -1549,15 +1882,86 @@
       }
     },
     {
+      "natinf": "33362",
+      "titre": "Trottinette électrique à deux (passager)",
+      "theme": "deux-roues-edpm",
+      "rang": 39,
+      "motsCles": [
+        "trottinette a deux",
+        "passager trottinette",
+        "deux sur une trottinette"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R412-43-3).",
+        "source": "route-R412-43-3"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R412-43-3 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R412-43-3"
+      },
+      "note": "Un engin de déplacement personnel motorisé ne peut transporter que son conducteur (art. R412-43-3 III)."
+    },
+    {
+      "natinf": "33353",
+      "titre": "Trottinette électrique hors de la piste cyclable",
+      "theme": "deux-roues-edpm",
+      "rang": 40,
+      "motsCles": [
+        "trottinette hors piste cyclable",
+        "trottinette a cote de la piste cyclable"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R412-43-1).",
+        "source": "route-R412-43-1"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R412-43-1 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R412-43-1"
+      },
+      "note": "En agglomération, l'EDPM doit emprunter les bandes ou pistes cyclables ; en leur absence seulement, il peut aussi circuler sur les routes limitées à 50 km/h ou moins, dans les aires piétonnes (à l'allure du pas, sans gêner les piétons) et sur les accotements revêtus. Hors agglomération, il ne peut circuler que sur les voies vertes et les pistes cyclables (art. R412-43-1 I et II). Route interdite : NATINF 33354."
+    },
+    {
       "natinf": "31063",
       "titre": "Écouteurs ou oreillette au volant",
       "theme": "telephone-equipements",
-      "rang": 33,
+      "rang": 41,
       "motsCles": [
         "ecouteur",
         "oreillette",
         "casque audio",
-        "kit pieton"
+        "kit pieton",
+        "ecouteurs en trottinette",
+        "ecouteurs a velo"
       ],
       "amende": {
         "type": "AF",
@@ -1588,7 +1992,7 @@
       "natinf": "35274",
       "titre": "Excès de vitesse de moins de 5 km/h, limite au-dessus de 50",
       "theme": "vitesse",
-      "rang": 34,
+      "rang": 42,
       "motsCles": [
         "tres petit exces",
         "moins de 5 km h"
@@ -1621,7 +2025,7 @@
       "natinf": "35273",
       "titre": "Excès de vitesse de moins de 5 km/h, limite de 50 ou moins",
       "theme": "vitesse",
-      "rang": 35,
+      "rang": 43,
       "motsCles": [
         "tres petit exces"
       ],
@@ -1653,7 +2057,7 @@
       "natinf": "7544",
       "titre": "Carte grise pas au nom du nouveau propriétaire",
       "theme": "papiers",
-      "rang": 36,
+      "rang": 44,
       "motsCles": [
         "carte grise pas a son nom",
         "carte grise ancien proprietaire",
@@ -1686,10 +2090,29 @@
       "note": "Le nouveau propriétaire doit faire établir la carte grise à son nom dans le mois de la cession ; pendant ce mois, il circule avec le coupon rempli ou un certificat provisoire (art. R322-5 I et II)."
     },
     {
+      "natinf": "7887",
+      "titre": "Rébellion (résistance violente à un agent)",
+      "theme": "ordre-public",
+      "rang": 45,
+      "motsCles": [
+        "rebellion",
+        "resistance violente"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 2 ans d'emprisonnement et 30 000 € d'amende (art. 433-7 C. pénal).",
+        "source": "penal-433-7"
+      },
+      "retention": null,
+      "suspension": null,
+      "immobilisation": null,
+      "note": "Opposer une résistance violente à une personne dépositaire de l'autorité publique ou chargée d'une mission de service public agissant, dans l'exercice de ses fonctions, pour l'exécution des lois, des ordres de l'autorité publique, des décisions ou mandats de justice (art. 433-6). En réunion : NATINF 7889 ; avec arme : 7888."
+    },
+    {
       "natinf": "22872",
       "titre": "Conduite avec un permis de catégorie non adaptée",
       "theme": "papiers",
-      "rang": 37,
+      "rang": 46,
       "motsCles": [
         "mauvaise categorie",
         "categorie de permis",
@@ -1726,7 +2149,7 @@
       "natinf": "32050",
       "titre": "Vitres avant trop teintées",
       "theme": "telephone-equipements",
-      "rang": 38,
+      "rang": 47,
       "motsCles": [
         "vitre teintee",
         "vitres surteintees",
@@ -1759,10 +2182,45 @@
       "note": "Pare-brise et vitres latérales avant : transmission de la lumière d'au moins 70 % (art. R316-3)."
     },
     {
+      "natinf": "32034",
+      "titre": "Gants homologués non portés (conducteur de moto)",
+      "theme": "deux-roues-edpm",
+      "rang": 48,
+      "motsCles": [
+        "gants",
+        "sans gants",
+        "gants moto"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 45,
+        "forfaitaire": 68,
+        "majoree": 180,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R431-1-2).",
+        "source": "route-R431-1-2"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation possible : l'art. L431-1 vise le deux-roues à moteur dont le conducteur circule sans les équipements obligatoires destinés à garantir sa propre sécurité ; sans justification de la cessation de l'infraction dans les 48 h, l'officier de police judiciaire peut la transformer en mise en fourrière (art. L431-1). L'art. R431-1-2 ne la mentionne pas lui-même.",
+        "source": "route-L431-1"
+      },
+      "note": "Gants conformes à la réglementation des équipements de protection individuelle (art. R431-1-2). Ne s'applique pas aux véhicules équipés de portières et réceptionnés avec une ceinture que la personne porte. Passager : NATINF 32032 ; cyclomoteur : 32033 ; tricycle ou quadricycle à moteur : 32035."
+    },
+    {
       "natinf": "24028",
       "titre": "Plaque d'immatriculation illisible",
       "theme": "papiers",
-      "rang": 39,
+      "rang": 49,
       "motsCles": [
         "plaque illisible",
         "plaque sale",
@@ -1794,10 +2252,45 @@
       "note": "Chaque plaque doit être entretenue pour permettre la lecture des inscriptions (art. R317-8 III)."
     },
     {
+      "natinf": "12932",
+      "titre": "Casque non porté sur un scooter ou cyclomoteur (conducteur)",
+      "theme": "deux-roues-edpm",
+      "rang": 50,
+      "motsCles": [
+        "casque scooter",
+        "casque cyclo",
+        "scooter sans casque"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R431-1).",
+        "source": "route-R431-1"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation possible du deux-roues à moteur dont le conducteur circule sans casque homologué ou sans l'avoir attaché (art. L431-1 et R431-1) ; sans justification de la cessation de l'infraction dans les 48 h, l'officier de police judiciaire peut la transformer en mise en fourrière (art. L431-1).",
+        "source": "route-L431-1"
+      },
+      "note": "Ne s'applique pas au conducteur qui porte la ceinture de sécurité d'un véhicule réceptionné avec ce dispositif (art. R431-1). Scooter de plus de 50 cm³ (motocyclette) : NATINF 12931 ; passager : 12933."
+    },
+    {
       "natinf": "7542",
       "titre": "Plaque d'immatriculation absente",
       "theme": "papiers",
-      "rang": 40,
+      "rang": 51,
       "motsCles": [
         "sans plaque",
         "pas de plaque",
@@ -1833,7 +2326,7 @@
       "natinf": "51",
       "titre": "Refus de se soumettre au contrôle d'alcoolémie",
       "theme": "alcool-stup",
-      "rang": 41,
+      "rang": 52,
       "motsCles": [
         "refus de souffler",
         "refus ethylometre",
@@ -1862,10 +2355,34 @@
       }
     },
     {
+      "natinf": "90",
+      "titre": "Port d'un couteau ou d'une bombe lacrymogène (arme D)",
+      "theme": "ordre-public",
+      "rang": 53,
+      "motsCles": [
+        "couteau",
+        "port d arme",
+        "arme blanche",
+        "bombe lacrymogene"
+      ],
+      "amende": {
+        "type": "AFD",
+        "minoree": 400,
+        "forfaitaire": 500,
+        "majoree": 1000,
+        "exclusions": "Seulement si l'arme est remise volontairement à l'agent verbalisateur, pour transfert de propriété à l'État et destruction éventuelle ; jamais pour une arme à feu (art. L317-8 CSI). Exclue pour un mineur, en état de récidive légale ou si une autre infraction non éligible à l'amende forfaitaire est constatée en même temps (art. 495-17 CPP).",
+        "source": "csi-L317-8"
+      },
+      "retention": null,
+      "suspension": null,
+      "immobilisation": null,
+      "note": "Port hors du domicile, sans motif légitime, d'une arme blanche ou incapacitante de catégorie D, même régulièrement détenue ; les armes de faible dangerosité fixées par arrêté sont exclues (art. L317-8 3° CSI). Délit : 1 an d'emprisonnement et 15 000 € d'amende. Transport : NATINF 88 ; port à au moins deux personnes : NATINF 2061."
+    },
+    {
       "natinf": "11326",
       "titre": "Chevauchement de ligne continue",
       "theme": "signalisation",
-      "rang": 42,
+      "rang": 54,
       "motsCles": [
         "chevauchement",
         "mordre la ligne",
@@ -1897,10 +2414,47 @@
       "note": "Le chevauchement est autorisé pour dépasser un cycle, un cyclomobile léger ou un engin de déplacement personnel motorisé (art. R412-19)."
     },
     {
+      "natinf": "32805",
+      "titre": "Rodéo urbain (manœuvres dangereuses répétées)",
+      "theme": "comportements",
+      "rang": 55,
+      "motsCles": [
+        "rodeo",
+        "rodeo urbain",
+        "roue arriere",
+        "wheeling"
+      ],
+      "amende": {
+        "type": "AFD",
+        "minoree": 640,
+        "forfaitaire": 800,
+        "majoree": 1600,
+        "exclusions": "Possible y compris en cas de récidive (art. L236-1 I). Exclue pour un mineur ou si une autre infraction non éligible à l'amende forfaitaire est constatée en même temps (art. 495-17 CPP). Prévue pour le seul rodéo simple : pas d'amende forfaitaire en réunion ni avec une circonstance aggravante (art. L236-1 II à IV).",
+        "source": "route-L236-1"
+      },
+      "retention": {
+        "possible": true,
+        "precision": "Le permis est retenu à titre conservatoire en cas de rodéo (art. L224-1 I 9°).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative : après la rétention, le préfet peut la prononcer dans les 72 h, 6 mois au plus, durées portées au double lorsque le conducteur est un professionnel chargé du transport de personnes (art. L224-2 I 7° et II) ; sur PV, il peut aussi prononcer à titre provisoire la suspension, ou l'interdiction de conduire certains véhicules, y compris sans permis (art. L224-7), 6 mois au plus (art. L224-8). Judiciaire : 3 ans au plus ; annulation possible avec interdiction de solliciter un nouveau permis pendant 3 ans au plus ; interdiction de conduire certains véhicules, y compris sans permis, 5 ans au plus (art. L236-3).",
+        "source": "route-L236-3"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": true,
+        "fourriere": true,
+        "precision": "Confiscation obligatoire du véhicule (art. L236-3 1°) : immobilisation et mise en fourrière à titre provisoire avec l'autorisation préalable du préfet (art. L325-1-2 I 1°), ou enlèvement en vue de la confiscation avec l'autorisation du procureur (art. L236-1 I et L325-1-1) ; sans autorisation du procureur dans les 7 jours, le véhicule est restitué (art. L325-1-2 II). L'immobilisation peut aussi être prescrite selon les art. L325-1 à L325-3 (art. L236-3).",
+        "source": "route-L325-1-2"
+      },
+      "note": "Conduite répétant de façon intentionnelle des manœuvres qui violent des obligations particulières de sécurité ou de prudence du code de la route (art. L236-1 I). Délit : 2 ans d'emprisonnement et 30 000 € d'amende. En réunion : NATINF 32806 ; avec alcool, stupéfiants ou sans permis : NATINF 32807 à 32815 (3 ans, 45 000 €) ; incitation, organisation, promotion : NATINF 32817 à 32819 (art. L236-2)."
+    },
+    {
       "natinf": "31088",
       "titre": "Arrêt ou stationnement sur un passage piéton",
       "theme": "stationnement",
-      "rang": 43,
+      "rang": 56,
       "motsCles": [
         "gare sur le passage pieton",
         "stationnement passage pieton",
@@ -1932,10 +2486,45 @@
       "note": "Passages réservés à la traversée des piétons (art. R417-11 I 5°). Dans les 5 m en amont : NATINF 31092."
     },
     {
+      "natinf": "33350",
+      "titre": "Trottinette électrique débridée",
+      "theme": "deux-roues-edpm",
+      "rang": 57,
+      "motsCles": [
+        "trottinette debridee",
+        "edpm debride",
+        "debridage trottinette"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R317-23-1).",
+        "source": "route-R317-23-1"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation et mise en fourrière possibles (art. R317-23-1, renvoi aux art. L325-1 à L325-3). La confiscation peut être prononcée comme peine complémentaire, mais elle n'est pas obligatoire et il s'agit d'une contravention de 4e classe : ni l'art. L325-1-1 (délits et 5e classe) ni l'art. L325-1-2 ne s'appliquent.",
+        "source": "route-R317-23-1"
+      },
+      "note": "Engin transformé, ou muni d'un dispositif, pour dépasser la vitesse ou la puissance réglementaires ; un EDPM ne doit pas dépasser 25 km/h par construction (art. R317-23-1 et R311-1 6.15). Engin conçu pour dépasser 25 km/h : NATINF 33351 (5e classe)."
+    },
+    {
       "natinf": "7587",
       "titre": "Stationnement en double file",
       "theme": "stationnement",
-      "rang": 44,
+      "rang": 58,
       "motsCles": [
         "double file",
         "gare en double file"
@@ -1969,7 +2558,7 @@
       "natinf": "207",
       "titre": "Refus de priorité à droite",
       "theme": "signalisation",
-      "rang": 45,
+      "rang": 59,
       "motsCles": [
         "priorite a droite",
         "refus de priorite"
@@ -1999,10 +2588,46 @@
       }
     },
     {
+      "natinf": "24088",
+      "titre": "Circulation sur le trottoir (moto, scooter, vélo)",
+      "theme": "deux-roues-edpm",
+      "rang": 60,
+      "motsCles": [
+        "rouler sur le trottoir",
+        "scooter sur le trottoir",
+        "velo sur le trottoir",
+        "hors de la chaussee"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R412-7).",
+        "source": "route-R412-7"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R412-7 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R412-7"
+      },
+      "note": "Les véhicules doivent circuler sur la chaussée, sauf nécessité absolue ; ils peuvent franchir le trottoir pour rejoindre ou quitter un accès carrossable (art. R412-7 I). Les enfants de moins de 8 ans à vélo peuvent rouler sur le trottoir à l'allure du pas, sans gêner les piétons (art. R412-34 I bis). Qui conduit à la main un vélo, un cyclomoteur ou un EDPM est assimilé à un piéton (art. R412-34 II). Trottinette électrique : règles propres (art. R412-43-1), voir 33355."
+    },
+    {
       "natinf": "12523",
       "titre": "Camionnette (utilitaire léger) sans contrôle technique",
       "theme": "papiers",
-      "rang": 46,
+      "rang": 61,
       "motsCles": [
         "ct utilitaire",
         "controle technique utilitaire",
@@ -2035,10 +2660,30 @@
       "note": "Véhicule léger de catégorie N1 (marchandises, 3,5 t au plus) : même périodicité que les voitures (art. R323-22 I) ; contrôle complémentaire des émissions polluantes un an après chaque contrôle (art. R323-22 II)."
     },
     {
+      "natinf": "34423",
+      "titre": "Violences sur un gendarme sans ITT",
+      "theme": "ordre-public",
+      "rang": 62,
+      "motsCles": [
+        "violence gendarme",
+        "coup a un gendarme",
+        "frapper un gendarme"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 5 ans d'emprisonnement et 75 000 € d'amende (art. 222-14-5 I 2° C. pénal).",
+        "source": "penal-222-14-5"
+      },
+      "retention": null,
+      "suspension": null,
+      "immobilisation": null,
+      "note": "Violences sur un militaire de la gendarmerie dans l'exercice ou du fait de ses fonctions, sa qualité étant apparente ou connue de l'auteur (art. 222-14-5 I). Peines portées à 7 ans et 100 000 € avec une circonstance aggravante des 8° à 15° de l'art. 222-12 (réunion, arme, ivresse manifeste…), à 10 ans et 150 000 € avec deux. Policier : NATINF 34425 ; policier municipal : 34426."
+    },
+    {
       "natinf": "31060",
       "titre": "Alcool au volant en permis probatoire (0,2 g/l ou plus)",
       "theme": "alcool-stup",
-      "rang": 47,
+      "rang": 63,
       "motsCles": [
         "jeune permis",
         "permis probatoire",
@@ -2072,7 +2717,7 @@
       "natinf": "22988",
       "titre": "Refus de se soumettre au contrôle de stupéfiants",
       "theme": "alcool-stup",
-      "rang": 48,
+      "rang": 64,
       "motsCles": [
         "refus test salivaire",
         "refus depistage stupefiant",
@@ -2101,10 +2746,44 @@
       }
     },
     {
+      "natinf": "33351",
+      "titre": "Trottinette électrique de plus de 25 km/h par construction",
+      "theme": "deux-roues-edpm",
+      "rang": 65,
+      "motsCles": [
+        "trottinette trop rapide",
+        "trottinette puissante"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": null,
+        "forfaitaire": 200,
+        "majoree": 450,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R321-4-2).",
+        "source": "route-R321-4-2"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation et mise en fourrière possibles ; la confiscation peut aussi être prescrite (art. R321-4-2, renvoi aux art. L325-1 à L325-9). Pas d'immobilisation provisoire sur autorisation du préfet : la confiscation n'est pas obligatoire (art. L325-1-2).",
+        "source": "route-R321-4-2"
+      },
+      "note": "Circulation sur la voie publique avec un EDPM dont la vitesse maximale par construction dépasse 25 km/h (art. R321-4-2 et R311-1 6.15). Contravention de 5e classe : amende forfaitaire prévue par l'art. R48-1 II 7° CPP (200 €, majorée 450 € : art. R49 et R49-7 CPP). Minorée non confirmée : l'art. R49-8-5 CPP renvoie au II 6° de l'art. R48-1, qui ne cite pas l'art. R321-4-2 (cité au II 7°). Engin bridé puis transformé : NATINF 33350."
+    },
+    {
       "natinf": "6224",
       "titre": "Changement d'adresse non déclaré (carte grise)",
       "theme": "papiers",
-      "rang": 49,
+      "rang": 66,
       "motsCles": [
         "changement d adresse",
         "adresse carte grise",
@@ -2136,10 +2815,76 @@
       "note": "Déclaration dans le mois qui suit le changement de domicile (art. R322-7 I)."
     },
     {
+      "natinf": "12933",
+      "titre": "Casque non porté par le passager (moto, scooter)",
+      "theme": "deux-roues-edpm",
+      "rang": 67,
+      "motsCles": [
+        "passager sans casque",
+        "casque passager"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R431-1).",
+        "source": "route-R431-1"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. L431-1 ne vise que le conducteur, et l'art. R431-1 ne la prévoit pas pour le passager ; le cas n'est pas visé par l'art. L325-1-2.",
+        "source": "route-L431-1"
+      },
+      "note": "L'amende est due par le passager lui-même : l'art. R431-1 punit « tout conducteur ou passager »."
+    },
+    {
+      "natinf": "179",
+      "titre": "Refus de se soumettre aux vérifications (contrôle routier)",
+      "theme": "comportements",
+      "rang": 68,
+      "motsCles": [
+        "refus de controle",
+        "refus de verification"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 3 mois d'emprisonnement et 3 750 € d'amende (art. L233-2 I).",
+        "source": "route-L233-2"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : l'art. L224-1 I 8° ne vise que le refus d'obtempérer (art. L233-1 et L233-1-1). Refus des vérifications d'alcoolémie ou de stupéfiants : voir 51 et 22988.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Judiciaire : 3 ans au plus, pouvant être limitée à la conduite en dehors de l'activité professionnelle (art. L233-2 II).",
+        "source": "route-L233-2"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. L233-2 ne la prévoit pas ; la confiscation du véhicule n'est pas encourue (délit puni de 3 mois d'emprisonnement, art. 131-21 C. pénal), donc pas d'immobilisation sur autorisation du procureur (art. L325-1-1), et le cas n'est pas visé par l'art. L325-1-2.",
+        "source": "route-L233-2"
+      },
+      "note": "Refus de se soumettre aux vérifications prescrites concernant le véhicule ou la personne du conducteur (art. L233-2 I)."
+    },
+    {
       "natinf": "23762",
       "titre": "Stupéfiants et alcool au volant (dès 0,5 g/l ou 0,2 g/l)",
       "theme": "alcool-stup",
-      "rang": 50,
+      "rang": 69,
       "motsCles": [
         "stup et alcool",
         "alcool et cannabis"
@@ -2171,7 +2916,7 @@
       "natinf": "41",
       "titre": "Conduite en état d'ivresse manifeste",
       "theme": "alcool-stup",
-      "rang": 51,
+      "rang": 70,
       "motsCles": [
         "ivresse au volant",
         "ivre au volant"
@@ -2199,10 +2944,77 @@
       }
     },
     {
+      "natinf": "25124",
+      "titre": "Refus d'obtempérer mettant autrui en danger",
+      "theme": "comportements",
+      "rang": 71,
+      "motsCles": [
+        "refus d obtemperer aggrave",
+        "refus d obtemperer dangereux"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 5 ans d'emprisonnement et 75 000 € d'amende (art. L233-1-1 I).",
+        "source": "route-L233-1-1"
+      },
+      "retention": {
+        "possible": true,
+        "precision": "Le permis est retenu à titre conservatoire en cas de refus d'obtempérer (art. L224-1 I 8°).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative : après la rétention, le préfet peut la prononcer dans les 72 h, 6 mois au plus, pouvant être portée à 1 an, durées portées au double lorsque le conducteur est un professionnel chargé du transport de personnes (art. L224-2 I 6° et II) ; sur PV, il peut aussi la prononcer à titre provisoire (art. L224-7), 1 an au plus (art. L224-8). Judiciaire : annulation de plein droit du permis, avec interdiction d'en solliciter un nouveau pendant 5 ans au plus (art. L233-1-1 III) ; suspension de 5 ans au plus, sans sursis ni limitation à la conduite en dehors de l'activité professionnelle, également encourue (art. L233-1-1 II 1°).",
+        "source": "route-L233-1-1"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": true,
+        "fourriere": true,
+        "precision": "Confiscation obligatoire du véhicule (art. L233-1-1 II 2°) : immobilisation et mise en fourrière à titre provisoire avec l'autorisation préalable du préfet (art. L325-1-2 I 1° et 8°), ou avec celle du procureur (art. L325-1-1) ; sans autorisation du procureur dans les 7 jours, le véhicule est restitué (art. L325-1-2 II).",
+        "source": "route-L325-1-2"
+      },
+      "note": "Refus d'obtempérer commis dans des circonstances exposant directement autrui à un risque de mort ou de blessures pouvant entraîner une mutilation ou une infirmité permanente (art. L233-1-1 I). Agents exposés : NATINF 34489."
+    },
+    {
+      "natinf": "33361",
+      "titre": "Trottinette la nuit sans gilet ou équipement réfléchissant",
+      "theme": "deux-roues-edpm",
+      "rang": 72,
+      "motsCles": [
+        "trottinette sans gilet",
+        "gilet trottinette",
+        "trottinette de nuit"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 22,
+        "forfaitaire": 35,
+        "majoree": 75,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R412-43-3).",
+        "source": "route-R412-43-3"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R412-43-3 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R412-43-3"
+      },
+      "note": "La nuit, ou le jour par visibilité insuffisante : gilet de haute visibilité ou équipement rétro-réfléchissant (art. R412-43-3 II)."
+    },
+    {
       "natinf": "48",
       "titre": "Fausse plaque d'immatriculation",
       "theme": "papiers",
-      "rang": 52,
+      "rang": 73,
       "motsCles": [
         "fausse plaque",
         "faux numero",
@@ -2232,10 +3044,47 @@
       "note": "Usage d'une plaque portant un numéro, un nom ou un domicile faux ou supposé (art. L317-2 I). Numéro d'un autre véhicule, pouvant faire poursuivre un tiers : NATINF 25123."
     },
     {
+      "natinf": "28028",
+      "titre": "Scooter ou cyclomoteur débridé",
+      "theme": "deux-roues-edpm",
+      "rang": 74,
+      "motsCles": [
+        "debridage",
+        "debride",
+        "scooter debride",
+        "cyclo debride",
+        "kit 70"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R317-23-1).",
+        "source": "route-R317-23-1"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation et mise en fourrière possibles (art. R317-23-1, renvoi aux art. L325-1 à L325-3). La confiscation peut être prononcée comme peine complémentaire, mais elle n'est pas obligatoire et il s'agit d'une contravention de 4e classe : ni l'art. L325-1-1 (délits et 5e classe) ni l'art. L325-1-2 ne s'appliquent.",
+        "source": "route-R317-23-1"
+      },
+      "note": "Utilisation d'un cyclomoteur muni d'un dispositif, ou transformé, pour dépasser les limites de vitesse, de cylindrée ou de puissance de l'art. R311-1 (art. R317-23-1). Pot d'échappement modifié : NATINF 22658."
+    },
+    {
       "natinf": "213",
       "titre": "Vitesse non adaptée aux circonstances",
       "theme": "vitesse",
-      "rang": 53,
+      "rang": 75,
       "motsCles": [
         "vitesse excessive",
         "vitesse inadaptee",
@@ -2266,10 +3115,77 @@
       }
     },
     {
+      "natinf": "33355",
+      "titre": "Trottinette sur un trottoir autorisé : plus vite que le pas",
+      "theme": "deux-roues-edpm",
+      "rang": 76,
+      "motsCles": [
+        "trottinette trop vite sur le trottoir",
+        "allure du pas"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 22,
+        "forfaitaire": 35,
+        "majoree": 75,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R412-43-1).",
+        "source": "route-R412-43-1"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R412-43-1 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R412-43-1"
+      },
+      "note": "Seulement si l'autorité de police a autorisé les EDPM sur ce trottoir, à condition de rouler à l'allure du pas et sans gêner les piétons (art. R412-43-1 III 2° et V). Trottoir non autorisé : la circulation n'y est pas permise (art. R412-43-1 I), contravention de 4e classe (art. R412-43-1 V) ; l'édition d'octobre 2026 n'a pas de NATINF propre à ce cas : NATINF à confirmer."
+    },
+    {
+      "natinf": "33356",
+      "titre": "Trottinette sur un trottoir autorisé : gêne les piétons",
+      "theme": "deux-roues-edpm",
+      "rang": 77,
+      "motsCles": [
+        "trottinette gene les pietons"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 22,
+        "forfaitaire": 35,
+        "majoree": 75,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R412-43-1).",
+        "source": "route-R412-43-1"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R412-43-1 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R412-43-1"
+      },
+      "note": "Seulement si l'autorité de police a autorisé les EDPM sur ce trottoir (art. R412-43-1 III 2° et V). Trottoir non autorisé : voir la note de 33355."
+    },
+    {
       "natinf": "6096",
       "titre": "Distance de sécurité non respectée",
       "theme": "vitesse",
-      "rang": 54,
+      "rang": 78,
       "motsCles": [
         "interdistance",
         "coller",
@@ -2300,10 +3216,29 @@
       }
     },
     {
+      "natinf": "20719",
+      "titre": "Outrage à agent en réunion",
+      "theme": "ordre-public",
+      "rang": 79,
+      "motsCles": [
+        "outrage en reunion",
+        "outrage a plusieurs"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 2 ans d'emprisonnement et 30 000 € d'amende (art. 433-5, dernier alinéa, C. pénal).",
+        "source": "penal-433-5"
+      },
+      "retention": null,
+      "suspension": null,
+      "immobilisation": null,
+      "note": "Outrage à une personne dépositaire de l'autorité publique commis en réunion (art. 433-5, rédaction issue de la loi n° 2026-796). Outrage seul : NATINF 7886."
+    },
+    {
       "natinf": "25123",
       "titre": "Usurpation de plaque (doublette)",
       "theme": "papiers",
-      "rang": 55,
+      "rang": 80,
       "motsCles": [
         "doublette",
         "usurpation de plaque",
@@ -2337,7 +3272,7 @@
       "natinf": "7553",
       "titre": "Permis non présenté dans les 5 jours",
       "theme": "papiers",
-      "rang": 56,
+      "rang": 81,
       "motsCles": [
         "permis 5 jours",
         "presenter le permis sous 5 jours",
@@ -2369,10 +3304,67 @@
       "note": "Invitation à justifier dans un délai de 5 jours de la possession du permis (art. R233-1 V)."
     },
     {
+      "natinf": "32033",
+      "titre": "Gants non portés (conducteur de scooter ou cyclomoteur)",
+      "theme": "deux-roues-edpm",
+      "rang": 82,
+      "motsCles": [
+        "gants scooter",
+        "scooter sans gants"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 45,
+        "forfaitaire": 68,
+        "majoree": 180,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R431-1-2).",
+        "source": "route-R431-1-2"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation possible : l'art. L431-1 vise le deux-roues à moteur dont le conducteur circule sans les équipements obligatoires destinés à garantir sa propre sécurité ; sans justification de la cessation de l'infraction dans les 48 h, l'officier de police judiciaire peut la transformer en mise en fourrière (art. L431-1). L'art. R431-1-2 ne la mentionne pas lui-même.",
+        "source": "route-L431-1"
+      },
+      "note": "Gants conformes à la réglementation des équipements de protection individuelle (art. R431-1-2). Scooter de plus de 50 cm³ (motocyclette) : NATINF 32034 ; passager : 32032."
+    },
+    {
+      "natinf": "88",
+      "titre": "Transport d'un couteau ou d'une arme blanche (arme D)",
+      "theme": "ordre-public",
+      "rang": 83,
+      "motsCles": [
+        "transport d arme",
+        "couteau dans le vehicule",
+        "arme dans le coffre"
+      ],
+      "amende": {
+        "type": "AFD",
+        "minoree": 400,
+        "forfaitaire": 500,
+        "majoree": 1000,
+        "exclusions": "Seulement si l'arme est remise volontairement à l'agent verbalisateur, pour transfert de propriété à l'État et destruction éventuelle ; jamais pour une arme à feu (art. L317-8 CSI). Exclue pour un mineur, en état de récidive légale ou si une autre infraction non éligible à l'amende forfaitaire est constatée en même temps (art. 495-17 CPP).",
+        "source": "csi-L317-8"
+      },
+      "retention": null,
+      "suspension": null,
+      "immobilisation": null,
+      "note": "Transport sans motif légitime d'une arme blanche ou incapacitante de catégorie D, même régulièrement détenue ; les armes de faible dangerosité fixées par arrêté sont exclues (art. L317-8 3° CSI). Délit : 1 an d'emprisonnement et 15 000 € d'amende. Port sur soi : NATINF 90."
+    },
+    {
       "natinf": "6118",
       "titre": "Feu orange (jaune fixe) non respecté",
       "theme": "signalisation",
-      "rang": 57,
+      "rang": 84,
       "motsCles": [
         "feu orange",
         "feu jaune",
@@ -2404,10 +3396,44 @@
       "note": "Pas d'infraction si, à l'allumage du feu, le conducteur ne pouvait plus s'arrêter dans des conditions de sécurité suffisantes (art. R412-31)."
     },
     {
+      "natinf": "33352",
+      "titre": "Trottinettes électriques roulant de front sur la chaussée",
+      "theme": "deux-roues-edpm",
+      "rang": 85,
+      "motsCles": [
+        "trottinettes de front",
+        "trottinettes cote a cote"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R412-43-1).",
+        "source": "route-R412-43-1"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R412-43-1 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R412-43-1"
+      },
+      "note": "Les conducteurs d'EDPM ne doivent jamais rouler de front sur la chaussée (art. R412-43-1 I 1°) ; contravention de 4e classe (art. R412-43-1 V, 1er alinéa)."
+    },
+    {
       "natinf": "6102",
       "titre": "Dépassement par la droite",
       "theme": "signalisation",
-      "rang": 58,
+      "rang": 86,
       "motsCles": [
         "depassement a droite",
         "doubler par la droite",
@@ -2442,7 +3468,7 @@
       "natinf": "7554",
       "titre": "Carte grise non présentée dans les 5 jours",
       "theme": "papiers",
-      "rang": 59,
+      "rang": 87,
       "motsCles": [
         "carte grise 5 jours",
         "non justification carte grise"
@@ -2473,10 +3499,63 @@
       "note": "Invitation à justifier dans un délai de 5 jours de la possession du certificat d'immatriculation (art. R233-1 V)."
     },
     {
+      "natinf": "9921",
+      "titre": "Passager sans siège sur un deux-roues (moto, scooter, vélo)",
+      "theme": "deux-roues-edpm",
+      "rang": 88,
+      "motsCles": [
+        "passager sans siege",
+        "passager sur le guidon"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 22,
+        "forfaitaire": 35,
+        "majoree": 75,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R431-5).",
+        "source": "route-R431-5"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R431-5 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R431-5"
+      },
+      "note": "Le passager doit avoir un siège fixé au véhicule, différent de celui du conducteur ; la selle double ou la banquette compte pour deux sièges (art. R431-5). Enfant de moins de 5 ans : siège conçu à cet effet avec système de retenue (art. R431-11, NATINF 22927)."
+    },
+    {
+      "natinf": "34417",
+      "titre": "Violences sur un gendarme : ITT de 8 jours ou moins",
+      "theme": "ordre-public",
+      "rang": 89,
+      "motsCles": [
+        "gendarme blesse",
+        "itt gendarme"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 5 ans d'emprisonnement et 75 000 € d'amende (art. 222-14-5 I 2° C. pénal).",
+        "source": "penal-222-14-5"
+      },
+      "retention": null,
+      "suspension": null,
+      "immobilisation": null,
+      "note": "Violences sur un militaire de la gendarmerie dans l'exercice ou du fait de ses fonctions, sa qualité étant apparente ou connue de l'auteur (art. 222-14-5 I). Peines portées à 7 ans et 100 000 € avec une circonstance aggravante des 8° à 15° de l'art. 222-12 (réunion, arme, ivresse manifeste…), à 10 ans et 150 000 € avec deux. Sans ITT : NATINF 34423 ; plus de 8 jours : 34411."
+    },
+    {
       "natinf": "31091",
       "titre": "Stationnement sur une piste ou bande cyclable",
       "theme": "stationnement",
-      "rang": 60,
+      "rang": 90,
       "motsCles": [
         "piste cyclable",
         "bande cyclable",
@@ -2508,10 +3587,45 @@
       "note": "Vise l'arrêt comme le stationnement d'un véhicule motorisé, hors engins de déplacement personnel motorisés, cyclomobiles légers et cycles à pédalage assisté (art. R417-11 I 8° b). Voie verte : NATINF 31090."
     },
     {
+      "natinf": "33354",
+      "titre": "Trottinette électrique sur une route interdite",
+      "theme": "deux-roues-edpm",
+      "rang": 91,
+      "motsCles": [
+        "trottinette hors agglomeration",
+        "trottinette sur une route a 80",
+        "trottinette sur voie rapide"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R412-43-1).",
+        "source": "route-R412-43-1"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R412-43-1 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R412-43-1"
+      },
+      "note": "Interdites : hors agglomération, toutes les voies sauf les voies vertes et les pistes cyclables ; en agglomération, les routes limitées à plus de 50 km/h ; les voies interdites par l'autorité de police (art. R412-43-1 I, II et III 1°). L'autorité de police peut autoriser des routes limitées à 80 km/h ou moins, avec casque attaché, gilet ou équipement rétro-réfléchissant, éclairage complémentaire et feux de position allumés (art. R412-43-1 III 3° et IV ; casque : NATINF 33583)."
+    },
+    {
       "natinf": "22658",
       "titre": "Pot d'échappement modifié ou non entretenu",
       "theme": "telephone-equipements",
-      "rang": 61,
+      "rang": 92,
       "motsCles": [
         "pot",
         "echappement",
@@ -2544,10 +3658,73 @@
       }
     },
     {
+      "natinf": "32806",
+      "titre": "Rodéo urbain en réunion (à plusieurs)",
+      "theme": "comportements",
+      "rang": 93,
+      "motsCles": [
+        "rodeo en reunion",
+        "rodeo a plusieurs",
+        "rodeo en groupe"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle : elle n'est prévue que pour le rodéo simple (art. L236-1 I). Délit : 3 ans d'emprisonnement et 45 000 € d'amende (art. L236-1 II).",
+        "source": "route-L236-1"
+      },
+      "retention": {
+        "possible": true,
+        "precision": "Le permis est retenu à titre conservatoire en cas de rodéo (art. L224-1 I 9°).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative : après la rétention, le préfet peut la prononcer dans les 72 h, 6 mois au plus, durées portées au double lorsque le conducteur est un professionnel chargé du transport de personnes (art. L224-2 I 7° et II) ; sur PV, il peut aussi prononcer à titre provisoire la suspension, ou l'interdiction de conduire certains véhicules, y compris sans permis (art. L224-7), 6 mois au plus (art. L224-8). Judiciaire : 3 ans au plus ; annulation possible avec interdiction de solliciter un nouveau permis pendant 3 ans au plus ; interdiction de conduire certains véhicules, y compris sans permis, 5 ans au plus (art. L236-3).",
+        "source": "route-L236-3"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": true,
+        "fourriere": true,
+        "precision": "Confiscation obligatoire du véhicule (art. L236-3 1°) : immobilisation et mise en fourrière à titre provisoire avec l'autorisation préalable du préfet (art. L325-1-2 I 1°), ou enlèvement en vue de la confiscation avec l'autorisation du procureur (art. L236-1 I et L325-1-1) ; sans autorisation du procureur dans les 7 jours, le véhicule est restitué (art. L325-1-2 II). L'immobilisation peut aussi être prescrite selon les art. L325-1 à L325-3 (art. L236-3).",
+        "source": "route-L325-1-2"
+      },
+      "note": "Conduite répétant de façon intentionnelle des manœuvres qui violent des obligations particulières de sécurité ou de prudence du code de la route (art. L236-1 I). Commis en réunion (art. L236-1 II). Rodéo seul : NATINF 32805."
+    },
+    {
+      "natinf": "40251",
+      "titre": "Participation à un rassemblement de rodéos interdit",
+      "theme": "comportements",
+      "rang": 94,
+      "motsCles": [
+        "rassemblement rodeo",
+        "participation rodeo",
+        "rassemblement interdit"
+      ],
+      "amende": {
+        "type": "AFD",
+        "minoree": 250,
+        "forfaitaire": 300,
+        "majoree": 600,
+        "exclusions": "Exclue pour un mineur, en état de récidive légale ou si une autre infraction non éligible à l'amende forfaitaire est constatée en même temps (art. 495-17 CPP).",
+        "source": "csi-L211-18"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention au titre de cette infraction : cas non prévu à l'art. L224-1. Le conducteur qui fait lui-même un rodéo : voir 32805 (art. L224-1 I 9°).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Aucune peine complémentaire de suspension n'est prévue par l'art. L211-18 du code de la sécurité intérieure.",
+        "source": "csi-L211-18"
+      },
+      "immobilisation": null,
+      "note": "Participation à un rassemblement de véhicules à moteur pour des manœuvres ou performances motorisées, interdit par la police administrative pour troubles à l'ordre public, dont le caractère illégal a été porté à la connaissance du public (art. L211-17 et L211-18 CSI, rédaction issue de la loi n° 2026-798). Délit : 5 000 € d'amende. Organisation : NATINF 40250."
+    },
+    {
       "natinf": "217",
       "titre": "Changement de direction sans clignotant",
       "theme": "signalisation",
-      "rang": 62,
+      "rang": 95,
       "motsCles": [
         "clignotant",
         "pas de clignotant",
@@ -2578,10 +3755,47 @@
       }
     },
     {
+      "natinf": "2271",
+      "titre": "Entrave à la circulation (obstacle sur la route)",
+      "theme": "comportements",
+      "rang": 96,
+      "motsCles": [
+        "entrave",
+        "barrage",
+        "bloquer la route",
+        "objet sur la route"
+      ],
+      "amende": {
+        "type": "AFD",
+        "minoree": 640,
+        "forfaitaire": 800,
+        "majoree": 1600,
+        "exclusions": "Possible y compris en cas de récidive (art. L412-1). Exclue pour un mineur ou si une autre infraction non éligible à l'amende forfaitaire est constatée en même temps (art. 495-17 CPP). Pas de consignation préalable pour contester l'amende (art. L412-1).",
+        "source": "route-L412-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Judiciaire : 3 ans au plus, pouvant être limitée à la conduite en dehors de l'activité professionnelle (art. L412-1).",
+        "source": "route-L412-1"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Si le délit est commis à l'aide d'un véhicule : immobilisation et mise en fourrière possibles (art. L412-1, renvoi aux art. L325-1 à L325-3). À titre provisoire avec l'autorisation du préfet seulement si le véhicule a servi à déposer ou laisser sans nécessité sur la voie publique des objets qui entravent ou diminuent la liberté ou la sûreté de passage (art. L325-1-2 I 7° b).",
+        "source": "route-L412-1"
+      },
+      "note": "Placer ou tenter de placer sur une voie ouverte à la circulation publique un objet faisant obstacle au passage des véhicules, ou employer un moyen quelconque pour y mettre obstacle, en vue d'entraver ou de gêner la circulation (art. L412-1). Délit : 2 ans d'emprisonnement et 4 500 € d'amende."
+    },
+    {
       "natinf": "7586",
       "titre": "Stationnement devant une entrée de garage (bateau)",
       "theme": "stationnement",
-      "rang": 63,
+      "rang": 97,
       "motsCles": [
         "bateau",
         "entree carrossable",
@@ -2618,7 +3832,7 @@
       "natinf": "26963",
       "titre": "Écran allumé dans le champ de vision (vidéo, tablette)",
       "theme": "telephone-equipements",
-      "rang": 64,
+      "rang": 98,
       "motsCles": [
         "ecran",
         "video au volant",
@@ -2651,10 +3865,64 @@
       "note": "Contravention de 5e classe : amende forfaitaire prévue par l'art. R48-1 II 7° CPP (200 €, majorée 450 € : art. R49 et R49-7 CPP). Minorée non confirmée : l'art. R49-8-5 CPP renvoie au II 6° de l'art. R48-1, qui ne cite pas l'art. R412-6-2 (cité au II 7°). L'appareil est saisi ; sa confiscation est de plein droit en cas de condamnation. Les aides à la conduite ou à la navigation (GPS) ne sont pas visées."
     },
     {
+      "natinf": "7889",
+      "titre": "Rébellion en réunion",
+      "theme": "ordre-public",
+      "rang": 99,
+      "motsCles": [
+        "rebellion en reunion",
+        "rebellion a plusieurs"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 3 ans d'emprisonnement et 45 000 € d'amende (art. 433-7, 2e alinéa, C. pénal).",
+        "source": "penal-433-7"
+      },
+      "retention": null,
+      "suspension": null,
+      "immobilisation": null,
+      "note": "Rébellion (art. 433-6) commise en réunion. Rébellion seule : NATINF 7887."
+    },
+    {
+      "natinf": "33360",
+      "titre": "Enfant de moins de 14 ans en trottinette (accompagnant)",
+      "theme": "deux-roues-edpm",
+      "rang": 100,
+      "motsCles": [
+        "trottinette moins de 14 ans",
+        "enfant en trottinette",
+        "age minimum trottinette"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R412-43-3).",
+        "source": "route-R412-43-3"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R412-43-3 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R412-43-3"
+      },
+      "note": "Le conducteur d'un EDPM doit avoir au moins 14 ans. Seule est punie la personne d'au moins 18 ans qui accompagne le conducteur de moins de 14 ans et exerce sur lui une autorité de droit ou de fait (art. R412-43-3 I et IV)."
+    },
+    {
       "natinf": "11052",
       "titre": "Circulation de nuit sans éclairage (sans phares)",
       "theme": "telephone-equipements",
-      "rang": 65,
+      "rang": 101,
       "motsCles": [
         "sans phare",
         "sans lumiere",
@@ -2686,10 +3954,65 @@
       "note": "Vise la circulation la nuit, ou le jour par visibilité insuffisante, sans éclairage ni signalisation, dans un lieu sans éclairage public (art. R416-11)."
     },
     {
+      "natinf": "24085",
+      "titre": "Mise en danger d'autrui en conduisant",
+      "theme": "comportements",
+      "rang": 102,
+      "motsCles": [
+        "mise en danger",
+        "mise en danger de la vie d autrui",
+        "conduite dangereuse"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 1 an d'emprisonnement et 15 000 € d'amende (art. 223-1 C. pénal).",
+        "source": "penal-223-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention au titre de cette infraction : cas non prévu à l'art. L224-1. Elle reste possible pour une infraction constatée en même temps qui y figure (excès de 40 km/h ou plus, alcool, stupéfiants…).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Judiciaire : 5 ans au plus ; commise en conduisant un véhicule à moteur, elle ne peut être assortie du sursis ni limitée à la conduite en dehors de l'activité professionnelle ; annulation possible avec interdiction de solliciter un nouveau permis pendant 5 ans au plus ; interdiction de conduire certains véhicules, 5 ans au plus (art. 223-18 C. pénal).",
+        "source": "penal-223-18"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Confiscation du véhicule encourue s'il appartient au condamné (art. 223-18 8° C. pénal) : immobilisation et mise en fourrière avec l'autorisation préalable du procureur de la République (art. L325-1-1). Pas d'immobilisation provisoire sur autorisation du préfet : la confiscation n'est pas obligatoire et le cas n'est pas visé par l'art. L325-1-2.",
+        "source": "route-L325-1-1"
+      },
+      "note": "Exposer directement autrui à un risque immédiat de mort ou de blessures pouvant entraîner une mutilation ou une infirmité permanente, par la violation manifestement délibérée d'une obligation particulière de prudence ou de sécurité imposée par la loi ou le règlement (art. 223-1 C. pénal)."
+    },
+    {
+      "natinf": "6084",
+      "titre": "Tapage injurieux (bruit gênant, même de jour)",
+      "theme": "ordre-public",
+      "rang": 103,
+      "motsCles": [
+        "tapage injurieux",
+        "tapage diurne",
+        "bruit de jour"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": null,
+        "forfaitaire": 68,
+        "majoree": 180,
+        "source": "cpp-R48-1"
+      },
+      "retention": null,
+      "suspension": null,
+      "immobilisation": null,
+      "note": "Bruits ou tapages injurieux troublant la tranquillité d'autrui : contravention de 3e classe (art. R623-2 C. pénal). Amende forfaitaire : art. R48-1 I 9° a CPP ; pas de minorée (l'art. 529-7 CPP ne vise que le code de la route). Confiscation possible de la chose qui a servi à commettre l'infraction (art. R623-2)."
+    },
+    {
       "natinf": "22833",
       "titre": "Feu de croisement absent ou défectueux (phare grillé)",
       "theme": "telephone-equipements",
-      "rang": 66,
+      "rang": 104,
       "motsCles": [
         "phare grille",
         "ampoule grillee",
@@ -2720,10 +4043,29 @@
       }
     },
     {
+      "natinf": "23914",
+      "titre": "Menaces contre un agent (gendarme, policier)",
+      "theme": "ordre-public",
+      "rang": 105,
+      "motsCles": [
+        "menace gendarme",
+        "menacer un agent"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 3 ans d'emprisonnement et 45 000 € d'amende (art. 433-3, 1er alinéa, C. pénal).",
+        "source": "penal-433-3"
+      },
+      "retention": null,
+      "suspension": null,
+      "immobilisation": null,
+      "note": "Menace de commettre un crime ou un délit contre les personnes ou les biens, proférée contre une personne dépositaire de l'autorité publique dans l'exercice ou du fait de ses fonctions, sa qualité étant apparente ou connue de l'auteur (art. 433-3). Menace de mort : NATINF 23916."
+    },
+    {
       "natinf": "22837",
       "titre": "Feu stop absent ou défectueux",
       "theme": "telephone-equipements",
-      "rang": 67,
+      "rang": 106,
       "motsCles": [
         "feu stop",
         "stop grille",
@@ -2754,10 +4096,64 @@
       }
     },
     {
+      "natinf": "32032",
+      "titre": "Gants non portés par le passager (moto, scooter)",
+      "theme": "deux-roues-edpm",
+      "rang": 107,
+      "motsCles": [
+        "passager sans gants",
+        "gants passager"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 45,
+        "forfaitaire": 68,
+        "majoree": 180,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R431-1-2).",
+        "source": "route-R431-1-2"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. L431-1 ne vise que le conducteur, et l'art. R431-1-2 ne la prévoit pas pour le passager ; le cas n'est pas visé par l'art. L325-1-2.",
+        "source": "route-L431-1"
+      },
+      "note": "L'amende est due par le passager lui-même : l'art. R431-1-2 punit « tout conducteur ou passager »."
+    },
+    {
+      "natinf": "7993",
+      "titre": "Achat de stupéfiants (acquisition)",
+      "theme": "ordre-public",
+      "rang": 108,
+      "motsCles": [
+        "achat de stupefiant",
+        "acheter de la drogue",
+        "acheteur point de deal"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 10 ans d'emprisonnement et 7 500 000 € d'amende (art. 222-37 C. pénal).",
+        "source": "penal-222-37"
+      },
+      "retention": null,
+      "suspension": null,
+      "immobilisation": null,
+      "note": "Usage illicite de stupéfiants : NATINF 180 (amende forfaitaire délictuelle possible, art. L3421-1 CSP). Détention : NATINF 7991."
+    },
+    {
       "natinf": "22811",
       "titre": "Arrêt ou stationnement à un arrêt de bus",
       "theme": "stationnement",
-      "rang": 68,
+      "rang": 109,
       "motsCles": [
         "arret de bus",
         "arret d autobus",
@@ -2789,10 +4185,80 @@
       "note": "Emplacements réservés à l'arrêt ou au stationnement des véhicules de transport public de voyageurs ; un arrêté peut fixer des horaires où le stationnement est autorisé (art. R417-10 II 2°). Emplacement taxi : NATINF 21201."
     },
     {
+      "natinf": "33357",
+      "titre": "Trottinette électrique tractant une charge ou un véhicule",
+      "theme": "deux-roues-edpm",
+      "rang": 110,
+      "motsCles": [
+        "trottinette qui tire",
+        "tracter avec une trottinette",
+        "remorque trottinette"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 22,
+        "forfaitaire": 35,
+        "majoree": 75,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R412-43-2).",
+        "source": "route-R412-43-2"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R412-43-2 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R412-43-2"
+      },
+      "note": "Il est interdit au conducteur d'un EDPM de pousser ou de tracter une charge ou un véhicule (art. R412-43-2). Pousser : NATINF 33358."
+    },
+    {
+      "natinf": "33359",
+      "titre": "Trottinette accrochée à un véhicule (se faire remorquer)",
+      "theme": "deux-roues-edpm",
+      "rang": 111,
+      "motsCles": [
+        "s accrocher a un vehicule",
+        "se faire remorquer",
+        "trottinette accrochee"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 22,
+        "forfaitaire": 35,
+        "majoree": 75,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R412-43-2).",
+        "source": "route-R412-43-2"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R412-43-2 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R412-43-2"
+      },
+      "note": "Vise le conducteur de tout engin de déplacement personnel, motorisé ou non, qui se fait remorquer par un véhicule (art. R412-43-2, 2e alinéa ; art. R311-1 6.14)."
+    },
+    {
       "natinf": "7583",
       "titre": "Véhicule garé bloquant un autre véhicule",
       "theme": "stationnement",
-      "rang": 69,
+      "rang": 112,
       "motsCles": [
         "voiture bloquee",
         "bloque une voiture",
@@ -2827,7 +4293,7 @@
       "natinf": "6292",
       "titre": "Circulation sur la bande d'arrêt d'urgence (BAU)",
       "theme": "signalisation",
-      "rang": 70,
+      "rang": 113,
       "motsCles": [
         "bau",
         "rouler sur la bau",
@@ -2860,10 +4326,76 @@
       "note": "Franchir ou chevaucher sans nécessité absolue la ligne qui délimite la bande d'arrêt d'urgence : NATINF 28649 (art. R412-22)."
     },
     {
+      "natinf": "34489",
+      "titre": "Refus d'obtempérer mettant les agents en danger",
+      "theme": "comportements",
+      "rang": 114,
+      "motsCles": [
+        "foncer sur les gendarmes",
+        "refus d obtemperer gendarme en danger"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 7 ans d'emprisonnement et 100 000 € d'amende (art. L233-1-1 I, 2e alinéa).",
+        "source": "route-L233-1-1"
+      },
+      "retention": {
+        "possible": true,
+        "precision": "Le permis est retenu à titre conservatoire en cas de refus d'obtempérer (art. L224-1 I 8°).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative : après la rétention, le préfet peut la prononcer dans les 72 h, 6 mois au plus, pouvant être portée à 1 an, durées portées au double lorsque le conducteur est un professionnel chargé du transport de personnes (art. L224-2 I 6° et II) ; sur PV, il peut aussi la prononcer à titre provisoire (art. L224-7), 1 an au plus (art. L224-8). Judiciaire : annulation de plein droit du permis, avec interdiction d'en solliciter un nouveau pendant 5 ans au plus (art. L233-1-1 III) ; suspension de 5 ans au plus, sans sursis ni limitation à la conduite en dehors de l'activité professionnelle, également encourue (art. L233-1-1 II 1°).",
+        "source": "route-L233-1-1"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": true,
+        "fourriere": true,
+        "precision": "Confiscation obligatoire du véhicule (art. L233-1-1 II 2°) : immobilisation et mise en fourrière à titre provisoire avec l'autorisation préalable du préfet (art. L325-1-2 I 1° et 8°), ou avec celle du procureur (art. L325-1-1) ; sans autorisation du procureur dans les 7 jours, le véhicule est restitué (art. L325-1-2 II).",
+        "source": "route-L325-1-2"
+      },
+      "note": "Refus d'obtempérer commis dans des circonstances exposant directement les agents qui ont fait la sommation à un risque de mort ou de blessures pouvant entraîner une mutilation ou une infirmité permanente (art. L233-1-1 I, 2e alinéa)."
+    },
+    {
+      "natinf": "32253",
+      "titre": "Vélo : enfant passager de moins de 12 ans sans casque",
+      "theme": "deux-roues-edpm",
+      "rang": 115,
+      "motsCles": [
+        "casque velo enfant",
+        "enfant sans casque"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R431-1-3).",
+        "source": "route-R431-1-3"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R431-1-3 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R431-1-3"
+      },
+      "note": "Le conducteur d'au moins 18 ans doit s'assurer que son passager de moins de 12 ans porte un casque attaché (art. R431-1-3 II). Adulte qui accompagne un enfant cycliste de moins de 12 ans sans casque : NATINF 32254."
+    },
+    {
       "natinf": "28649",
       "titre": "Bande d'arrêt d'urgence : ligne franchie sans nécessité",
       "theme": "signalisation",
-      "rang": 71,
+      "rang": 116,
       "motsCles": [
         "bau",
         "bande d arret d urgence",
@@ -2898,7 +4430,7 @@
       "natinf": "32530",
       "titre": "Stationnement interdit par arrêté (panneau)",
       "theme": "stationnement",
-      "rang": 72,
+      "rang": 117,
       "motsCles": [
         "stationnement interdit",
         "panneau stationnement interdit",
@@ -2934,7 +4466,7 @@
       "natinf": "5708",
       "titre": "Conduite malgré une annulation du permis",
       "theme": "papiers",
-      "rang": 73,
+      "rang": 118,
       "motsCles": [
         "permis annule",
         "annulation du permis",
@@ -2964,10 +4496,36 @@
       "note": "Vise l'annulation judiciaire. Interdiction judiciaire d'obtenir le permis : NATINF 5709."
     },
     {
+      "natinf": "40250",
+      "titre": "Organisation d'un rassemblement de rodéos interdit",
+      "theme": "comportements",
+      "rang": 119,
+      "motsCles": [
+        "organisateur rodeo",
+        "organisation rassemblement interdit"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 3 ans d'emprisonnement et 75 000 € d'amende (art. L211-17 CSI).",
+        "source": "csi-L211-17"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention au titre de cette infraction : le 9° de l'art. L224-1 I ne vise que les art. L236-1 et L236-2 du code de la route. Organisation d'un rassemblement destiné à des rodéos en réunion (art. L236-2, NATINF 32818) : rétention possible (art. L224-1 I 9°).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Aucune peine complémentaire de suspension n'est prévue par l'art. L211-17 du code de la sécurité intérieure.",
+        "source": "csi-L211-17"
+      },
+      "immobilisation": null,
+      "note": "Organisation d'un rassemblement de véhicules à moteur pour des manœuvres ou performances motorisées dans des lieux non aménagés, en violation d'une interdiction de la police administrative pour troubles à l'ordre public (art. L211-17 CSI, rédaction issue de la loi n° 2026-798). Participation : NATINF 40251. Organisation d'un rassemblement destiné à des rodéos (code de la route) : NATINF 32818 (art. L236-2)."
+    },
+    {
       "natinf": "6246",
       "titre": "Conduite pendant la rétention du permis",
       "theme": "papiers",
-      "rang": 74,
+      "rang": 120,
       "motsCles": [
         "permis retenu",
         "retention du permis",
@@ -3001,7 +4559,7 @@
       "natinf": "8544",
       "titre": "Récidive d'alcool au volant (0,8 g/l ou plus)",
       "theme": "alcool-stup",
-      "rang": 75,
+      "rang": 121,
       "motsCles": [
         "recidive alcool"
       ],
@@ -3028,10 +4586,29 @@
       }
     },
     {
+      "natinf": "23916",
+      "titre": "Menaces de mort contre un agent (gendarme, policier)",
+      "theme": "ordre-public",
+      "rang": 122,
+      "motsCles": [
+        "menace de mort",
+        "menace de mort gendarme"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 5 ans d'emprisonnement et 75 000 € d'amende (art. 433-3, 5e alinéa, C. pénal).",
+        "source": "penal-433-3"
+      },
+      "retention": null,
+      "suspension": null,
+      "immobilisation": null,
+      "note": "Menace de mort, ou d'atteinte aux biens dangereuse pour les personnes, proférée contre une personne dépositaire de l'autorité publique dans l'exercice ou du fait de ses fonctions (art. 433-3)."
+    },
+    {
       "natinf": "6091",
       "titre": "Refus de priorité à l'entrée d'un rond-point",
       "theme": "signalisation",
-      "rang": 76,
+      "rang": 123,
       "motsCles": [
         "rond point",
         "giratoire",
@@ -3065,7 +4642,7 @@
       "natinf": "24090",
       "titre": "Circulation dans un couloir de bus",
       "theme": "signalisation",
-      "rang": 77,
+      "rang": 124,
       "motsCles": [
         "couloir de bus",
         "voie de bus",
@@ -3096,10 +4673,43 @@
       }
     },
     {
+      "natinf": "33358",
+      "titre": "Trottinette électrique poussant une charge ou un véhicule",
+      "theme": "deux-roues-edpm",
+      "rang": 125,
+      "motsCles": [
+        "pousser avec une trottinette"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 22,
+        "forfaitaire": 35,
+        "majoree": 75,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R412-43-2).",
+        "source": "route-R412-43-2"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R412-43-2 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R412-43-2"
+      },
+      "note": "Il est interdit au conducteur d'un EDPM de pousser ou de tracter une charge ou un véhicule (art. R412-43-2). Tracter : NATINF 33357."
+    },
+    {
       "natinf": "24030",
       "titre": "Plaque d'immatriculation non conforme",
       "theme": "papiers",
-      "rang": 78,
+      "rang": 126,
       "motsCles": [
         "plaque non conforme",
         "plaque fantaisie",
@@ -3134,7 +4744,7 @@
       "natinf": "28031",
       "titre": "Refus de priorité à un piéton qui veut traverser",
       "theme": "signalisation",
-      "rang": 79,
+      "rang": 127,
       "motsCles": [
         "pieton qui attend",
         "intention de traverser"
@@ -3164,10 +4774,29 @@
       }
     },
     {
+      "natinf": "7990",
+      "titre": "Transport de stupéfiants",
+      "theme": "ordre-public",
+      "rang": 128,
+      "motsCles": [
+        "transport de stupefiant",
+        "drogue dans le vehicule"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 10 ans d'emprisonnement et 7 500 000 € d'amende (art. 222-37 C. pénal).",
+        "source": "penal-222-37"
+      },
+      "retention": null,
+      "suspension": null,
+      "immobilisation": null,
+      "note": "Détention : NATINF 7991 ; usage illicite : NATINF 180 (amende forfaitaire délictuelle possible, art. L3421-1 CSP)."
+    },
+    {
       "natinf": "40246",
       "titre": "Conduite en ayant manifestement consommé des stupéfiants",
       "theme": "alcool-stup",
-      "rang": 80,
+      "rang": 129,
       "motsCles": [
         "stup manifeste",
         "defonce au volant"
@@ -3195,10 +4824,28 @@
       }
     },
     {
+      "natinf": "34411",
+      "titre": "Violences sur un gendarme : ITT de plus de 8 jours",
+      "theme": "ordre-public",
+      "rang": 130,
+      "motsCles": [
+        "gendarme gravement blesse"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 7 ans d'emprisonnement et 100 000 € d'amende (art. 222-14-5 I 1° C. pénal).",
+        "source": "penal-222-14-5"
+      },
+      "retention": null,
+      "suspension": null,
+      "immobilisation": null,
+      "note": "Violences sur un militaire de la gendarmerie dans l'exercice ou du fait de ses fonctions, sa qualité étant apparente ou connue de l'auteur (art. 222-14-5 I). Peines portées à 10 ans et 150 000 € avec une circonstance aggravante des 8° à 15° de l'art. 222-12 (réunion, arme, ivresse manifeste…)."
+    },
+    {
       "natinf": "35613",
       "titre": "Moto ou scooter sans contrôle technique",
       "theme": "papiers",
-      "rang": 81,
+      "rang": 131,
       "motsCles": [
         "ct moto",
         "controle technique moto",
@@ -3234,7 +4881,7 @@
       "natinf": "11057",
       "titre": "Dépassement sans visibilité (virage, sommet de côte)",
       "theme": "signalisation",
-      "rang": 82,
+      "rang": 132,
       "motsCles": [
         "depassement dangereux",
         "doubler dans un virage",
@@ -3268,7 +4915,7 @@
       "natinf": "10097",
       "titre": "Dépassement malgré un panneau d'interdiction",
       "theme": "signalisation",
-      "rang": 83,
+      "rang": 133,
       "motsCles": [
         "interdiction de depasser",
         "panneau interdiction de doubler"
@@ -3301,7 +4948,7 @@
       "natinf": "7543",
       "titre": "Véhicule jamais immatriculé (sans carte grise)",
       "theme": "papiers",
-      "rang": 84,
+      "rang": 134,
       "motsCles": [
         "sans carte grise",
         "pas de carte grise",
@@ -3337,7 +4984,7 @@
       "natinf": "31092",
       "titre": "Stationnement à moins de 5 m avant un passage piéton",
       "theme": "stationnement",
-      "rang": 85,
+      "rang": 135,
       "motsCles": [
         "5 metres passage pieton",
         "avant le passage pieton"
@@ -3371,7 +5018,7 @@
       "natinf": "29256",
       "titre": "Récidive de conduite après usage de stupéfiants",
       "theme": "alcool-stup",
-      "rang": 86,
+      "rang": 136,
       "motsCles": [
         "recidive stup"
       ],
@@ -3401,7 +5048,7 @@
       "natinf": "6093",
       "titre": "Circulation à gauche sur une route à double sens",
       "theme": "signalisation",
-      "rang": 87,
+      "rang": 137,
       "motsCles": [
         "rouler a gauche",
         "circulation a gauche"
@@ -3435,7 +5082,7 @@
       "natinf": "10093",
       "titre": "Intersection bloquée (engagé sans pouvoir dégager)",
       "theme": "signalisation",
-      "rang": 88,
+      "rang": 138,
       "motsCles": [
         "bloquer le carrefour",
         "carrefour bloque",
@@ -3470,7 +5117,7 @@
       "natinf": "21290",
       "titre": "Stationnement sur une place de livraison",
       "theme": "stationnement",
-      "rang": 89,
+      "rang": 139,
       "motsCles": [
         "livraison",
         "place livraison",
@@ -3505,7 +5152,7 @@
       "natinf": "11077",
       "titre": "Refus de priorité à un véhicule prioritaire (sirène)",
       "theme": "signalisation",
-      "rang": 90,
+      "rang": 140,
       "motsCles": [
         "vehicule prioritaire",
         "gyrophare",
@@ -3542,7 +5189,7 @@
       "natinf": "7557",
       "titre": "Usage d'un détecteur de radars",
       "theme": "vitesse",
-      "rang": 91,
+      "rang": 141,
       "motsCles": [
         "detecteur de radar",
         "anti radar"
@@ -3576,7 +5223,7 @@
       "natinf": "31093",
       "titre": "Stationnement devant une bouche d'incendie",
       "theme": "stationnement",
-      "rang": 92,
+      "rang": 142,
       "motsCles": [
         "bouche d incendie",
         "borne incendie",
@@ -3612,7 +5259,7 @@
       "natinf": "7560",
       "titre": "Stationnement abusif (plus de 7 jours)",
       "theme": "stationnement",
-      "rang": 93,
+      "rang": 143,
       "motsCles": [
         "stationnement abusif",
         "ventouse",
@@ -3648,7 +5295,7 @@
       "natinf": "22037",
       "titre": "Récidive de grand excès de vitesse (50 km/h ou plus)",
       "theme": "vitesse",
-      "rang": 94,
+      "rang": 144,
       "motsCles": [
         "recidive grand exces"
       ],
@@ -3681,7 +5328,7 @@
       "natinf": "26987",
       "titre": "Absence de gilet jaune dans le véhicule",
       "theme": "telephone-equipements",
-      "rang": 95,
+      "rang": 145,
       "motsCles": [
         "gilet jaune",
         "gilet haute visibilite"
@@ -3715,7 +5362,7 @@
       "natinf": "26986",
       "titre": "Absence de triangle de présignalisation",
       "theme": "telephone-equipements",
-      "rang": 96,
+      "rang": 146,
       "motsCles": [
         "triangle",
         "triangle de signalisation"
@@ -3749,7 +5396,7 @@
       "natinf": "7599",
       "titre": "Zone bleue : pas de disque de stationnement",
       "theme": "stationnement",
-      "rang": 97,
+      "rang": 147,
       "motsCles": [
         "zone bleue",
         "disque",
@@ -3785,7 +5432,7 @@
       "natinf": "31085",
       "titre": "Moto ou scooter stationné sur le trottoir",
       "theme": "stationnement",
-      "rang": 98,
+      "rang": 148,
       "motsCles": [
         "moto sur le trottoir",
         "scooter sur le trottoir",
@@ -3820,7 +5467,7 @@
       "natinf": "6114",
       "titre": "Feux de route maintenus en croisant un véhicule",
       "theme": "telephone-equipements",
-      "rang": 99,
+      "rang": 149,
       "motsCles": [
         "pleins phares",
         "feux de route",
@@ -3857,7 +5504,7 @@
       "natinf": "22890",
       "titre": "Feux de brouillard allumés sans raison",
       "theme": "telephone-equipements",
-      "rang": 100,
+      "rang": 150,
       "motsCles": [
         "antibrouillard",
         "feu de brouillard",
@@ -3892,7 +5539,7 @@
       "natinf": "6090",
       "titre": "Conducteur gêné pour conduire (passagers, objets)",
       "theme": "telephone-equipements",
-      "rang": 101,
+      "rang": 151,
       "motsCles": [
         "champ de vision",
         "objet genant",
@@ -3928,7 +5575,7 @@
       "natinf": "22812",
       "titre": "Stationnement devant une borne de recharge",
       "theme": "stationnement",
-      "rang": 102,
+      "rang": 152,
       "motsCles": [
         "borne de recharge",
         "borne electrique",
@@ -3963,7 +5610,7 @@
       "natinf": "40248",
       "titre": "Ivresse manifeste et stupéfiants manifestes au volant",
       "theme": "alcool-stup",
-      "rang": 103,
+      "rang": 153,
       "motsCles": [
         "ivresse et stup"
       ],
@@ -3993,7 +5640,7 @@
       "natinf": "9009",
       "titre": "Récidive de conduite en état d'ivresse manifeste",
       "theme": "alcool-stup",
-      "rang": 104,
+      "rang": 154,
       "motsCles": [
         "recidive ivresse"
       ],
@@ -4023,7 +5670,7 @@
       "natinf": "6168",
       "titre": "Pas d'attestation d'assurance (véhicule non immatriculé)",
       "theme": "papiers",
-      "rang": 105,
+      "rang": 155,
       "motsCles": [
         "attestation d assurance",
         "justificatif d assurance",
@@ -4058,7 +5705,7 @@
       "natinf": "22909",
       "titre": "Détecteur de radars dans le véhicule (détention)",
       "theme": "vitesse",
-      "rang": 106,
+      "rang": 156,
       "motsCles": [
         "detecteur de radar",
         "transport detecteur"
@@ -4092,7 +5739,7 @@
       "natinf": "6212",
       "titre": "Demi-tour ou marche arrière sur autoroute",
       "theme": "signalisation",
-      "rang": 107,
+      "rang": 157,
       "motsCles": [
         "demi tour autoroute",
         "marche arriere autoroute"
@@ -4125,7 +5772,7 @@
       "natinf": "32042",
       "titre": "Conduite sans permis avec un faux permis",
       "theme": "papiers",
-      "rang": 108,
+      "rang": 158,
       "motsCles": [
         "faux permis",
         "permis falsifie",
@@ -4158,7 +5805,7 @@
       "natinf": "25434",
       "titre": "Alcool au volant d'un bus ou d'un car (0,2 g/l ou plus)",
       "theme": "alcool-stup",
-      "rang": 109,
+      "rang": 159,
       "motsCles": [
         "transport en commun",
         "chauffeur de bus",
@@ -4192,7 +5839,7 @@
       "natinf": "6289",
       "titre": "Vitesse anormalement réduite (gêne la circulation)",
       "theme": "vitesse",
-      "rang": 110,
+      "rang": 160,
       "motsCles": [
         "trop lent",
         "voie de gauche"
@@ -4225,7 +5872,7 @@
       "natinf": "40276",
       "titre": "Véhicule immatriculé sur fausse déclaration (SIV)",
       "theme": "papiers",
-      "rang": 111,
+      "rang": 161,
       "motsCles": [
         "siv",
         "fausse declaration carte grise",

@@ -69,5 +69,10 @@
   "bateau": ["entree carrossable"],
   "zone bleue": ["dispositif controle duree"],
   "ventouse": ["stationnement abusif"],
-  "doublette": ["usurpation plaque"]
+  "doublette": ["usurpation plaque"],
+  "edpm": ["trottinette", "engin deplacement personnel motorise"],
+  "trotinette": ["trottinette", "engin deplacement personnel motorise"],
+  "scooter": ["cyclomoteur", "motocyclette"],
+  "mobylette": ["cyclomoteur"],
+  "velo": ["cycle"]
 }
