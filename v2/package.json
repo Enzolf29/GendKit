@@ -5,13 +5,17 @@
   "type": "module",
   "scripts": {
     "test": "node --test tests/*.test.mjs",
+    "predev": "node scripts/sync-data.mjs",
     "dev": "vite --port 5174",
+    "prebuild": "node scripts/sync-data.mjs",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
     "icons": "node scripts/make-beta-icons.mjs"
   },
   "dependencies": {
     "@fontsource/inter": "^5.3.1",
+    "dexie": "^4.4.7",
+    "dexie-react-hooks": "^4.4.0",
     "react": "^19.2.8",
     "react-dom": "^19.2.8"
   },

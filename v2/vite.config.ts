@@ -11,6 +11,7 @@ const base = process.env.VITE_BASE_PATH || '/'
 
 export default defineConfig({
   base,
+  server: { fs: { allow: ['..'] } },
   define: {
     __APP_VERSION__: JSON.stringify(pkg.version),
   },

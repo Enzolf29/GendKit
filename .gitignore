@@ -23,3 +23,6 @@ dev-dist
 *.njsproj
 *.sln
 *.sw?
+
+# v2 : copie de la nomenclature generee par scripts/sync-data.mjs
+v2/public/data/
