@@ -86,6 +86,10 @@
       "label": "Code de la route, art. R234-1",
       "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038954545"
     },
+    "route-R325-3": {
+      "label": "Code de la route, art. R325-3",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043128247"
+    },
     "route-R325-4": {
       "label": "Code de la route, art. R325-4",
       "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006841881"
@@ -180,8 +184,17 @@
         "precision": "Pas de rétention sous 40 km/h d'excès, sauf accident corporel ou usage simultané du téléphone tenu en main (art. L224-1 I 6° et 7°).",
         "source": "route-L224-1"
       },
-      "suspension": null,
-      "immobilisation": null
+      "suspension": {
+        "texte": "Pas de suspension judiciaire : elle n'est encourue qu'à partir de 30 km/h d'excès (art. R413-14 II). Administrative seulement après une rétention pour accident corporel ou usage simultané du téléphone tenu en main (art. L224-2 I 4° et 5°).",
+        "source": "route-R413-14"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Aucune immobilisation prévue pour cette infraction : elle n'est possible que dans les cas prévus par le code (art. R325-3).",
+        "source": "route-R325-3"
+      }
     },
     {
       "natinf": "23800",
@@ -221,8 +234,17 @@
         "precision": "Pas de rétention sous 40 km/h d'excès, sauf accident corporel ou usage simultané du téléphone tenu en main (art. L224-1 I 6° et 7°).",
         "source": "route-L224-1"
       },
-      "suspension": null,
-      "immobilisation": null
+      "suspension": {
+        "texte": "Pas de suspension judiciaire : elle n'est encourue qu'à partir de 30 km/h d'excès (art. R413-14 II). Administrative seulement après une rétention pour accident corporel ou usage simultané du téléphone tenu en main (art. L224-2 I 4° et 5°).",
+        "source": "route-R413-14"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Aucune immobilisation prévue pour cette infraction : elle n'est possible que dans les cas prévus par le code (art. R325-3).",
+        "source": "route-R325-3"
+      }
     },
     {
       "natinf": "11302",
@@ -244,8 +266,17 @@
         "precision": "Pas de rétention sous 40 km/h d'excès, sauf accident corporel ou usage simultané du téléphone tenu en main (art. L224-1 I 6° et 7°).",
         "source": "route-L224-1"
       },
-      "suspension": null,
-      "immobilisation": null
+      "suspension": {
+        "texte": "Pas de suspension judiciaire : elle n'est encourue qu'à partir de 30 km/h d'excès (art. R413-14 II). Administrative seulement après une rétention pour accident corporel ou usage simultané du téléphone tenu en main (art. L224-2 I 4° et 5°).",
+        "source": "route-R413-14"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Aucune immobilisation prévue pour cette infraction : elle n'est possible que dans les cas prévus par le code (art. R325-3).",
+        "source": "route-R325-3"
+      }
     },
     {
       "natinf": "210",
@@ -275,13 +306,13 @@
     },
     {
       "natinf": "13322",
-      "titre": "Alcool au volant de 0,5 à 0,8 g/l (0,25 à 0,4 mg/l air)",
+      "titre": "Alcool au volant de 0,5 à moins de 0,8 g/l de sang",
       "theme": "alcool-stup",
       "rang": 7,
       "motsCles": [
         "alcoolemie",
         "taux contraventionnel",
-        "0 25 mg"
+        "0 25 mg air"
       ],
       "amende": {
         "type": "AF",
@@ -296,7 +327,7 @@
         "source": "route-L224-1"
       },
       "suspension": {
-        "texte": "Judiciaire : 3 ans au plus (peine complémentaire), aménageable hors activité professionnelle.",
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 1 an au plus pour conduite sous l'empire d'un état alcoolique (art. L224-8). Judiciaire : 3 ans au plus (peine complémentaire), aménageable hors activité professionnelle.",
         "source": "route-R234-1"
       },
       "immobilisation": {
@@ -419,10 +450,16 @@
         "source": "route-L224-1"
       },
       "suspension": {
-        "texte": "Judiciaire : 3 ans au plus (peine complémentaire), aménageable hors activité professionnelle.",
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Judiciaire : 3 ans au plus (peine complémentaire), aménageable hors activité professionnelle.",
         "source": "route-R413-14"
       },
-      "immobilisation": null
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Aucune immobilisation prévue pour cette infraction : elle n'est possible que dans les cas prévus par le code (art. R325-3).",
+        "source": "route-R325-3"
+      }
     },
     {
       "natinf": "180",
@@ -442,12 +479,22 @@
         "exclusions": "Possible même en récidive. Exclue pour l'usage aggravé (art. L3421-1 al. 2), pour un mineur ou si une autre infraction non éligible est constatée en même temps (art. 495-17 CPP).",
         "source": "csp-L3421-1"
       },
-      "retention": null,
+      "retention": {
+        "possible": false,
+        "precision": "Sans objet : usage sans conduite. Si la personne conduisait, voir 23761 (art. L224-1 I 3° et 4°).",
+        "source": "route-L224-1"
+      },
       "suspension": {
         "texte": "Administrative, en cas de réitération : le préfet peut suspendre le permis à titre provisoire, 6 mois au plus (art. L224-7 et L224-8).",
         "source": "route-L224-7"
       },
-      "immobilisation": null
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Sans objet : infraction commise sans conduire un véhicule (art. R325-3).",
+        "source": "route-R325-3"
+      }
     },
     {
       "natinf": "21527",
@@ -473,7 +520,13 @@
         "texte": "Administrative : le préfet peut la prononcer dans les 72 h de la rétention, 6 mois au plus (art. L224-2). Judiciaire : 3 ans au plus (peine complémentaire), aménageable hors activité professionnelle.",
         "source": "route-R413-14"
       },
-      "immobilisation": null
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Aucune immobilisation prévue pour cette infraction : elle n'est possible que dans les cas prévus par le code (art. R325-3).",
+        "source": "route-R325-3"
+      }
     },
     {
       "natinf": "6252",
@@ -490,9 +543,22 @@
         "precision": "Pas d'amende forfaitaire : l'art. R3353-1 CSP ne figure pas dans la liste de l'art. R48-1 CPP. Contravention de 2e classe : 150 € au plus (art. 131-13 C. pénal).",
         "source": "cpp-R48-1"
       },
-      "retention": null,
-      "suspension": null,
-      "immobilisation": null,
+      "retention": {
+        "possible": false,
+        "precision": "Sans objet : pas de conduite. Si la personne conduisait, voir 41 (art. L224-1 I 2°).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Aucune : contravention sans conduite, sans peine complémentaire de suspension (art. R3353-1 CSP).",
+        "source": "csp-R3353-1"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Sans objet : infraction commise sans conduire un véhicule (art. R325-3).",
+        "source": "route-R325-3"
+      },
       "note": "Mesure de police : conduite au local de police ou en chambre de sûreté après examen médical, jusqu'à ce que la personne ait recouvré la raison (art. L3341-1 CSP)."
     },
     {
@@ -551,8 +617,17 @@
         "precision": "Pas de rétention sous 40 km/h d'excès, sauf accident corporel ou usage simultané du téléphone tenu en main (art. L224-1 I 6° et 7°).",
         "source": "route-L224-1"
       },
-      "suspension": null,
-      "immobilisation": null
+      "suspension": {
+        "texte": "Pas de suspension judiciaire : elle n'est encourue qu'à partir de 30 km/h d'excès (art. R413-14 II). Administrative seulement après une rétention pour accident corporel ou usage simultané du téléphone tenu en main (art. L224-2 I 4° et 5°).",
+        "source": "route-R413-14"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Aucune immobilisation prévue pour cette infraction : elle n'est possible que dans les cas prévus par le code (art. R325-3).",
+        "source": "route-R325-3"
+      }
     },
     {
       "natinf": "35273",
@@ -574,8 +649,17 @@
         "precision": "Pas de rétention sous 40 km/h d'excès, sauf accident corporel ou usage simultané du téléphone tenu en main (art. L224-1 I 6° et 7°).",
         "source": "route-L224-1"
       },
-      "suspension": null,
-      "immobilisation": null
+      "suspension": {
+        "texte": "Pas de suspension judiciaire : elle n'est encourue qu'à partir de 30 km/h d'excès (art. R413-14 II). Administrative seulement après une rétention pour accident corporel ou usage simultané du téléphone tenu en main (art. L224-2 I 4° et 5°).",
+        "source": "route-R413-14"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Aucune immobilisation prévue pour cette infraction : elle n'est possible que dans les cas prévus par le code (art. R325-3).",
+        "source": "route-R325-3"
+      }
     },
     {
       "natinf": "51",
@@ -632,7 +716,7 @@
         "source": "route-L224-1"
       },
       "suspension": {
-        "texte": "Judiciaire : 3 ans au plus (peine complémentaire), aménageable hors activité professionnelle.",
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 1 an au plus pour conduite sous l'empire d'un état alcoolique (art. L224-8). Judiciaire : 3 ans au plus (peine complémentaire), aménageable hors activité professionnelle.",
         "source": "route-R234-1"
       },
       "immobilisation": {
@@ -677,7 +761,7 @@
     },
     {
       "natinf": "23762",
-      "titre": "Conduite après usage de stupéfiants et alcool",
+      "titre": "Stupéfiants et alcool au volant (dès 0,5 g/l ou 0,2 g/l)",
       "theme": "alcool-stup",
       "rang": 22,
       "motsCles": [
@@ -686,7 +770,7 @@
       ],
       "amende": {
         "type": "aucune",
-        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 5 ans d'emprisonnement et 15 000 € d'amende.",
+        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 5 ans d'emprisonnement et 15 000 € d'amende, dès que l'alcool atteint les taux légaux ou réglementaires, y compris le taux contraventionnel de l'art. R234-1 (0,5 g/l, ou 0,2 g/l en permis probatoire, transport en commun ou éthylotest anti-démarrage).",
         "source": "route-L235-1"
       },
       "retention": {
@@ -704,7 +788,8 @@
         "fourriere": true,
         "precision": "Immobilisation et mise en fourrière à titre provisoire avec l'autorisation du préfet : confiscation obligatoire (art. L235-1 II 8°) et dépistage positif (art. L325-1-2 I 1° et 4°) ; de plein droit si l'état alcoolique délictuel est aussi établi à l'éthylomètre ; sans autorisation du procureur dans les 7 jours, le véhicule est restitué.",
         "source": "route-L325-1-2"
-      }
+      },
+      "note": "Stupéfiants avec un taux d'alcool contraventionnel (dès 0,5 g/l, ou 0,2 g/l pour un permis probatoire) : relever ce délit unique, et non 23761 + 13322 (art. L235-1 I)."
     },
     {
       "natinf": "41",
@@ -726,7 +811,7 @@
         "source": "route-L224-1"
       },
       "suspension": {
-        "texte": "Administrative : le préfet doit la prononcer dans les 72 h de la rétention (120 h si des vérifications ont été faites) ; 6 mois au plus, portés à 1 an notamment en cas d'état alcoolique, d'usage de stupéfiants ou de refus des vérifications (art. L224-2). Judiciaire : 5 ans au plus, non aménageable ; annulation possible (peines de l'art. L234-2 I).",
+        "texte": "Administrative : le préfet doit la prononcer dans les 72 h de la rétention (120 h si des vérifications ont été faites) ; 6 mois au plus, pouvant être portés à 1 an notamment en cas d'état alcoolique, d'usage de stupéfiants ou de refus des vérifications (art. L224-2). Judiciaire : 5 ans au plus, non aménageable ; annulation possible (peines de l'art. L234-2 I).",
         "source": "route-L237-2"
       },
       "immobilisation": {
@@ -759,8 +844,17 @@
         "precision": "Pas de rétention, sauf usage simultané du téléphone tenu en main (art. L224-1 I 7° ; liste à l'art. R224-19-1).",
         "source": "route-L224-1"
       },
-      "suspension": null,
-      "immobilisation": null
+      "suspension": {
+        "texte": "Pas de suspension judiciaire (art. R413-17). Administrative seulement après une rétention pour usage simultané du téléphone tenu en main (art. L224-2 I 5°).",
+        "source": "route-R413-17"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Aucune immobilisation prévue pour cette infraction : elle n'est possible que dans les cas prévus par le code (art. R325-3).",
+        "source": "route-R325-3"
+      }
     },
     {
       "natinf": "6096",
@@ -785,10 +879,16 @@
         "source": "route-L224-1"
       },
       "suspension": {
-        "texte": "Judiciaire : 3 ans au plus (peine complémentaire), aménageable hors activité professionnelle.",
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Judiciaire : 3 ans au plus (peine complémentaire), aménageable hors activité professionnelle.",
         "source": "route-R412-12"
       },
-      "immobilisation": null
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Aucune immobilisation prévue pour cette infraction : elle n'est possible que dans les cas prévus par le code (art. R325-3).",
+        "source": "route-R325-3"
+      }
     },
     {
       "natinf": "8544",
@@ -840,7 +940,7 @@
         "source": "route-L224-1"
       },
       "suspension": {
-        "texte": "Administrative : le préfet doit la prononcer dans les 72 h de la rétention (120 h si des vérifications ont été faites) ; 6 mois au plus, portés à 1 an notamment en cas d'état alcoolique, d'usage de stupéfiants ou de refus des vérifications (art. L224-2). Judiciaire : 5 ans au plus, sans sursis ni aménagement ; annulation possible (peines de l'art. L235-1 II).",
+        "texte": "Administrative : le préfet doit la prononcer dans les 72 h de la rétention (120 h si des vérifications ont été faites) ; 6 mois au plus, pouvant être portés à 1 an notamment en cas d'état alcoolique, d'usage de stupéfiants ou de refus des vérifications (art. L224-2). Judiciaire : 5 ans au plus, sans sursis ni aménagement ; annulation possible (peines de l'art. L235-1 II).",
         "source": "route-L237-2"
       },
       "immobilisation": {
@@ -897,9 +997,13 @@
         "majoree": 450,
         "source": "cpp-R48-1"
       },
-      "retention": null,
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
       "suspension": {
-        "texte": "Judiciaire : 3 ans au plus (peine complémentaire), aménageable hors activité professionnelle.",
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Judiciaire : 3 ans au plus (peine complémentaire), aménageable hors activité professionnelle.",
         "source": "route-R413-15"
       },
       "immobilisation": {
@@ -963,7 +1067,7 @@
         "source": "route-L224-1"
       },
       "suspension": {
-        "texte": "Administrative : le préfet doit la prononcer dans les 72 h de la rétention (120 h si des vérifications ont été faites) ; 6 mois au plus, portés à 1 an notamment en cas d'état alcoolique, d'usage de stupéfiants ou de refus des vérifications (art. L224-2). Judiciaire : 5 ans au plus, sans sursis ni aménagement ; annulation possible (peines de l'art. L235-1 II).",
+        "texte": "Administrative : le préfet doit la prononcer dans les 72 h de la rétention (120 h si des vérifications ont été faites) ; 6 mois au plus, pouvant être portés à 1 an notamment en cas d'état alcoolique, d'usage de stupéfiants ou de refus des vérifications (art. L224-2). Judiciaire : 5 ans au plus, sans sursis ni aménagement ; annulation possible (peines de l'art. L235-1 II).",
         "source": "route-L237-2"
       },
       "immobilisation": {
@@ -993,7 +1097,7 @@
         "source": "route-L224-1"
       },
       "suspension": {
-        "texte": "Annulation du permis de plein droit (art. L234-13, applicable par l'art. L237-4). Administrative : le préfet doit la prononcer dans les 72 h de la rétention (120 h si des vérifications ont été faites) ; 6 mois au plus, portés à 1 an notamment en cas d'état alcoolique, d'usage de stupéfiants ou de refus des vérifications (art. L224-2).",
+        "texte": "Annulation du permis de plein droit (art. L234-13, applicable par l'art. L237-4). Administrative : le préfet doit la prononcer dans les 72 h de la rétention (120 h si des vérifications ont été faites) ; 6 mois au plus, pouvant être portés à 1 an notamment en cas d'état alcoolique, d'usage de stupéfiants ou de refus des vérifications (art. L224-2).",
         "source": "route-L237-4"
       },
       "immobilisation": {
@@ -1020,9 +1124,13 @@
         "majoree": 450,
         "source": "cpp-R48-1"
       },
-      "retention": null,
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
       "suspension": {
-        "texte": "Judiciaire : 3 ans au plus (peine complémentaire), aménageable hors activité professionnelle.",
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Judiciaire : 3 ans au plus (peine complémentaire), aménageable hors activité professionnelle.",
         "source": "route-R413-15"
       },
       "immobilisation": {
@@ -1057,7 +1165,7 @@
         "source": "route-L224-1"
       },
       "suspension": {
-        "texte": "Judiciaire : 3 ans au plus (peine complémentaire), aménageable hors activité professionnelle.",
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 1 an au plus pour conduite sous l'empire d'un état alcoolique (art. L224-8). Judiciaire : 3 ans au plus (peine complémentaire), aménageable hors activité professionnelle.",
         "source": "route-R234-1"
       },
       "immobilisation": {
@@ -1084,9 +1192,22 @@
         "majoree": 75,
         "source": "cpp-R48-1"
       },
-      "retention": null,
-      "suspension": null,
-      "immobilisation": null
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Aucune : pas de peine complémentaire de suspension (art. R413-19).",
+        "source": "route-R413-19"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Aucune immobilisation prévue pour cette infraction : elle n'est possible que dans les cas prévus par le code (art. R325-3).",
+        "source": "route-R325-3"
+      }
     }
   ]
 }
