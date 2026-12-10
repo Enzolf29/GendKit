@@ -21,7 +21,7 @@ test('fichiers réels : aucune erreur', () => {
   assert.deepEqual(validateSynonymes(synRaw), [])
   assert.ok(COURANTES.length >= 5)
   assert.ok(THEMES.length === 9)
-  assert.ok(Object.keys(SOURCES).length >= 0)
+  assert.deepEqual(SOURCES, raw.sources)
   assert.equal(getCourante('23800')?.theme, 'telephone-equipements')
   assert.equal(getCourante('0'), undefined)
   assert.ok(SYNONYMES.portable.includes('telephone'))
@@ -97,4 +97,23 @@ test('synonymes requis par le cahier des charges', () => {
     'trottinette electrique': 'engin de deplacement personnel motorise', 'sans permis': 'sans permis de conduire', volant: 'conduisant' }
   for (const [k, v] of Object.entries(need)) assert.ok(SYNONYMES[k]?.includes(v), k)
   assert.deepEqual(SYNONYMES.volant, ['conduisant', 'conducteur', 'conduite'])
+})
+test('type d\'amende inconnu rejeté', () => {
+  const c5 = natinf.find((e) => e.nature === 'Contravention de classe 5').numero.trim()
+  assert.match(errs([base({ natinf: c5, amende: { ...af4, type: 'af' } })]).join(), /type/)
+  assert.match(errs([base({ amende: { ...af4, type: 'AFF' } })]).join(), /type/)
+})
+test('montants : entiers obligatoires', () => {
+  const afd = { type: 'AFD', minoree: 400, forfaitaire: 800, majoree: 1600, source: 's' }
+  assert.match(errs([base({ natinf: '6163', amende: { ...afd, minoree: '400', forfaitaire: '800' } })]).join(), /montant/)
+  assert.match(errs([base({ natinf: '6163', amende: { ...afd, majoree: 1600.5 } })]).join(), /montant/)
+  assert.match(errs([base({ natinf: '6163', amende: { ...afd, minoree: null } })]).join(), /montant/)
+  assert.match(errs([base({ amende: { ...af4, forfaitaire: '135' } })]).join(), /montant/)
+  assert.match(errs([base({ amende: { ...af4, minoree: 'x' } })]).join(), /montant/)
+})
+test('motsCles absent ou non tableau : erreur sans exception', () => {
+  const e1 = base(); delete e1.motsCles
+  assert.match(errs([e1, base({ natinf: '210', rang: 2, titre: '' })]).join(), /motsCles/)
+  assert.match(errs([e1, base({ natinf: '210', rang: 2, titre: '' })]).join(), /titre/)
+  assert.match(errs([base({ motsCles: 'telephone' })]).join(), /motsCles/)
 })

@@ -83,7 +83,8 @@ export function validateCourantes(data: CourantesFile, natinf: NatinfEntry[]): s
     seenRang.add(c.rang)
     if (!themes.has(c.theme)) errors.push(`${at} theme inconnu "${c.theme}"`)
     if (typeof c.titre !== 'string' || c.titre.trim() === '' || c.titre.length > 60) errors.push(`${at} titre vide ou de plus de 60 caractères`)
-    for (const m of c.motsCles) if (normalize(m) !== m || m === '') errors.push(`${at} motsCles non normalisé "${m}"`)
+    if (!Array.isArray(c.motsCles)) errors.push(`${at} motsCles absent ou n'est pas un tableau`)
+    else for (const m of c.motsCles) if (typeof m !== 'string' || normalize(m) !== m || m === '') errors.push(`${at} motsCles non normalisé "${m}"`)
 
     const fields: [string, { source: string } | null][] = [
       ['amende', c.amende], ['retention', c.retention], ['suspension', c.suspension], ['immobilisation', c.immobilisation],
@@ -93,6 +94,14 @@ export function validateCourantes(data: CourantesFile, natinf: NatinfEntry[]): s
     }
 
     const a = c.amende
+    if (a) {
+      const amounts: [string, unknown, boolean][] = [['forfaitaire', (a as { forfaitaire?: unknown }).forfaitaire, false], ['majoree', (a as { majoree?: unknown }).majoree, false], ['minoree', (a as { minoree?: unknown }).minoree, a.type === 'AF']]
+      if (a.type === 'AF' || a.type === 'AFD') {
+        for (const [k, v, nullable] of amounts) {
+          if (!(Number.isInteger(v) || (nullable && v === null))) errors.push(`${at} montant ${k} invalide (entier attendu)`)
+        }
+      } else if (a.type !== 'aucune') errors.push(`${at} amende type inconnu "${String((a as { type?: unknown }).type)}"`)
+    }
     if (a?.type === 'AF') {
       const m = /^Contravention de classe ([1-4])$/.exec(nat ?? '')
       const cl = m ? getAmendeClasse(nat as string) : undefined
