@@ -61,5 +61,15 @@
   "bau": ["bande arret urgence"],
   "contresens": ["sens interdit"],
   "couloir bus": ["voie reservee transport commun"],
-  "doubler": ["depassement"]
+  "doubler": ["depassement"],
+  "carte grise": ["certificat immatriculation"],
+  "cg": ["certificat immatriculation"],
+  "siv": ["systeme immatriculation vehicules"],
+  "pmr": ["personnes handicapees"],
+  "bateau": ["entree carrossable"],
+  "zone bleue": ["dispositif controle duree"],
+  "ventouse": ["stationnement abusif"],
+  "doublette": ["usurpation plaque"],
+  "gare": ["stationnement"],
+  "garee": ["stationnement"]
 }

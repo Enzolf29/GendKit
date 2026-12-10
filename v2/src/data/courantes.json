@@ -321,6 +321,106 @@
     "route-R416-6": {
       "label": "Code de la route, art. R416-6",
       "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842262"
+    },
+    "route-L221-2": {
+      "label": "Code de la route, art. L221-2",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039099784"
+    },
+    "route-L221-2-1": {
+      "label": "Code de la route, art. L221-2-1",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039099776"
+    },
+    "route-L223-5": {
+      "label": "Code de la route, art. L223-5",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039099768"
+    },
+    "route-L224-12": {
+      "label": "Code de la route, art. L224-12",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006840996"
+    },
+    "route-L224-16": {
+      "label": "Code de la route, art. L224-16",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039099750"
+    },
+    "route-L317-2": {
+      "label": "Code de la route, art. L317-2",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006841101"
+    },
+    "route-L317-4-1": {
+      "label": "Code de la route, art. L317-4-1",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006841108"
+    },
+    "route-L322-3": {
+      "label": "Code de la route, art. L322-3",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054725016"
+    },
+    "route-L324-2": {
+      "label": "Code de la route, art. L324-2",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724558"
+    },
+    "route-R317-8": {
+      "label": "Code de la route, art. R317-8",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051740218"
+    },
+    "route-R322-1": {
+      "label": "Code de la route, art. R322-1",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045025490"
+    },
+    "route-R322-5": {
+      "label": "Code de la route, art. R322-5",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035433240"
+    },
+    "route-R322-7": {
+      "label": "Code de la route, art. R322-7",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035433246"
+    },
+    "route-R323-1": {
+      "label": "Code de la route, art. R323-1",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053003281"
+    },
+    "route-R323-22": {
+      "label": "Code de la route, art. R323-22",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034075672"
+    },
+    "route-R323-27": {
+      "label": "Code de la route, art. R323-27",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048245860"
+    },
+    "route-R325-6": {
+      "label": "Code de la route, art. R325-6",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006841883"
+    },
+    "route-R417-3": {
+      "label": "Code de la route, art. R417-3",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030851507"
+    },
+    "route-R417-6": {
+      "label": "Code de la route, art. R417-6",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030851662"
+    },
+    "route-R417-9": {
+      "label": "Code de la route, art. R417-9",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842293"
+    },
+    "route-R417-10": {
+      "label": "Code de la route, art. R417-10",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045025551"
+    },
+    "route-R417-11": {
+      "label": "Code de la route, art. R417-11",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794500"
+    },
+    "route-R417-12": {
+      "label": "Code de la route, art. R417-12",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842300"
+    },
+    "assurances-R211-14": {
+      "label": "Code des assurances, art. R211-14",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048547657"
+    },
+    "assurances-L211-27": {
+      "label": "Code des assurances, art. L211-27",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048523661"
     }
   },
   "entries": [
@@ -612,18 +712,82 @@
       "theme": "papiers",
       "rang": 9,
       "motsCles": [
-        "assurance"
+        "assurance",
+        "defaut d assurance",
+        "sans assurance",
+        "pas assure",
+        "non assure",
+        "afd assurance"
       ],
-      "amende": null,
-      "retention": null,
-      "suspension": null,
-      "immobilisation": null
+      "amende": {
+        "type": "AFD",
+        "minoree": 400,
+        "forfaitaire": 500,
+        "majoree": 1000,
+        "exclusions": "Exclue pour un mineur, en état de récidive légale ou si une autre infraction non éligible à l'amende forfaitaire est constatée en même temps (art. 495-17 CPP).",
+        "source": "route-L324-2"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative possible sur PV : le préfet peut prononcer à titre provisoire la suspension du permis, ou l'interdiction de sa délivrance si le conducteur n'en est pas titulaire (art. L224-7), 6 mois au plus (art. L224-8). Judiciaire : 3 ans au plus, sans possibilité de la limiter à la conduite en dehors de l'activité professionnelle ; annulation possible avec interdiction de solliciter un nouveau permis pendant 3 ans au plus (art. L324-2 II). Conducteur non titulaire du permis : ces peines sont remplacées par l'interdiction d'obtenir le permis pour la même durée (art. L224-12).",
+        "source": "route-L324-2"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation possible (art. L324-2 III). Immobilisation et mise en fourrière avec l'autorisation préalable du procureur de la République, la confiscation du véhicule étant encourue (art. L324-2 II 7° et L325-1-1). Pas d'immobilisation provisoire sur autorisation du préfet : le défaut d'assurance seul n'est pas visé par l'art. L325-1-2.",
+        "source": "route-L325-1-1"
+      },
+      "note": "Délit : 3 750 € d'amende (art. L324-2 I). Les amendes forfaitaires pour défaut d'assurance sont affectées d'une majoration de 50 % perçue au profit du Fonds de garantie lors de leur recouvrement (art. L211-27 C. assurances). Les peines se cumulent, sans confusion, avec celles des autres infractions commises en conduisant (art. L324-2 I bis)."
+    },
+    {
+      "natinf": "7536",
+      "titre": "Conduite sans permis",
+      "theme": "papiers",
+      "rang": 10,
+      "motsCles": [
+        "sans permis",
+        "pas de permis",
+        "defaut de permis",
+        "jamais eu le permis",
+        "afd permis"
+      ],
+      "amende": {
+        "type": "AFD",
+        "minoree": 640,
+        "forfaitaire": 800,
+        "majoree": 1600,
+        "exclusions": "Exclue pour un mineur, en état de récidive légale ou si une autre infraction non éligible à l'amende forfaitaire est constatée en même temps (art. 495-17 CPP).",
+        "source": "route-L221-2"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1 (le conducteur n'a pas de permis).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension ni de mesure administrative : l'art. L221-2 ne prévoit pas la peine de suspension. Judiciaire : interdiction de conduire certains véhicules, y compris ceux pour lesquels le permis n'est pas exigé, 5 ans au plus (art. L221-2 II 4°).",
+        "source": "route-L221-2"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": true,
+        "fourriere": true,
+        "precision": "Immobilisation possible (art. L221-2 III) ; le véhicule peut repartir dès qu'un conducteur qualifié proposé par le conducteur ou le propriétaire peut le conduire (art. R325-4). Immobilisation et mise en fourrière à titre provisoire avec l'autorisation préalable du préfet (art. L325-1-2 I 2°) ; sans autorisation du procureur dans les 7 jours, le véhicule est restitué (art. L325-1-2 II).",
+        "source": "route-L325-1-2"
+      },
+      "note": "Délit : 1 an d'emprisonnement et 15 000 € d'amende (art. L221-2 I). Permis d'une autre catégorie : NATINF 22872. Permis suspendu, annulé ou invalidé : NATINF 5707, 5708, 22873. Faux permis : NATINF 32042."
     },
     {
       "natinf": "23761",
       "titre": "Conduite après usage de stupéfiants",
       "theme": "alcool-stup",
-      "rang": 10,
+      "rang": 11,
       "motsCles": [
         "stup au volant",
         "cannabis au volant",
@@ -656,7 +820,7 @@
       "natinf": "1247",
       "titre": "Alcool au volant : 0,8 g/l ou plus (0,4 mg/l air)",
       "theme": "alcool-stup",
-      "rang": 11,
+      "rang": 12,
       "motsCles": [
         "alcoolemie delictuelle",
         "taux delictuel",
@@ -688,20 +852,78 @@
       "natinf": "12522",
       "titre": "Voiture sans contrôle technique",
       "theme": "papiers",
-      "rang": 12,
+      "rang": 13,
       "motsCles": [
-        "controle technique"
+        "controle technique",
+        "ct",
+        "pas de ct",
+        "ct perime",
+        "ct depasse"
       ],
-      "amende": null,
-      "retention": null,
-      "suspension": null,
-      "immobilisation": null
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R323-1).",
+        "source": "route-R323-1"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation possible (art. R323-1) : elle prescrit la présentation du véhicule au contrôle technique, avec une fiche de circulation provisoire valable 7 jours ; les pièces sont restituées au vu d'un contrôle satisfaisant (art. R325-6). Mise en fourrière possible à défaut de présentation au contrôle ou si les réparations prescrites ne sont pas faites (art. R323-1).",
+        "source": "route-R323-1"
+      },
+      "note": "Véhicule léger : premier contrôle dans les 6 mois précédant les 4 ans de la première mise en circulation, puis tous les 2 ans ; 5 ans pour les véhicules de collection (art. R323-22). Camionnette : NATINF 12523 ; deux-roues : NATINF 35613."
+    },
+    {
+      "natinf": "5707",
+      "titre": "Conduite malgré une suspension du permis",
+      "theme": "papiers",
+      "rang": 14,
+      "motsCles": [
+        "permis suspendu",
+        "suspension de permis",
+        "conduite malgre suspension",
+        "roule suspendu"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 2 ans d'emprisonnement et 4 500 € d'amende.",
+        "source": "route-L224-16"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative possible sur PV : le préfet peut prononcer à titre provisoire la suspension du permis, ou l'interdiction de sa délivrance si le conducteur n'en est pas titulaire (art. L224-7), 6 mois au plus (art. L224-8). Judiciaire : 3 ans au plus, sans possibilité de la limiter à la conduite en dehors de l'activité professionnelle (art. L224-16 II 2°) ; annulation possible avec interdiction de solliciter un nouveau permis pendant 3 ans au plus (art. L224-16 III).",
+        "source": "route-L224-16"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation possible (art. L224-16 IV). Mise en fourrière avec l'autorisation préalable du procureur, la confiscation étant encourue (art. L325-1-1). Immobilisation et fourrière provisoires sur autorisation du préfet (art. L325-1-2 I 1°) seulement si la confiscation est obligatoire : elle ne l'est pas après une rétention ou une suspension administrative (art. L224-16 II 1°), elle l'est après une suspension judiciaire.",
+        "source": "route-L224-16"
+      },
+      "note": "Vise la suspension administrative ou judiciaire notifiée. Conduite pendant la rétention du permis : NATINF 6246 (même article)."
     },
     {
       "natinf": "11325",
       "titre": "Franchissement de ligne continue",
       "theme": "signalisation",
-      "rang": 13,
+      "rang": 15,
       "motsCles": [
         "ligne continue",
         "ligne blanche",
@@ -736,7 +958,7 @@
       "natinf": "11301",
       "titre": "Excès de vitesse de 30 à moins de 40 km/h",
       "theme": "vitesse",
-      "rang": 14,
+      "rang": 16,
       "motsCles": [
         "exces de vitesse 30 km h"
       ],
@@ -768,7 +990,7 @@
       "natinf": "180",
       "titre": "Usage de stupéfiants",
       "theme": "alcool-stup",
-      "rang": 15,
+      "rang": 17,
       "motsCles": [
         "consommation de stupefiant",
         "fumer un joint",
@@ -800,10 +1022,81 @@
       }
     },
     {
+      "natinf": "22873",
+      "titre": "Conduite malgré un permis invalidé (plus de points)",
+      "theme": "papiers",
+      "rang": 18,
+      "motsCles": [
+        "permis invalide",
+        "solde nul",
+        "zero point",
+        "plus de points",
+        "48si",
+        "invalidation"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 2 ans d'emprisonnement et 4 500 € d'amende (art. L223-5 III et V).",
+        "source": "route-L223-5"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative possible sur PV : le préfet peut prononcer à titre provisoire la suspension du permis, ou l'interdiction de sa délivrance si le conducteur n'en est pas titulaire (art. L224-7), 6 mois au plus (art. L224-8). Judiciaire : 3 ans au plus, pouvant être limitée à la conduite en dehors de l'activité professionnelle (art. L223-5 IV 1° et V) ; si le conducteur n'est pas titulaire du permis, interdiction d'obtenir sa délivrance pour la même durée (art. L224-12).",
+        "source": "route-L223-5"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation et mise en fourrière avec l'autorisation préalable du procureur de la République, la confiscation étant encourue (art. L223-5 IV 6° et L325-1-1). L'art. L223-5 ne prévoit pas lui-même l'immobilisation, et le cas n'est pas visé par l'art. L325-1-2 (confiscation non obligatoire).",
+        "source": "route-L325-1-1"
+      },
+      "note": "Après le retrait de la totalité des points, l'intéressé reçoit l'injonction de remettre son permis au préfet et perd le droit de conduire (art. L223-5 I). Refus de remettre le permis : NATINF 11049."
+    },
+    {
+      "natinf": "6227",
+      "titre": "Permis de conduire non présenté au contrôle",
+      "theme": "papiers",
+      "rang": 19,
+      "motsCles": [
+        "permis non presente",
+        "oubli du permis",
+        "pas le permis sur soi"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": null,
+        "forfaitaire": 11,
+        "majoree": 33,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R233-1).",
+        "source": "route-R233-1"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R233-1 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R233-1"
+      },
+      "note": "Titre numérique ou physique (art. R233-1 I 1°). Perte ou vol : le récépissé de déclaration tient lieu de titre 2 mois au plus (art. R233-1 II). Non présenté dans les 5 jours après invitation : NATINF 7553."
+    },
+    {
       "natinf": "12930",
       "titre": "Ceinture non attachée par un passager",
       "theme": "telephone-equipements",
-      "rang": 16,
+      "rang": 20,
       "motsCles": [
         "ceinture passager",
         "passager non attache"
@@ -837,7 +1130,7 @@
       "natinf": "11065",
       "titre": "Enfant non attaché ou sans siège auto",
       "theme": "telephone-equipements",
-      "rang": 17,
+      "rang": 21,
       "motsCles": [
         "siege auto",
         "rehausseur",
@@ -874,7 +1167,7 @@
       "natinf": "202",
       "titre": "Refus de priorité à un piéton engagé",
       "theme": "signalisation",
-      "rang": 18,
+      "rang": 22,
       "motsCles": [
         "pieton",
         "passage pieton",
@@ -910,7 +1203,7 @@
       "natinf": "21527",
       "titre": "Excès de vitesse de 40 à moins de 50 km/h",
       "theme": "vitesse",
-      "rang": 19,
+      "rang": 23,
       "motsCles": [
         "exces de vitesse 40 km h"
       ],
@@ -942,7 +1235,7 @@
       "natinf": "6252",
       "titre": "Ivresse publique manifeste (IPM)",
       "theme": "alcool-stup",
-      "rang": 20,
+      "rang": 24,
       "motsCles": [
         "ivresse publique",
         "degrisement",
@@ -975,7 +1268,7 @@
       "natinf": "6111",
       "titre": "Cédez-le-passage non respecté",
       "theme": "signalisation",
-      "rang": 21,
+      "rang": 25,
       "motsCles": [
         "cedez le passage",
         "refus de priorite cedez",
@@ -1009,7 +1302,7 @@
       "natinf": "21526",
       "titre": "Grand excès de vitesse : 50 km/h ou plus",
       "theme": "vitesse",
-      "rang": 22,
+      "rang": 26,
       "motsCles": [
         "grand exces",
         "exces de vitesse 50 km h",
@@ -1041,10 +1334,81 @@
       }
     },
     {
+      "natinf": "201",
+      "titre": "Arrêt ou stationnement dangereux",
+      "theme": "stationnement",
+      "rang": 27,
+      "motsCles": [
+        "stationnement dangereux",
+        "arret dangereux",
+        "gare dans un virage"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": null,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle (art. R417-9).",
+        "source": "route-R417-9"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation et mise en fourrière possibles si le conducteur ou le titulaire du certificat d'immatriculation est absent ou refuse, malgré l'injonction des agents, de faire cesser le stationnement (art. R417-9, renvoi aux art. L325-1 à L325-3).",
+        "source": "route-R417-9"
+      },
+      "note": "Sont notamment dangereux, par visibilité insuffisante, l'arrêt et le stationnement près des intersections, virages, sommets de côte et passages à niveau (art. R417-9). Pas d'amende minorée pour l'arrêt et le stationnement (art. R49-8-5 CPP)."
+    },
+    {
+      "natinf": "31089",
+      "titre": "Stationnement sur le trottoir (voiture, utilitaire)",
+      "theme": "stationnement",
+      "rang": 28,
+      "motsCles": [
+        "trottoir",
+        "gare sur le trottoir",
+        "stationnement trottoir",
+        "voiture sur le trottoir"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": null,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R417-11).",
+        "source": "route-R417-11"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation et mise en fourrière possibles si le conducteur ou le titulaire du certificat d'immatriculation est absent ou refuse, malgré l'injonction des agents, de faire cesser le stationnement (art. R417-11, renvoi aux art. L325-1 à L325-3).",
+        "source": "route-R417-11"
+      },
+      "note": "Vise l'arrêt comme le stationnement d'un véhicule motorisé ; non visés : engins de déplacement personnel motorisés, cyclomobiles légers, cycles à pédalage assisté (art. R417-11 I 8° a). Moto, tricycle ou cyclomoteur : NATINF 31085 à 31087 (2e classe)."
+    },
+    {
       "natinf": "6124",
       "titre": "Pneu lisse ou déchiré",
       "theme": "telephone-equipements",
-      "rang": 23,
+      "rang": 29,
       "motsCles": [
         "pneu lisse",
         "pneu use",
@@ -1076,10 +1440,82 @@
       }
     },
     {
+      "natinf": "21200",
+      "titre": "Stationnement sur une place handicapé (PMR)",
+      "theme": "stationnement",
+      "rang": 30,
+      "motsCles": [
+        "place handicape",
+        "pmr",
+        "place pmr",
+        "stationnement handicape",
+        "carte handicape"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": null,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R417-11).",
+        "source": "route-R417-11"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation et mise en fourrière possibles si le conducteur ou le titulaire du certificat d'immatriculation est absent ou refuse, malgré l'injonction des agents, de faire cesser le stationnement (art. R417-11, renvoi aux art. L325-1 à L325-3).",
+        "source": "route-R417-11"
+      },
+      "note": "Vise l'arrêt comme le stationnement sur les emplacements réservés aux véhicules portant la carte mobilité inclusion « stationnement pour personnes handicapées » ou l'ancienne carte de stationnement (art. R417-11 I 3°)."
+    },
+    {
+      "natinf": "6204",
+      "titre": "Carte grise non présentée au contrôle",
+      "theme": "papiers",
+      "rang": 31,
+      "motsCles": [
+        "carte grise non presentee",
+        "oubli carte grise",
+        "pas la carte grise"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": null,
+        "forfaitaire": 11,
+        "majoree": 33,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R233-1).",
+        "source": "route-R233-1"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R233-1 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R233-1"
+      },
+      "note": "Certificat d'immatriculation, récépissé provisoire ou photocopie dans les cas prévus par arrêté (art. R233-1 I 2°). Non présenté dans les 5 jours après invitation : NATINF 7554."
+    },
+    {
       "natinf": "256",
       "titre": "Circulation en sens interdit",
       "theme": "signalisation",
-      "rang": 24,
+      "rang": 32,
       "motsCles": [
         "sens interdit",
         "contresens",
@@ -1113,7 +1549,7 @@
       "natinf": "31063",
       "titre": "Écouteurs ou oreillette au volant",
       "theme": "telephone-equipements",
-      "rang": 25,
+      "rang": 33,
       "motsCles": [
         "ecouteur",
         "oreillette",
@@ -1149,7 +1585,7 @@
       "natinf": "35274",
       "titre": "Excès de vitesse de moins de 5 km/h, limite au-dessus de 50",
       "theme": "vitesse",
-      "rang": 26,
+      "rang": 34,
       "motsCles": [
         "tres petit exces",
         "moins de 5 km h"
@@ -1182,7 +1618,7 @@
       "natinf": "35273",
       "titre": "Excès de vitesse de moins de 5 km/h, limite de 50 ou moins",
       "theme": "vitesse",
-      "rang": 27,
+      "rang": 35,
       "motsCles": [
         "tres petit exces"
       ],
@@ -1211,10 +1647,83 @@
       }
     },
     {
+      "natinf": "7544",
+      "titre": "Carte grise pas au nom du nouveau propriétaire",
+      "theme": "papiers",
+      "rang": 36,
+      "motsCles": [
+        "carte grise pas a son nom",
+        "carte grise ancien proprietaire",
+        "changement de proprietaire",
+        "mutation"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R322-5).",
+        "source": "route-R322-5"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation possible (art. R322-5 IV) ; sans justification de la cessation de l'infraction dans les 48 h, l'officier de police judiciaire peut la transformer en mise en fourrière (art. R325-11).",
+        "source": "route-R322-5"
+      },
+      "note": "Le nouveau propriétaire doit faire établir la carte grise à son nom dans le mois de la cession ; pendant ce mois, il circule avec le coupon rempli ou un certificat provisoire (art. R322-5 I et II)."
+    },
+    {
+      "natinf": "22872",
+      "titre": "Conduite avec un permis de catégorie non adaptée",
+      "theme": "papiers",
+      "rang": 37,
+      "motsCles": [
+        "mauvaise categorie",
+        "categorie de permis",
+        "permis b moto",
+        "permis non valable pour ce vehicule"
+      ],
+      "amende": {
+        "type": "AFD",
+        "minoree": 640,
+        "forfaitaire": 800,
+        "majoree": 1600,
+        "exclusions": "Exclue pour un mineur, en état de récidive légale ou si une autre infraction non éligible à l'amende forfaitaire est constatée en même temps (art. 495-17 CPP).",
+        "source": "route-L221-2"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension ni de mesure administrative : l'art. L221-2 ne prévoit pas la peine de suspension. Judiciaire : interdiction de conduire certains véhicules, y compris ceux pour lesquels le permis n'est pas exigé, 5 ans au plus (art. L221-2 II 4°).",
+        "source": "route-L221-2"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": true,
+        "fourriere": true,
+        "precision": "Immobilisation possible (art. L221-2 III) ; le véhicule peut repartir dès qu'un conducteur qualifié proposé par le conducteur ou le propriétaire peut le conduire (art. R325-4). Immobilisation et mise en fourrière à titre provisoire avec l'autorisation préalable du préfet (art. L325-1-2 I 2°) ; sans autorisation du procureur dans les 7 jours, le véhicule est restitué (art. L325-1-2 II).",
+        "source": "route-L325-1-2"
+      },
+      "note": "Même délit que la conduite sans permis (art. L221-2 I : permis correspondant à la catégorie du véhicule). Aucun permis : NATINF 7536."
+    },
+    {
       "natinf": "32050",
       "titre": "Vitres avant trop teintées",
       "theme": "telephone-equipements",
-      "rang": 28,
+      "rang": 38,
       "motsCles": [
         "vitre teintee",
         "vitres surteintees",
@@ -1247,10 +1756,81 @@
       "note": "Pare-brise et vitres latérales avant : transmission de la lumière d'au moins 70 % (art. R316-3)."
     },
     {
+      "natinf": "24028",
+      "titre": "Plaque d'immatriculation illisible",
+      "theme": "papiers",
+      "rang": 39,
+      "motsCles": [
+        "plaque illisible",
+        "plaque sale",
+        "plaque abimee"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R317-8).",
+        "source": "route-R317-8"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation possible (art. R317-8 VII, qui renvoie aux art. L325-1 à L325-3) ; sans justification de la cessation de l'infraction dans les 48 h, l'officier de police judiciaire peut la transformer en mise en fourrière (art. R325-11).",
+        "source": "route-R317-8"
+      },
+      "note": "Chaque plaque doit être entretenue pour permettre la lecture des inscriptions (art. R317-8 III)."
+    },
+    {
+      "natinf": "7542",
+      "titre": "Plaque d'immatriculation absente",
+      "theme": "papiers",
+      "rang": 40,
+      "motsCles": [
+        "sans plaque",
+        "pas de plaque",
+        "defaut de plaque",
+        "plaque absente"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R317-8).",
+        "source": "route-R317-8"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation possible (art. R317-8 VII, qui renvoie aux art. L325-1 à L325-3) ; sans justification de la cessation de l'infraction dans les 48 h, l'officier de police judiciaire peut la transformer en mise en fourrière (art. R325-11).",
+        "source": "route-R317-8"
+      },
+      "note": "Deux plaques, avant et arrière ; une seule, à l'arrière, pour les motos, tricycles, quadricycles et cyclomoteurs (art. R317-8 I)."
+    },
+    {
       "natinf": "51",
       "titre": "Refus de se soumettre au contrôle d'alcoolémie",
       "theme": "alcool-stup",
-      "rang": 29,
+      "rang": 41,
       "motsCles": [
         "refus de souffler",
         "refus ethylometre",
@@ -1282,7 +1862,7 @@
       "natinf": "11326",
       "titre": "Chevauchement de ligne continue",
       "theme": "signalisation",
-      "rang": 30,
+      "rang": 42,
       "motsCles": [
         "chevauchement",
         "mordre la ligne",
@@ -1314,10 +1894,79 @@
       "note": "Le chevauchement est autorisé pour dépasser un cycle, un cyclomobile léger ou un engin de déplacement personnel motorisé (art. R412-19)."
     },
     {
+      "natinf": "31088",
+      "titre": "Arrêt ou stationnement sur un passage piéton",
+      "theme": "stationnement",
+      "rang": 43,
+      "motsCles": [
+        "gare sur le passage pieton",
+        "stationnement passage pieton",
+        "arret sur passage pieton"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": null,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R417-11).",
+        "source": "route-R417-11"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation et mise en fourrière possibles si le conducteur ou le titulaire du certificat d'immatriculation est absent ou refuse, malgré l'injonction des agents, de faire cesser le stationnement (art. R417-11, renvoi aux art. L325-1 à L325-3).",
+        "source": "route-R417-11"
+      },
+      "note": "Passages réservés à la traversée des piétons (art. R417-11 I 5°). Dans les 5 m en amont : NATINF 31092."
+    },
+    {
+      "natinf": "7587",
+      "titre": "Stationnement en double file",
+      "theme": "stationnement",
+      "rang": 44,
+      "motsCles": [
+        "double file",
+        "gare en double file"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": null,
+        "forfaitaire": 35,
+        "majoree": 75,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R417-10).",
+        "source": "route-R417-10"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation et mise en fourrière possibles si le conducteur ou le propriétaire du véhicule est absent ou refuse, malgré l'injonction des agents, de faire cesser le stationnement (art. R417-10, renvoi aux art. L325-1 à L325-3).",
+        "source": "route-R417-10"
+      },
+      "note": "Ne vise que le stationnement, pas l'arrêt. Non visés : engins de déplacement personnel, cycles à deux roues, cyclomoteurs à deux roues, motos sans side-car (art. R417-10 III 2°)."
+    },
+    {
       "natinf": "207",
       "titre": "Refus de priorité à droite",
       "theme": "signalisation",
-      "rang": 31,
+      "rang": 45,
       "motsCles": [
         "priorite a droite",
         "refus de priorite"
@@ -1347,10 +1996,46 @@
       }
     },
     {
+      "natinf": "12523",
+      "titre": "Camionnette (utilitaire léger) sans contrôle technique",
+      "theme": "papiers",
+      "rang": 46,
+      "motsCles": [
+        "ct utilitaire",
+        "controle technique utilitaire",
+        "camionnette",
+        "fourgonnette"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R323-1).",
+        "source": "route-R323-1"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation possible (art. R323-1) : elle prescrit la présentation du véhicule au contrôle technique, avec une fiche de circulation provisoire valable 7 jours ; les pièces sont restituées au vu d'un contrôle satisfaisant (art. R325-6). Mise en fourrière possible à défaut de présentation au contrôle ou si les réparations prescrites ne sont pas faites (art. R323-1).",
+        "source": "route-R323-1"
+      },
+      "note": "Véhicule léger de catégorie N1 (marchandises, 3,5 t au plus) : même périodicité que les voitures (art. R323-22 I) ; contrôle complémentaire des émissions polluantes un an après chaque contrôle (art. R323-22 II)."
+    },
+    {
       "natinf": "31060",
       "titre": "Alcool au volant en permis probatoire (0,2 g/l ou plus)",
       "theme": "alcool-stup",
-      "rang": 32,
+      "rang": 47,
       "motsCles": [
         "jeune permis",
         "permis probatoire",
@@ -1384,7 +2069,7 @@
       "natinf": "22988",
       "titre": "Refus de se soumettre au contrôle de stupéfiants",
       "theme": "alcool-stup",
-      "rang": 33,
+      "rang": 48,
       "motsCles": [
         "refus test salivaire",
         "refus depistage stupefiant",
@@ -1413,10 +2098,45 @@
       }
     },
     {
+      "natinf": "6224",
+      "titre": "Changement d'adresse non déclaré (carte grise)",
+      "theme": "papiers",
+      "rang": 49,
+      "motsCles": [
+        "changement d adresse",
+        "adresse carte grise",
+        "demenagement"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R322-7).",
+        "source": "route-R322-7"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R322-7 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R322-7"
+      },
+      "note": "Déclaration dans le mois qui suit le changement de domicile (art. R322-7 I)."
+    },
+    {
       "natinf": "23762",
       "titre": "Stupéfiants et alcool au volant (dès 0,5 g/l ou 0,2 g/l)",
       "theme": "alcool-stup",
-      "rang": 34,
+      "rang": 50,
       "motsCles": [
         "stup et alcool",
         "alcool et cannabis"
@@ -1448,7 +2168,7 @@
       "natinf": "41",
       "titre": "Conduite en état d'ivresse manifeste",
       "theme": "alcool-stup",
-      "rang": 35,
+      "rang": 51,
       "motsCles": [
         "ivresse au volant",
         "ivre au volant"
@@ -1476,10 +2196,43 @@
       }
     },
     {
+      "natinf": "48",
+      "titre": "Fausse plaque d'immatriculation",
+      "theme": "papiers",
+      "rang": 52,
+      "motsCles": [
+        "fausse plaque",
+        "faux numero",
+        "plaque bidon"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 5 ans d'emprisonnement et 3 750 € d'amende.",
+        "source": "route-L317-2"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative possible sur PV : le préfet peut prononcer à titre provisoire la suspension du permis, ou l'interdiction de sa délivrance si le conducteur n'en est pas titulaire (art. L224-7), 6 mois au plus (art. L224-8). Judiciaire : 3 ans au plus, pouvant être limitée à la conduite en dehors de l'activité professionnelle (art. L317-2 II).",
+        "source": "route-L317-2"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation et mise en fourrière avec l'autorisation préalable du procureur de la République, la confiscation étant encourue (art. L317-2 II et L325-1-1). Véhicule muni de fausses plaques : la fourrière ne peut être prescrite que par un officier de police judiciaire de la police ou de la gendarmerie, ou avec son accord exprès (art. R325-14 II).",
+        "source": "route-L325-1-1"
+      },
+      "note": "Usage d'une plaque portant un numéro, un nom ou un domicile faux ou supposé (art. L317-2 I). Numéro d'un autre véhicule, pouvant faire poursuivre un tiers : NATINF 25123."
+    },
+    {
       "natinf": "213",
       "titre": "Vitesse non adaptée aux circonstances",
       "theme": "vitesse",
-      "rang": 36,
+      "rang": 53,
       "motsCles": [
         "vitesse excessive",
         "vitesse inadaptee",
@@ -1513,7 +2266,7 @@
       "natinf": "6096",
       "titre": "Distance de sécurité non respectée",
       "theme": "vitesse",
-      "rang": 37,
+      "rang": 54,
       "motsCles": [
         "interdistance",
         "coller",
@@ -1544,10 +2297,79 @@
       }
     },
     {
+      "natinf": "25123",
+      "titre": "Usurpation de plaque (doublette)",
+      "theme": "papiers",
+      "rang": 55,
+      "motsCles": [
+        "doublette",
+        "usurpation de plaque",
+        "plaque d un autre vehicule",
+        "vehicule double"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 7 ans d'emprisonnement et 30 000 € d'amende.",
+        "source": "route-L317-4-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative possible sur PV : le préfet peut prononcer à titre provisoire la suspension du permis, ou l'interdiction de sa délivrance si le conducteur n'en est pas titulaire (art. L224-7), 6 mois au plus (art. L224-8). Judiciaire : 3 ans au plus, sans possibilité de la limiter à la conduite en dehors de l'activité professionnelle ; annulation possible avec interdiction de solliciter un nouveau permis pendant 3 ans au plus (art. L317-4-1 II).",
+        "source": "route-L317-4-1"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation et mise en fourrière avec l'autorisation préalable du procureur de la République, la confiscation étant encourue (art. L317-4-1 II 3° et L325-1-1).",
+        "source": "route-L325-1-1"
+      },
+      "note": "Plaque portant le numéro attribué à un autre véhicule, dans des circonstances qui ont déterminé ou auraient pu déterminer des poursuites contre un tiers (art. L317-4-1 I). Sinon : fausse plaque, NATINF 48."
+    },
+    {
+      "natinf": "7553",
+      "titre": "Permis non présenté dans les 5 jours",
+      "theme": "papiers",
+      "rang": 56,
+      "motsCles": [
+        "permis 5 jours",
+        "presenter le permis sous 5 jours",
+        "non justification permis"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R233-1).",
+        "source": "route-R233-1"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R233-1 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R233-1"
+      },
+      "note": "Invitation à justifier dans un délai de 5 jours de la possession du permis (art. R233-1 V)."
+    },
+    {
       "natinf": "6118",
       "titre": "Feu orange (jaune fixe) non respecté",
       "theme": "signalisation",
-      "rang": 38,
+      "rang": 57,
       "motsCles": [
         "feu orange",
         "feu jaune",
@@ -1582,7 +2404,7 @@
       "natinf": "6102",
       "titre": "Dépassement par la droite",
       "theme": "signalisation",
-      "rang": 39,
+      "rang": 58,
       "motsCles": [
         "depassement a droite",
         "doubler par la droite",
@@ -1614,10 +2436,79 @@
       "note": "Le dépassement par la droite est obligatoire pour un véhicule qui a signalé qu'il tournait à gauche (art. R414-6 II)."
     },
     {
+      "natinf": "7554",
+      "titre": "Carte grise non présentée dans les 5 jours",
+      "theme": "papiers",
+      "rang": 59,
+      "motsCles": [
+        "carte grise 5 jours",
+        "non justification carte grise"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R233-1).",
+        "source": "route-R233-1"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R233-1 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R233-1"
+      },
+      "note": "Invitation à justifier dans un délai de 5 jours de la possession du certificat d'immatriculation (art. R233-1 V)."
+    },
+    {
+      "natinf": "31091",
+      "titre": "Stationnement sur une piste ou bande cyclable",
+      "theme": "stationnement",
+      "rang": 60,
+      "motsCles": [
+        "piste cyclable",
+        "bande cyclable",
+        "gare sur la piste cyclable"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": null,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R417-11).",
+        "source": "route-R417-11"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation et mise en fourrière possibles si le conducteur ou le titulaire du certificat d'immatriculation est absent ou refuse, malgré l'injonction des agents, de faire cesser le stationnement (art. R417-11, renvoi aux art. L325-1 à L325-3).",
+        "source": "route-R417-11"
+      },
+      "note": "Vise l'arrêt comme le stationnement d'un véhicule motorisé, hors engins de déplacement personnel motorisés, cyclomobiles légers et cycles à pédalage assisté (art. R417-11 I 8° b). Voie verte : NATINF 31090."
+    },
+    {
       "natinf": "22658",
       "titre": "Pot d'échappement modifié ou non entretenu",
       "theme": "telephone-equipements",
-      "rang": 40,
+      "rang": 61,
       "motsCles": [
         "pot",
         "echappement",
@@ -1653,7 +2544,7 @@
       "natinf": "217",
       "titre": "Changement de direction sans clignotant",
       "theme": "signalisation",
-      "rang": 41,
+      "rang": 62,
       "motsCles": [
         "clignotant",
         "pas de clignotant",
@@ -1684,10 +2575,46 @@
       }
     },
     {
+      "natinf": "7586",
+      "titre": "Stationnement devant une entrée de garage (bateau)",
+      "theme": "stationnement",
+      "rang": 63,
+      "motsCles": [
+        "bateau",
+        "entree carrossable",
+        "sortie de garage",
+        "devant un garage"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": null,
+        "forfaitaire": 35,
+        "majoree": 75,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R417-10).",
+        "source": "route-R417-10"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation et mise en fourrière possibles si le conducteur ou le propriétaire du véhicule est absent ou refuse, malgré l'injonction des agents, de faire cesser le stationnement (art. R417-10, renvoi aux art. L325-1 à L325-3).",
+        "source": "route-R417-10"
+      },
+      "note": "Devant les entrées carrossables des immeubles riverains ; ne vise que le stationnement, pas l'arrêt (art. R417-10 III 1°)."
+    },
+    {
       "natinf": "26963",
       "titre": "Écran allumé dans le champ de vision (vidéo, tablette)",
       "theme": "telephone-equipements",
-      "rang": 42,
+      "rang": 64,
       "motsCles": [
         "ecran",
         "video au volant",
@@ -1723,7 +2650,7 @@
       "natinf": "11052",
       "titre": "Circulation de nuit sans éclairage (sans phares)",
       "theme": "telephone-equipements",
-      "rang": 43,
+      "rang": 65,
       "motsCles": [
         "sans phare",
         "sans lumiere",
@@ -1758,7 +2685,7 @@
       "natinf": "22833",
       "titre": "Feu de croisement absent ou défectueux (phare grillé)",
       "theme": "telephone-equipements",
-      "rang": 44,
+      "rang": 66,
       "motsCles": [
         "phare grille",
         "ampoule grillee",
@@ -1792,7 +2719,7 @@
       "natinf": "22837",
       "titre": "Feu stop absent ou défectueux",
       "theme": "telephone-equipements",
-      "rang": 45,
+      "rang": 67,
       "motsCles": [
         "feu stop",
         "stop grille",
@@ -1823,10 +2750,80 @@
       }
     },
     {
+      "natinf": "22811",
+      "titre": "Arrêt ou stationnement à un arrêt de bus",
+      "theme": "stationnement",
+      "rang": 68,
+      "motsCles": [
+        "arret de bus",
+        "arret d autobus",
+        "gare a l arret de bus"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": null,
+        "forfaitaire": 35,
+        "majoree": 75,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R417-10).",
+        "source": "route-R417-10"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation et mise en fourrière possibles si le conducteur ou le propriétaire du véhicule est absent ou refuse, malgré l'injonction des agents, de faire cesser le stationnement (art. R417-10, renvoi aux art. L325-1 à L325-3).",
+        "source": "route-R417-10"
+      },
+      "note": "Emplacements réservés à l'arrêt ou au stationnement des véhicules de transport public de voyageurs ; un arrêté peut fixer des horaires où le stationnement est autorisé (art. R417-10 II 2°). Emplacement taxi : NATINF 21201."
+    },
+    {
+      "natinf": "7583",
+      "titre": "Véhicule garé bloquant un autre véhicule",
+      "theme": "stationnement",
+      "rang": 69,
+      "motsCles": [
+        "voiture bloquee",
+        "bloque une voiture",
+        "empeche de sortir"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": null,
+        "forfaitaire": 35,
+        "majoree": 75,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R417-10).",
+        "source": "route-R417-10"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation et mise en fourrière possibles si le conducteur ou le propriétaire du véhicule est absent ou refuse, malgré l'injonction des agents, de faire cesser le stationnement (art. R417-10, renvoi aux art. L325-1 à L325-3).",
+        "source": "route-R417-10"
+      },
+      "note": "Arrêt ou stationnement empêchant l'accès à un autre véhicule à l'arrêt ou en stationnement, ou son dégagement (art. R417-10 II 5°)."
+    },
+    {
       "natinf": "6292",
       "titre": "Circulation sur la bande d'arrêt d'urgence (BAU)",
       "theme": "signalisation",
-      "rang": 46,
+      "rang": 70,
       "motsCles": [
         "bau",
         "rouler sur la bau",
@@ -1862,7 +2859,7 @@
       "natinf": "28649",
       "titre": "Bande d'arrêt d'urgence : ligne franchie sans nécessité",
       "theme": "signalisation",
-      "rang": 47,
+      "rang": 71,
       "motsCles": [
         "bau",
         "bande d arret d urgence",
@@ -1894,10 +2891,78 @@
       "note": "Les lignes de la bande d'arrêt d'urgence ne peuvent être franchies ou chevauchées qu'en cas de nécessité absolue (art. R412-22). Le texte ne prévoit pas de limiter la suspension à la conduite hors activité professionnelle."
     },
     {
+      "natinf": "32530",
+      "titre": "Stationnement interdit par arrêté (panneau)",
+      "theme": "stationnement",
+      "rang": 72,
+      "motsCles": [
+        "stationnement interdit",
+        "panneau stationnement interdit",
+        "arrete municipal"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": null,
+        "forfaitaire": 35,
+        "majoree": 75,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R417-6).",
+        "source": "route-R417-6"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R417-6 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R417-6"
+      },
+      "note": "Arrêt ou stationnement gratuit contraire à un règlement de police autre que ceux prévus aux art. R417-1 à R417-13 (art. R417-6). Arrêt interdit : NATINF 32531. Si le stationnement est aussi gênant ou très gênant, voir les NATINF correspondants."
+    },
+    {
+      "natinf": "5708",
+      "titre": "Conduite malgré une annulation du permis",
+      "theme": "papiers",
+      "rang": 73,
+      "motsCles": [
+        "permis annule",
+        "annulation du permis",
+        "conduite malgre annulation"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 2 ans d'emprisonnement et 4 500 € d'amende.",
+        "source": "route-L224-16"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative possible sur PV : le préfet peut prononcer à titre provisoire la suspension du permis, ou l'interdiction de sa délivrance si le conducteur n'en est pas titulaire (art. L224-7), 6 mois au plus (art. L224-8). Judiciaire : suspension 3 ans au plus (art. L224-16 II 2°) ; le conducteur n'étant pas titulaire du permis, elle est remplacée par l'interdiction d'obtenir sa délivrance pour la même durée (art. L224-12).",
+        "source": "route-L224-16"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": true,
+        "fourriere": true,
+        "precision": "Immobilisation possible (art. L224-16 IV). Confiscation obligatoire (art. L224-16 II 1°) : immobilisation et mise en fourrière à titre provisoire avec l'autorisation préalable du préfet (art. L325-1-2 I 1°) ; sans autorisation du procureur dans les 7 jours, le véhicule est restitué (art. L325-1-2 II).",
+        "source": "route-L325-1-2"
+      },
+      "note": "Vise l'annulation judiciaire. Interdiction judiciaire d'obtenir le permis : NATINF 5709."
+    },
+    {
       "natinf": "8544",
       "titre": "Récidive d'alcool au volant (0,8 g/l ou plus)",
       "theme": "alcool-stup",
-      "rang": 48,
+      "rang": 74,
       "motsCles": [
         "recidive alcool"
       ],
@@ -1927,7 +2992,7 @@
       "natinf": "6091",
       "titre": "Refus de priorité à l'entrée d'un rond-point",
       "theme": "signalisation",
-      "rang": 49,
+      "rang": 75,
       "motsCles": [
         "rond point",
         "giratoire",
@@ -1961,7 +3026,7 @@
       "natinf": "24090",
       "titre": "Circulation dans un couloir de bus",
       "theme": "signalisation",
-      "rang": 50,
+      "rang": 76,
       "motsCles": [
         "couloir de bus",
         "voie de bus",
@@ -1992,10 +3057,45 @@
       }
     },
     {
+      "natinf": "24030",
+      "titre": "Plaque d'immatriculation non conforme",
+      "theme": "papiers",
+      "rang": 77,
+      "motsCles": [
+        "plaque non conforme",
+        "plaque fantaisie",
+        "plaque mal fixee"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R317-8).",
+        "source": "route-R317-8"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation possible (art. R317-8 VII, qui renvoie aux art. L325-1 à L325-3) ; sans justification de la cessation de l'infraction dans les 48 h, l'officier de police judiciaire peut la transformer en mise en fourrière (art. R325-11).",
+        "source": "route-R317-8"
+      },
+      "note": "Caractéristiques et mode de pose fixés par arrêté (art. R317-8 IV). Plaque amovible : NATINF 24029."
+    },
+    {
       "natinf": "28031",
       "titre": "Refus de priorité à un piéton qui veut traverser",
       "theme": "signalisation",
-      "rang": 51,
+      "rang": 78,
       "motsCles": [
         "pieton qui attend",
         "intention de traverser"
@@ -2028,7 +3128,7 @@
       "natinf": "40246",
       "titre": "Conduite en ayant manifestement consommé des stupéfiants",
       "theme": "alcool-stup",
-      "rang": 52,
+      "rang": 79,
       "motsCles": [
         "stup manifeste",
         "defonce au volant"
@@ -2056,10 +3156,46 @@
       }
     },
     {
+      "natinf": "35613",
+      "titre": "Moto ou scooter sans contrôle technique",
+      "theme": "papiers",
+      "rang": 80,
+      "motsCles": [
+        "ct moto",
+        "controle technique moto",
+        "ct scooter",
+        "ct deux roues"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R323-1).",
+        "source": "route-R323-1"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation possible (art. R323-1) : elle prescrit la présentation du véhicule au contrôle technique, avec une fiche de circulation provisoire valable 7 jours ; les pièces sont restituées au vu d'un contrôle satisfaisant (art. R325-6). Mise en fourrière possible à défaut de présentation au contrôle ou si les réparations prescrites ne sont pas faites (art. R323-1).",
+        "source": "route-R323-1"
+      },
+      "note": "Catégories L1, L3, L4 (deux-roues motorisés). Premier contrôle dans les 6 mois précédant les 5 ans de la première mise en circulation, puis tous les 3 ans (art. R323-27). Trois-roues : NATINF 35614 ; quadricycle : NATINF 35615."
+    },
+    {
       "natinf": "11057",
       "titre": "Dépassement sans visibilité (virage, sommet de côte)",
       "theme": "signalisation",
-      "rang": 53,
+      "rang": 81,
       "motsCles": [
         "depassement dangereux",
         "doubler dans un virage",
@@ -2093,7 +3229,7 @@
       "natinf": "10097",
       "titre": "Dépassement malgré un panneau d'interdiction",
       "theme": "signalisation",
-      "rang": 54,
+      "rang": 82,
       "motsCles": [
         "interdiction de depasser",
         "panneau interdiction de doubler"
@@ -2123,10 +3259,80 @@
       }
     },
     {
+      "natinf": "7543",
+      "titre": "Véhicule jamais immatriculé (sans carte grise)",
+      "theme": "papiers",
+      "rang": 83,
+      "motsCles": [
+        "sans carte grise",
+        "pas de carte grise",
+        "jamais immatricule",
+        "defaut d immatriculation"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R322-1).",
+        "source": "route-R322-1"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R322-1 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R322-1"
+      },
+      "note": "Mise en circulation pour la première fois sans certificat d'immatriculation (art. R322-1 I et VII). Véhicule déjà immatriculé au nom de l'ancien propriétaire : NATINF 7544."
+    },
+    {
+      "natinf": "31092",
+      "titre": "Stationnement à moins de 5 m avant un passage piéton",
+      "theme": "stationnement",
+      "rang": 84,
+      "motsCles": [
+        "5 metres passage pieton",
+        "avant le passage pieton"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": null,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R417-11).",
+        "source": "route-R417-11"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation et mise en fourrière possibles si le conducteur ou le titulaire du certificat d'immatriculation est absent ou refuse, malgré l'injonction des agents, de faire cesser le stationnement (art. R417-11, renvoi aux art. L325-1 à L325-3).",
+        "source": "route-R417-11"
+      },
+      "note": "Sur 5 m en amont du passage dans le sens de la circulation, hors emplacements matérialisés ; véhicules motorisés sauf engins de déplacement personnel motorisés, cyclomobiles légers et cycles à pédalage assisté (art. R417-11 I 8° c)."
+    },
+    {
       "natinf": "29256",
       "titre": "Récidive de conduite après usage de stupéfiants",
       "theme": "alcool-stup",
-      "rang": 55,
+      "rang": 85,
       "motsCles": [
         "recidive stup"
       ],
@@ -2156,7 +3362,7 @@
       "natinf": "6093",
       "titre": "Circulation à gauche sur une route à double sens",
       "theme": "signalisation",
-      "rang": 56,
+      "rang": 86,
       "motsCles": [
         "rouler a gauche",
         "circulation a gauche"
@@ -2190,7 +3396,7 @@
       "natinf": "10093",
       "titre": "Intersection bloquée (engagé sans pouvoir dégager)",
       "theme": "signalisation",
-      "rang": 57,
+      "rang": 87,
       "motsCles": [
         "bloquer le carrefour",
         "carrefour bloque",
@@ -2222,10 +3428,45 @@
       "note": "Engagement dans le sas entre les deux lignes d'arrêt (sas vélo) : NATINF 22795 (2e classe)."
     },
     {
+      "natinf": "21290",
+      "titre": "Stationnement sur une place de livraison",
+      "theme": "stationnement",
+      "rang": 88,
+      "motsCles": [
+        "livraison",
+        "place livraison",
+        "aire de livraison"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": null,
+        "forfaitaire": 35,
+        "majoree": 75,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R417-10).",
+        "source": "route-R417-10"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation et mise en fourrière possibles si le conducteur ou le propriétaire du véhicule est absent ou refuse, malgré l'injonction des agents, de faire cesser le stationnement (art. R417-10, renvoi aux art. L325-1 à L325-3).",
+        "source": "route-R417-10"
+      },
+      "note": "Ne vise que le stationnement ; un arrêté peut fixer des horaires où il est autorisé (art. R417-10 III 4°)."
+    },
+    {
       "natinf": "11077",
       "titre": "Refus de priorité à un véhicule prioritaire (sirène)",
       "theme": "signalisation",
-      "rang": 58,
+      "rang": 89,
       "motsCles": [
         "vehicule prioritaire",
         "gyrophare",
@@ -2262,7 +3503,7 @@
       "natinf": "7557",
       "titre": "Usage d'un détecteur de radars",
       "theme": "vitesse",
-      "rang": 59,
+      "rang": 90,
       "motsCles": [
         "detecteur de radar",
         "anti radar"
@@ -2293,10 +3534,82 @@
       "note": "Amende forfaitaire de 5e classe : éligibilité art. R48-1 II 7° CPP, montants art. R49 (200 €) et R49-7 (450 €) CPP. Minorée non indiquée : le renvoi de l'art. R49-8-5 CPP (R48-1 II 6°) ne vise plus l'art. R413-15."
     },
     {
+      "natinf": "31093",
+      "titre": "Stationnement devant une bouche d'incendie",
+      "theme": "stationnement",
+      "rang": 91,
+      "motsCles": [
+        "bouche d incendie",
+        "borne incendie",
+        "poteau incendie",
+        "gare devant une bouche d incendie"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": null,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R417-11).",
+        "source": "route-R417-11"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation et mise en fourrière possibles si le conducteur ou le titulaire du certificat d'immatriculation est absent ou refuse, malgré l'injonction des agents, de faire cesser le stationnement (art. R417-11, renvoi aux art. L325-1 à L325-3).",
+        "source": "route-R417-11"
+      },
+      "note": "Au droit des bouches d'incendie, pour un véhicule motorisé (art. R417-11 I 8° d)."
+    },
+    {
+      "natinf": "7560",
+      "titre": "Stationnement abusif (plus de 7 jours)",
+      "theme": "stationnement",
+      "rang": 92,
+      "motsCles": [
+        "stationnement abusif",
+        "ventouse",
+        "voiture ventouse",
+        "plus de 7 jours"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": null,
+        "forfaitaire": 35,
+        "majoree": 75,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R417-12).",
+        "source": "route-R417-12"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation et mise en fourrière possibles si le conducteur ou le titulaire du certificat d'immatriculation est absent ou refuse, malgré l'injonction des agents, de faire cesser le stationnement (art. R417-12, renvoi aux art. L325-1 à L325-3).",
+        "source": "route-R417-12"
+      },
+      "note": "Stationnement ininterrompu au même point de la voie publique plus de 7 jours (art. R417-12). Durée plus courte fixée par arrêté : NATINF 7575."
+    },
+    {
       "natinf": "22037",
       "titre": "Récidive de grand excès de vitesse (50 km/h ou plus)",
       "theme": "vitesse",
-      "rang": 60,
+      "rang": 93,
       "motsCles": [
         "recidive grand exces"
       ],
@@ -2329,7 +3642,7 @@
       "natinf": "26987",
       "titre": "Absence de gilet jaune dans le véhicule",
       "theme": "telephone-equipements",
-      "rang": 61,
+      "rang": 94,
       "motsCles": [
         "gilet jaune",
         "gilet haute visibilite"
@@ -2363,7 +3676,7 @@
       "natinf": "26986",
       "titre": "Absence de triangle de présignalisation",
       "theme": "telephone-equipements",
-      "rang": 62,
+      "rang": 95,
       "motsCles": [
         "triangle",
         "triangle de signalisation"
@@ -2394,10 +3707,81 @@
       "note": "Non exigé des deux ou trois-roues à moteur et quadricycles à moteur non carrossés (art. R416-19 III)."
     },
     {
+      "natinf": "7599",
+      "titre": "Zone bleue : pas de disque de stationnement",
+      "theme": "stationnement",
+      "rang": 96,
+      "motsCles": [
+        "zone bleue",
+        "disque",
+        "disque bleu",
+        "disque de stationnement"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": null,
+        "forfaitaire": 35,
+        "majoree": 75,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R417-3).",
+        "source": "route-R417-3"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R417-3 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R417-3"
+      },
+      "note": "Disque conforme au modèle, placé à l'avant, sur la face interne ou près du pare-brise (art. R417-3 IV). Disque mal placé : NATINF 7504 ; non conforme : NATINF 7600 ; durée dépassée : NATINF 7576."
+    },
+    {
+      "natinf": "31085",
+      "titre": "Moto ou scooter garé sur le trottoir",
+      "theme": "stationnement",
+      "rang": 97,
+      "motsCles": [
+        "moto sur le trottoir",
+        "scooter sur le trottoir",
+        "deux roues sur le trottoir"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": null,
+        "forfaitaire": 35,
+        "majoree": 75,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R417-10).",
+        "source": "route-R417-10"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation et mise en fourrière possibles si le conducteur ou le propriétaire du véhicule est absent ou refuse, malgré l'injonction des agents, de faire cesser le stationnement (art. R417-10, renvoi aux art. L325-1 à L325-3).",
+        "source": "route-R417-10"
+      },
+      "note": "Vise l'arrêt comme le stationnement d'une motocyclette ; tricycle à moteur : NATINF 31086 ; cyclomoteur : NATINF 31087 ; les cyclomobiles légers ne sont pas visés (art. R417-10 II 1°). Voiture : NATINF 31089 (4e classe)."
+    },
+    {
       "natinf": "6114",
       "titre": "Feux de route maintenus en croisant un véhicule",
       "theme": "telephone-equipements",
-      "rang": 63,
+      "rang": 98,
       "motsCles": [
         "pleins phares",
         "feux de route",
@@ -2434,7 +3818,7 @@
       "natinf": "22890",
       "titre": "Feux de brouillard allumés sans raison",
       "theme": "telephone-equipements",
-      "rang": 64,
+      "rang": 99,
       "motsCles": [
         "antibrouillard",
         "feu de brouillard",
@@ -2469,7 +3853,7 @@
       "natinf": "6090",
       "titre": "Conducteur gêné pour conduire (passagers, objets)",
       "theme": "telephone-equipements",
-      "rang": 65,
+      "rang": 100,
       "motsCles": [
         "champ de vision",
         "objet genant",
@@ -2502,10 +3886,45 @@
       "note": "Le nombre ou la position des passagers, les objets transportés ou des objets non transparents sur les vitres ne doivent pas réduire les mouvements ni le champ de vision du conducteur (art. R412-6 II)."
     },
     {
+      "natinf": "22812",
+      "titre": "Stationnement devant une borne de recharge",
+      "theme": "stationnement",
+      "rang": 101,
+      "motsCles": [
+        "borne de recharge",
+        "borne electrique",
+        "recharge electrique"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": null,
+        "forfaitaire": 35,
+        "majoree": 75,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R417-10).",
+        "source": "route-R417-10"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation et mise en fourrière possibles si le conducteur ou le propriétaire du véhicule est absent ou refuse, malgré l'injonction des agents, de faire cesser le stationnement (art. R417-10, renvoi aux art. L325-1 à L325-3).",
+        "source": "route-R417-10"
+      },
+      "note": "Devant les dispositifs de recharge des véhicules électriques ; ne vise que le stationnement (art. R417-10 III 3°)."
+    },
+    {
       "natinf": "40248",
       "titre": "Ivresse manifeste et stupéfiants manifestes au volant",
       "theme": "alcool-stup",
-      "rang": 66,
+      "rang": 102,
       "motsCles": [
         "ivresse et stup"
       ],
@@ -2535,7 +3954,7 @@
       "natinf": "9009",
       "titre": "Récidive de conduite en état d'ivresse manifeste",
       "theme": "alcool-stup",
-      "rang": 67,
+      "rang": 103,
       "motsCles": [
         "recidive ivresse"
       ],
@@ -2562,10 +3981,45 @@
       }
     },
     {
+      "natinf": "6168",
+      "titre": "Pas d'attestation d'assurance (véhicule non immatriculé)",
+      "theme": "papiers",
+      "rang": 104,
+      "motsCles": [
+        "attestation d assurance",
+        "justificatif d assurance",
+        "attestation assurance edpm"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": null,
+        "forfaitaire": 35,
+        "majoree": 75,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R211-14 C. assurances).",
+        "source": "assurances-R211-14"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R211-14 du code des assurances ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 C. route ; elle n'est possible que dans les cas prévus (art. L325-1, R325-3 C. route).",
+        "source": "assurances-R211-14"
+      },
+      "note": "L'obligation de présenter un document d'assurance ne vise que les véhicules non soumis à immatriculation (art. R211-14 I C. assurances, renvoi à l'art. R322-1 C. route), par exemple les engins de déplacement personnel motorisés et les cyclomobiles légers. Non présenté dans les 5 jours après invitation : NATINF 6164 (4e classe). Amende forfaitaire : art. R48-1 I 2° a CPP ; pas de minorée (l'art. 529-7 CPP ne vise que le code de la route)."
+    },
+    {
       "natinf": "22909",
       "titre": "Détecteur de radars dans le véhicule (détention)",
       "theme": "vitesse",
-      "rang": 68,
+      "rang": 105,
       "motsCles": [
         "detecteur de radar",
         "transport detecteur"
@@ -2599,7 +4053,7 @@
       "natinf": "6212",
       "titre": "Demi-tour ou marche arrière sur autoroute",
       "theme": "signalisation",
-      "rang": 69,
+      "rang": 106,
       "motsCles": [
         "demi tour autoroute",
         "marche arriere autoroute"
@@ -2629,10 +4083,43 @@
       }
     },
     {
+      "natinf": "32042",
+      "titre": "Conduite sans permis avec un faux permis",
+      "theme": "papiers",
+      "rang": 107,
+      "motsCles": [
+        "faux permis",
+        "permis falsifie",
+        "permis contrefait"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 5 ans d'emprisonnement et 75 000 € d'amende.",
+        "source": "route-L221-2-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension ni de mesure administrative : l'art. L221-2-1 ne prévoit pas la peine de suspension. Judiciaire : interdiction de conduire certains véhicules, y compris ceux pour lesquels le permis n'est pas exigé, 5 ans au plus (art. L221-2-1 II 4°).",
+        "source": "route-L221-2-1"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": true,
+        "fourriere": true,
+        "precision": "Immobilisation possible (art. L221-2-1 III). Confiscation obligatoire (art. L221-2-1 II 1°) et conduite sans le permis de la catégorie : immobilisation et mise en fourrière à titre provisoire avec l'autorisation préalable du préfet (art. L325-1-2 I 1° et 2°) ; sans autorisation du procureur dans les 7 jours, le véhicule est restitué (art. L325-1-2 II).",
+        "source": "route-L325-1-2"
+      },
+      "note": "Sont aussi encourues les peines complémentaires prévues en matière de faux (art. 441-10 et 441-11 C. pénal, cités par l'art. L221-2-1 II)."
+    },
+    {
       "natinf": "25434",
       "titre": "Alcool au volant d'un bus ou d'un car (0,2 g/l ou plus)",
       "theme": "alcool-stup",
-      "rang": 70,
+      "rang": 108,
       "motsCles": [
         "transport en commun",
         "chauffeur de bus",
@@ -2666,7 +4153,7 @@
       "natinf": "6289",
       "titre": "Vitesse anormalement réduite (gêne la circulation)",
       "theme": "vitesse",
-      "rang": 71,
+      "rang": 109,
       "motsCles": [
         "trop lent",
         "voie de gauche"
@@ -2694,6 +4181,40 @@
         "precision": "Aucune immobilisation prévue pour cette infraction : elle n'est possible que dans les cas prévus par le code (art. R325-3).",
         "source": "route-R325-3"
       }
+    },
+    {
+      "natinf": "40276",
+      "titre": "Véhicule immatriculé sur fausse déclaration (SIV)",
+      "theme": "papiers",
+      "rang": 110,
+      "motsCles": [
+        "siv",
+        "fausse declaration carte grise",
+        "carte grise frauduleuse",
+        "adresse fictive"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 2 ans d'emprisonnement et 30 000 € d'amende.",
+        "source": "route-L322-3"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : l'art. L322-3 ne prévoit pas cette peine (confiscation obligatoire du véhicule, sauf décision spécialement motivée).",
+        "source": "route-L322-3"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": true,
+        "fourriere": true,
+        "precision": "Confiscation obligatoire (art. L322-3 II) : immobilisation et mise en fourrière à titre provisoire avec l'autorisation préalable du préfet (art. L325-1-2 I 1°), ou avec celle du procureur (art. L325-1-1) ; sans autorisation du procureur dans les 7 jours, le véhicule est restitué (art. L325-1-2 II).",
+        "source": "route-L325-1-2"
+      },
+      "note": "Maintien en circulation d'un véhicule dont les informations du système d'immatriculation ont fait l'objet d'une déclaration mensongère (art. L322-3 I, rédaction issue de la loi n° 2026-798). La déclaration mensongère elle-même : NATINF 40275."
     }
   ]
 }
