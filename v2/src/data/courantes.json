@@ -1,13 +1,193 @@
 {
   "edition": "Liste Natinf_octobre2026.csv",
   "updatedAt": "2026-12-10",
-  "sources": {},
+  "sources": {
+    "route-L224-1": {
+      "label": "Code de la route, art. L224-1",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724338"
+    },
+    "route-L224-2": {
+      "label": "Code de la route, art. L224-2",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724528"
+    },
+    "route-L224-7": {
+      "label": "Code de la route, art. L224-7",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724509"
+    },
+    "route-L224-8": {
+      "label": "Code de la route, art. L224-8",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724491"
+    },
+    "route-L234-1": {
+      "label": "Code de la route, art. L234-1",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724895"
+    },
+    "route-L234-2": {
+      "label": "Code de la route, art. L234-2",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724874"
+    },
+    "route-L234-8": {
+      "label": "Code de la route, art. L234-8",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724456"
+    },
+    "route-L234-12": {
+      "label": "Code de la route, art. L234-12",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000023718925"
+    },
+    "route-L234-13": {
+      "label": "Code de la route, art. L234-13",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039785510"
+    },
+    "route-L235-1": {
+      "label": "Code de la route, art. L235-1",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724851"
+    },
+    "route-L235-3": {
+      "label": "Code de la route, art. L235-3",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724444"
+    },
+    "route-L235-4": {
+      "label": "Code de la route, art. L235-4",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000023718915"
+    },
+    "route-L237-1": {
+      "label": "Code de la route, art. L237-1",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724812"
+    },
+    "route-L237-2": {
+      "label": "Code de la route, art. L237-2",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724807"
+    },
+    "route-L237-3": {
+      "label": "Code de la route, art. L237-3",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724801"
+    },
+    "route-L237-4": {
+      "label": "Code de la route, art. L237-4",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724797"
+    },
+    "route-L325-1-1": {
+      "label": "Code de la route, art. L325-1-1",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054336078"
+    },
+    "route-L325-1-2": {
+      "label": "Code de la route, art. L325-1-2",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724825"
+    },
+    "route-L413-1": {
+      "label": "Code de la route, art. L413-1",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051877176"
+    },
+    "route-R224-19-1": {
+      "label": "Code de la route, art. R224-19-1",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053184441"
+    },
+    "route-R234-1": {
+      "label": "Code de la route, art. R234-1",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038954545"
+    },
+    "route-R325-4": {
+      "label": "Code de la route, art. R325-4",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006841881"
+    },
+    "route-R325-14": {
+      "label": "Code de la route, art. R325-14",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042039259"
+    },
+    "route-R412-12": {
+      "label": "Code de la route, art. R412-12",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051682619"
+    },
+    "route-R413-14": {
+      "label": "Code de la route, art. R413-14",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048533039"
+    },
+    "route-R413-15": {
+      "label": "Code de la route, art. R413-15",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025111528"
+    },
+    "route-R413-17": {
+      "label": "Code de la route, art. R413-17",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794480"
+    },
+    "route-R413-19": {
+      "label": "Code de la route, art. R413-19",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842210"
+    },
+    "cpp-R48-1": {
+      "label": "Code de procédure pénale, art. R48-1",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054602942"
+    },
+    "cpp-R49": {
+      "label": "Code de procédure pénale, art. R49",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041765693"
+    },
+    "cpp-R49-7": {
+      "label": "Code de procédure pénale, art. R49-7",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041765684"
+    },
+    "cpp-R49-9": {
+      "label": "Code de procédure pénale, art. R49-9",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049692195"
+    },
+    "cpp-495-17": {
+      "label": "Code de procédure pénale, art. 495-17",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045072378"
+    },
+    "csp-L3421-1": {
+      "label": "Code de la santé publique, art. L3421-1",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724736"
+    },
+    "csp-L3341-1": {
+      "label": "Code de la santé publique, art. L3341-1",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043540430"
+    },
+    "csp-R3353-1": {
+      "label": "Code de la santé publique, art. R3353-1",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006912208"
+    },
+    "penal-131-13": {
+      "label": "Code pénal, art. 131-13",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006417259"
+    },
+    "penal-132-10": {
+      "label": "Code pénal, art. 132-10",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006417367"
+    }
+  },
   "entries": [
+    {
+      "natinf": "25387",
+      "titre": "Excès de vitesse de 5 à 19 km/h, limite au-dessus de 50",
+      "theme": "vitesse",
+      "rang": 1,
+      "motsCles": [
+        "petit exces",
+        "hors agglomeration",
+        "limite 80",
+        "limite 90",
+        "autoroute"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 45,
+        "forfaitaire": 68,
+        "majoree": 180,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention sous 40 km/h d'excès, sauf accident corporel ou usage simultané du téléphone tenu en main (art. L224-1 I 6° et 7°).",
+        "source": "route-L224-1"
+      },
+      "suspension": null,
+      "immobilisation": null
+    },
     {
       "natinf": "23800",
       "titre": "Téléphone tenu en main en conduisant",
       "theme": "telephone-equipements",
-      "rang": 1,
+      "rang": 2,
       "motsCles": [
         "telephone",
         "portable"
@@ -18,10 +198,60 @@
       "immobilisation": null
     },
     {
+      "natinf": "25386",
+      "titre": "Excès de vitesse de 5 à 19 km/h, limite de 50 ou moins",
+      "theme": "vitesse",
+      "rang": 3,
+      "motsCles": [
+        "petit exces",
+        "en agglomeration",
+        "en ville",
+        "limite 50",
+        "zone 30"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention sous 40 km/h d'excès, sauf accident corporel ou usage simultané du téléphone tenu en main (art. L224-1 I 6° et 7°).",
+        "source": "route-L224-1"
+      },
+      "suspension": null,
+      "immobilisation": null
+    },
+    {
+      "natinf": "11302",
+      "titre": "Excès de vitesse de 20 à moins de 30 km/h",
+      "theme": "vitesse",
+      "rang": 4,
+      "motsCles": [
+        "exces de vitesse 20 km h"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention sous 40 km/h d'excès, sauf accident corporel ou usage simultané du téléphone tenu en main (art. L224-1 I 6° et 7°).",
+        "source": "route-L224-1"
+      },
+      "suspension": null,
+      "immobilisation": null
+    },
+    {
       "natinf": "210",
       "titre": "Feu rouge non respecté",
       "theme": "signalisation",
-      "rang": 2,
+      "rang": 5,
       "motsCles": [
         "feu rouge"
       ],
@@ -34,7 +264,7 @@
       "natinf": "203",
       "titre": "Stop non respecté",
       "theme": "signalisation",
-      "rang": 3,
+      "rang": 6,
       "motsCles": [
         "stop"
       ],
@@ -44,10 +274,44 @@
       "immobilisation": null
     },
     {
+      "natinf": "13322",
+      "titre": "Alcool au volant de 0,5 à 0,8 g/l (0,25 à 0,4 mg/l air)",
+      "theme": "alcool-stup",
+      "rang": 7,
+      "motsCles": [
+        "alcoolemie",
+        "taux contraventionnel",
+        "0 25 mg"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention pour un taux contraventionnel : l'art. L224-1 I 1° vise l'état alcoolique délictuel de l'art. L234-1 (0,80 g/l de sang ou 0,40 mg/l d'air).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Judiciaire : 3 ans au plus (peine complémentaire), aménageable hors activité professionnelle.",
+        "source": "route-R234-1"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation possible (art. R234-1 II) : le véhicule repart dès qu'un conducteur qualifié peut le conduire (art. R325-4) ; à défaut, mise en fourrière possible (art. R325-14).",
+        "source": "route-R234-1"
+      }
+    },
+    {
       "natinf": "6163",
       "titre": "Défaut d'assurance",
       "theme": "papiers",
-      "rang": 4,
+      "rang": 8,
       "motsCles": [
         "assurance"
       ],
@@ -57,14 +321,693 @@
       "immobilisation": null
     },
     {
+      "natinf": "1247",
+      "titre": "Alcool au volant : 0,8 g/l ou plus (0,4 mg/l air)",
+      "theme": "alcool-stup",
+      "rang": 9,
+      "motsCles": [
+        "alcoolemie delictuelle",
+        "taux delictuel",
+        "0 40 mg"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 3 ans d'emprisonnement et 9 000 € d'amende.",
+        "source": "route-L234-1"
+      },
+      "retention": {
+        "possible": true,
+        "precision": "Le permis est retenu à titre conservatoire dès que le dépistage et le comportement font présumer l'état alcoolique ou que l'éthylomètre l'établit (art. L224-1 I 1°).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative : le préfet doit la prononcer dans les 72 h de la rétention (120 h si des vérifications ont été faites), 1 an au plus (art. L224-2). Judiciaire : 5 ans au plus, sans sursis ni aménagement ; annulation possible.",
+        "source": "route-L234-2"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": true,
+        "fourriere": true,
+        "precision": "Immobilisation possible (art. L234-1 III). Immobilisation et mise en fourrière à titre provisoire avec l'autorisation du préfet dès que l'état alcoolique est établi à l'éthylomètre, de plein droit si s'y ajoute un dépistage de stupéfiants positif ou une consommation manifeste (art. L325-1-2 I) ; sans autorisation du procureur dans les 7 jours, le véhicule est restitué.",
+        "source": "route-L325-1-2"
+      }
+    },
+    {
       "natinf": "12522",
       "titre": "Voiture sans contrôle technique",
       "theme": "papiers",
-      "rang": 5,
+      "rang": 10,
       "motsCles": [
         "controle technique"
       ],
       "amende": null,
+      "retention": null,
+      "suspension": null,
+      "immobilisation": null
+    },
+    {
+      "natinf": "11301",
+      "titre": "Excès de vitesse de 30 à moins de 40 km/h",
+      "theme": "vitesse",
+      "rang": 11,
+      "motsCles": [
+        "exces de vitesse 30 km h"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention sous 40 km/h d'excès, sauf accident corporel ou usage simultané du téléphone tenu en main (art. L224-1 I 6° et 7°).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Judiciaire : 3 ans au plus (peine complémentaire), aménageable hors activité professionnelle.",
+        "source": "route-R413-14"
+      },
+      "immobilisation": null
+    },
+    {
+      "natinf": "180",
+      "titre": "Usage de stupéfiants",
+      "theme": "alcool-stup",
+      "rang": 12,
+      "motsCles": [
+        "consommation de stupefiant",
+        "fumer un joint",
+        "afd stup"
+      ],
+      "amende": {
+        "type": "AFD",
+        "minoree": 400,
+        "forfaitaire": 500,
+        "majoree": 1000,
+        "exclusions": "Possible même en récidive. Exclue pour l'usage aggravé (art. L3421-1 al. 2), pour un mineur ou si une autre infraction non éligible est constatée en même temps (art. 495-17 CPP).",
+        "source": "csp-L3421-1"
+      },
+      "retention": null,
+      "suspension": {
+        "texte": "Administrative, en cas de réitération : le préfet peut suspendre le permis à titre provisoire, 6 mois au plus (art. L224-7 et L224-8).",
+        "source": "route-L224-7"
+      },
+      "immobilisation": null
+    },
+    {
+      "natinf": "21527",
+      "titre": "Excès de vitesse de 40 à moins de 50 km/h",
+      "theme": "vitesse",
+      "rang": 13,
+      "motsCles": [
+        "exces de vitesse 40 km h"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": true,
+        "precision": "Véhicule intercepté et excès de 40 km/h ou plus mesuré par un appareil homologué (art. L224-1 I 5°). Les APJ adjoints peuvent aussi retenir le permis.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative : le préfet peut la prononcer dans les 72 h de la rétention, 6 mois au plus (art. L224-2). Judiciaire : 3 ans au plus (peine complémentaire), aménageable hors activité professionnelle.",
+        "source": "route-R413-14"
+      },
+      "immobilisation": null
+    },
+    {
+      "natinf": "6252",
+      "titre": "Ivresse publique manifeste (IPM)",
+      "theme": "alcool-stup",
+      "rang": 14,
+      "motsCles": [
+        "ivresse publique",
+        "degrisement",
+        "cellule de degrisement"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire : l'art. R3353-1 CSP ne figure pas dans la liste de l'art. R48-1 CPP. Contravention de 2e classe : 150 € au plus (art. 131-13 C. pénal).",
+        "source": "cpp-R48-1"
+      },
+      "retention": null,
+      "suspension": null,
+      "immobilisation": null,
+      "note": "Mesure de police : conduite au local de police ou en chambre de sûreté après examen médical, jusqu'à ce que la personne ait recouvré la raison (art. L3341-1 CSP)."
+    },
+    {
+      "natinf": "21526",
+      "titre": "Grand excès de vitesse : 50 km/h ou plus",
+      "theme": "vitesse",
+      "rang": 15,
+      "motsCles": [
+        "grand exces",
+        "exces de vitesse 50 km h",
+        "afd vitesse"
+      ],
+      "amende": {
+        "type": "AFD",
+        "minoree": 250,
+        "forfaitaire": 300,
+        "majoree": 600,
+        "exclusions": "Possible même en récidive. Exclue pour un mineur ou si une autre infraction non éligible est constatée en même temps (art. 495-17 CPP).",
+        "source": "route-L413-1"
+      },
+      "retention": {
+        "possible": true,
+        "precision": "Véhicule intercepté et excès de 40 km/h ou plus mesuré par un appareil homologué (art. L224-1 I 5°). Les APJ adjoints peuvent aussi retenir le permis.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative : le préfet peut la prononcer dans les 72 h de la rétention, 6 mois au plus (art. L224-2). Judiciaire : 3 ans au plus, non aménageable ; annulation possible (3 ans au plus avant un nouveau permis).",
+        "source": "route-L413-1"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": true,
+        "fourriere": true,
+        "precision": "Immobilisation et mise en fourrière à titre provisoire avec l'autorisation préalable du préfet (art. L325-1-2 I 6°) ; sans autorisation du procureur dans les 7 jours, le véhicule est restitué.",
+        "source": "route-L325-1-2"
+      }
+    },
+    {
+      "natinf": "35274",
+      "titre": "Excès de vitesse de moins de 5 km/h, limite au-dessus de 50",
+      "theme": "vitesse",
+      "rang": 16,
+      "motsCles": [
+        "tres petit exces",
+        "moins de 5 km h"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 45,
+        "forfaitaire": 68,
+        "majoree": 180,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention sous 40 km/h d'excès, sauf accident corporel ou usage simultané du téléphone tenu en main (art. L224-1 I 6° et 7°).",
+        "source": "route-L224-1"
+      },
+      "suspension": null,
+      "immobilisation": null
+    },
+    {
+      "natinf": "35273",
+      "titre": "Excès de vitesse de moins de 5 km/h, limite de 50 ou moins",
+      "theme": "vitesse",
+      "rang": 17,
+      "motsCles": [
+        "tres petit exces"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention sous 40 km/h d'excès, sauf accident corporel ou usage simultané du téléphone tenu en main (art. L224-1 I 6° et 7°).",
+        "source": "route-L224-1"
+      },
+      "suspension": null,
+      "immobilisation": null
+    },
+    {
+      "natinf": "51",
+      "titre": "Refus de se soumettre au contrôle d'alcoolémie",
+      "theme": "alcool-stup",
+      "rang": 18,
+      "motsCles": [
+        "refus de souffler",
+        "refus ethylometre",
+        "refus prise de sang"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 3 ans d'emprisonnement et 9 000 € d'amende.",
+        "source": "route-L234-8"
+      },
+      "retention": {
+        "possible": true,
+        "precision": "Le permis est retenu à titre conservatoire ; le procès-verbal indique pourquoi le dépistage n'a pu être fait (art. L224-1 I 2°).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative : le préfet doit la prononcer dans les 72 h de la rétention (120 h si des vérifications ont été faites), 1 an au plus (art. L224-2). Judiciaire : 3 ans au plus, sans sursis ni aménagement ; annulation possible.",
+        "source": "route-L234-8"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": true,
+        "fourriere": true,
+        "precision": "Immobilisation et mise en fourrière à titre provisoire avec l'autorisation du préfet (art. L325-1-2 I 5°) ; sans autorisation du procureur dans les 7 jours, le véhicule est restitué.",
+        "source": "route-L325-1-2"
+      }
+    },
+    {
+      "natinf": "31060",
+      "titre": "Alcool au volant en permis probatoire (0,2 g/l ou plus)",
+      "theme": "alcool-stup",
+      "rang": 19,
+      "motsCles": [
+        "jeune permis",
+        "permis probatoire",
+        "jeune conducteur"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention pour un taux contraventionnel : l'art. L224-1 I 1° vise l'état alcoolique délictuel de l'art. L234-1 (0,80 g/l de sang ou 0,40 mg/l d'air).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Judiciaire : 3 ans au plus (peine complémentaire), aménageable hors activité professionnelle.",
+        "source": "route-R234-1"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation possible (art. R234-1 II) : le véhicule repart dès qu'un conducteur qualifié peut le conduire (art. R325-4) ; à défaut, mise en fourrière possible (art. R325-14).",
+        "source": "route-R234-1"
+      }
+    },
+    {
+      "natinf": "22988",
+      "titre": "Refus de se soumettre au contrôle de stupéfiants",
+      "theme": "alcool-stup",
+      "rang": 20,
+      "motsCles": [
+        "refus test salivaire",
+        "refus depistage stupefiant",
+        "refus prise de sang"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 3 ans d'emprisonnement et 9 000 € d'amende.",
+        "source": "route-L235-3"
+      },
+      "retention": {
+        "possible": true,
+        "precision": "Le permis est retenu à titre conservatoire en cas de refus des épreuves de vérification (art. L224-1 I 4°).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative : le préfet doit la prononcer dans les 72 h de la rétention (120 h si des vérifications ont été faites), 1 an au plus (art. L224-2). Judiciaire : 3 ans au plus, sans sursis ni aménagement ; annulation possible.",
+        "source": "route-L235-3"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": true,
+        "fourriere": true,
+        "precision": "Immobilisation et mise en fourrière à titre provisoire avec l'autorisation du préfet (art. L325-1-2 I 5°) ; sans autorisation du procureur dans les 7 jours, le véhicule est restitué.",
+        "source": "route-L325-1-2"
+      }
+    },
+    {
+      "natinf": "41",
+      "titre": "Conduite en état d'ivresse manifeste",
+      "theme": "alcool-stup",
+      "rang": 21,
+      "motsCles": [
+        "ivresse au volant",
+        "ivre au volant"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 3 ans d'emprisonnement et 9 000 € d'amende.",
+        "source": "route-L237-1"
+      },
+      "retention": {
+        "possible": true,
+        "precision": "Le permis est retenu à titre conservatoire ; les épreuves de dépistage sont faites dans les plus brefs délais (art. L224-1 I 2°).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative : le préfet doit la prononcer dans les 72 h de la rétention (120 h si des vérifications ont été faites) ; 6 mois au plus, portés à 1 an notamment en cas d'état alcoolique, d'usage de stupéfiants ou de refus des vérifications (art. L224-2). Judiciaire : 5 ans au plus, non aménageable ; annulation possible (peines de l'art. L234-2 I).",
+        "source": "route-L237-2"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": true,
+        "fourriere": true,
+        "precision": "Immobilisation possible (art. L237-1 II). Immobilisation et mise en fourrière à titre provisoire avec l'autorisation du préfet (art. L325-1-2 I 4° bis), de plein droit si l'état alcoolique délictuel est aussi établi à l'éthylomètre ; sans autorisation du procureur dans les 7 jours, le véhicule est restitué.",
+        "source": "route-L325-1-2"
+      }
+    },
+    {
+      "natinf": "213",
+      "titre": "Vitesse non adaptée aux circonstances",
+      "theme": "vitesse",
+      "rang": 22,
+      "motsCles": [
+        "vitesse excessive",
+        "vitesse inadaptee",
+        "maitre de sa vitesse"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention, sauf usage simultané du téléphone tenu en main (art. L224-1 I 7° ; liste à l'art. R224-19-1).",
+        "source": "route-L224-1"
+      },
+      "suspension": null,
+      "immobilisation": null
+    },
+    {
+      "natinf": "6096",
+      "titre": "Distance de sécurité non respectée",
+      "theme": "vitesse",
+      "rang": 23,
+      "motsCles": [
+        "interdistance",
+        "coller",
+        "trop pres"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention, sauf usage simultané du téléphone tenu en main (art. L224-1 I 7° ; liste à l'art. R224-19-1).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Judiciaire : 3 ans au plus (peine complémentaire), aménageable hors activité professionnelle.",
+        "source": "route-R412-12"
+      },
+      "immobilisation": null
+    },
+    {
+      "natinf": "8544",
+      "titre": "Récidive d'alcool au volant (0,8 g/l ou plus)",
+      "theme": "alcool-stup",
+      "rang": 24,
+      "motsCles": [
+        "recidive alcool"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Récidive : peines de l'art. L234-1 (3 ans, 9 000 €) doublées (art. 132-10 C. pénal).",
+        "source": "route-L234-1"
+      },
+      "retention": {
+        "possible": true,
+        "precision": "Le permis est retenu à titre conservatoire dès que le dépistage et le comportement font présumer l'état alcoolique ou que l'éthylomètre l'établit (art. L224-1 I 1°).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Annulation du permis de plein droit, puis interdiction de conduire sans éthylotest anti-démarrage 3 ans au plus (art. L234-13). Administrative : le préfet doit la prononcer dans les 72 h de la rétention (120 h si des vérifications ont été faites), 1 an au plus (art. L224-2).",
+        "source": "route-L234-13"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": true,
+        "fourriere": true,
+        "precision": "Immobilisation et mise en fourrière à titre provisoire avec l'autorisation du préfet : confiscation obligatoire en récidive (art. L234-12) et état alcoolique établi (art. L325-1-2 I 1° et 3°) ; sans autorisation du procureur dans les 7 jours, le véhicule est restitué.",
+        "source": "route-L325-1-2"
+      }
+    },
+    {
+      "natinf": "40246",
+      "titre": "Conduite en ayant manifestement consommé des stupéfiants",
+      "theme": "alcool-stup",
+      "rang": 25,
+      "motsCles": [
+        "stup manifeste",
+        "defonce au volant"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 3 ans d'emprisonnement et 9 000 € d'amende.",
+        "source": "route-L237-1"
+      },
+      "retention": {
+        "possible": true,
+        "precision": "Le permis est retenu à titre conservatoire s'il existe des raisons plausibles de soupçonner un usage de stupéfiants (art. L224-1 I 4°).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative : le préfet doit la prononcer dans les 72 h de la rétention (120 h si des vérifications ont été faites) ; 6 mois au plus, portés à 1 an notamment en cas d'état alcoolique, d'usage de stupéfiants ou de refus des vérifications (art. L224-2). Judiciaire : 5 ans au plus, sans sursis ni aménagement ; annulation possible (peines de l'art. L235-1 II).",
+        "source": "route-L237-2"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": true,
+        "fourriere": true,
+        "precision": "Immobilisation possible (art. L237-1 II). Immobilisation et mise en fourrière à titre provisoire avec l'autorisation du préfet (art. L325-1-2 I 4° bis) ; sans autorisation du procureur dans les 7 jours, le véhicule est restitué.",
+        "source": "route-L325-1-2"
+      }
+    },
+    {
+      "natinf": "29256",
+      "titre": "Récidive de conduite après usage de stupéfiants",
+      "theme": "alcool-stup",
+      "rang": 26,
+      "motsCles": [
+        "recidive stup"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Récidive : peines de l'art. L235-1 (3 ans, 9 000 €) doublées (art. 132-10 C. pénal).",
+        "source": "route-L235-1"
+      },
+      "retention": {
+        "possible": true,
+        "precision": "Le permis est retenu à titre conservatoire si le dépistage est positif ou s'il existe des raisons plausibles de soupçonner un usage de stupéfiants (art. L224-1 I 3° et 4°).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Annulation du permis de plein droit, avec interdiction d'en solliciter un nouveau 3 ans au plus (art. L235-4 II). Administrative : le préfet doit la prononcer dans les 72 h de la rétention (120 h si des vérifications ont été faites), 1 an au plus (art. L224-2).",
+        "source": "route-L235-4"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": true,
+        "fourriere": true,
+        "precision": "Immobilisation et mise en fourrière à titre provisoire avec l'autorisation du préfet : confiscation obligatoire en récidive (art. L235-4 I) et dépistage positif (art. L325-1-2 I 1° et 4°) ; sans autorisation du procureur dans les 7 jours, le véhicule est restitué.",
+        "source": "route-L325-1-2"
+      }
+    },
+    {
+      "natinf": "7557",
+      "titre": "Usage d'un détecteur de radars",
+      "theme": "vitesse",
+      "rang": 27,
+      "motsCles": [
+        "detecteur de radar",
+        "anti radar"
+      ],
+      "amende": null,
+      "retention": null,
+      "suspension": {
+        "texte": "Judiciaire : 3 ans au plus (peine complémentaire), aménageable hors activité professionnelle.",
+        "source": "route-R413-15"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation et mise en fourrière avec l'autorisation préalable du procureur lorsque le dispositif est placé sur le véhicule (confiscation encourue, art. R413-15 III). Le dispositif est saisi.",
+        "source": "route-L325-1-1"
+      },
+      "note": "Contravention de 5e classe : amende forfaitaire prévue par l'art. R48-1 II 7° CPP (200 €, majorée 450 € : art. R49 et R49-7 CPP)."
+    },
+    {
+      "natinf": "22037",
+      "titre": "Récidive de grand excès de vitesse (50 km/h ou plus)",
+      "theme": "vitesse",
+      "rang": 28,
+      "motsCles": [
+        "recidive grand exces"
+      ],
+      "amende": {
+        "type": "AFD",
+        "minoree": 250,
+        "forfaitaire": 300,
+        "majoree": 600,
+        "exclusions": "Possible même en récidive (art. L413-1 IV). Exclue pour un mineur ou si une autre infraction non éligible est constatée en même temps (art. 495-17 CPP).",
+        "source": "route-L413-1"
+      },
+      "retention": {
+        "possible": true,
+        "precision": "Véhicule intercepté et excès de 40 km/h ou plus mesuré par un appareil homologué (art. L224-1 I 5°). Les APJ adjoints peuvent aussi retenir le permis.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative : le préfet peut la prononcer dans les 72 h de la rétention, 6 mois au plus (art. L224-2). Judiciaire : 3 ans au plus, non aménageable ; annulation possible (3 ans au plus avant un nouveau permis).",
+        "source": "route-L413-1"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": true,
+        "fourriere": true,
+        "precision": "Immobilisation et mise en fourrière à titre provisoire avec l'autorisation préalable du préfet : confiscation obligatoire en récidive (art. L325-1-2 I 1° et 6°) ; sans autorisation du procureur dans les 7 jours, le véhicule est restitué.",
+        "source": "route-L325-1-2"
+      }
+    },
+    {
+      "natinf": "40248",
+      "titre": "Ivresse manifeste et stupéfiants manifestes au volant",
+      "theme": "alcool-stup",
+      "rang": 29,
+      "motsCles": [
+        "ivresse et stup"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Délit : 5 ans d'emprisonnement et 15 000 € d'amende.",
+        "source": "route-L237-1"
+      },
+      "retention": {
+        "possible": true,
+        "precision": "Le permis est retenu à titre conservatoire (art. L224-1 I 2° et 4°).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative : le préfet doit la prononcer dans les 72 h de la rétention (120 h si des vérifications ont été faites) ; 6 mois au plus, portés à 1 an notamment en cas d'état alcoolique, d'usage de stupéfiants ou de refus des vérifications (art. L224-2). Judiciaire : 5 ans au plus, sans sursis ni aménagement ; annulation possible (peines de l'art. L235-1 II).",
+        "source": "route-L237-2"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": true,
+        "fourriere": true,
+        "precision": "Immobilisation et mise en fourrière à titre provisoire avec l'autorisation du préfet : confiscation obligatoire (art. L237-2) et consommation manifeste (art. L325-1-2 I 1° et 4° bis) ; sans autorisation du procureur dans les 7 jours, le véhicule est restitué.",
+        "source": "route-L325-1-2"
+      }
+    },
+    {
+      "natinf": "9009",
+      "titre": "Récidive de conduite en état d'ivresse manifeste",
+      "theme": "alcool-stup",
+      "rang": 30,
+      "motsCles": [
+        "recidive ivresse"
+      ],
+      "amende": {
+        "type": "aucune",
+        "precision": "Pas d'amende forfaitaire délictuelle. Récidive : peines de l'art. L237-1 (3 ans, 9 000 €) doublées (art. 132-10 C. pénal).",
+        "source": "route-L237-1"
+      },
+      "retention": {
+        "possible": true,
+        "precision": "Le permis est retenu à titre conservatoire ; les épreuves de dépistage sont faites dans les plus brefs délais (art. L224-1 I 2°).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Annulation du permis de plein droit (art. L234-13, applicable par l'art. L237-4). Administrative : le préfet doit la prononcer dans les 72 h de la rétention (120 h si des vérifications ont été faites) ; 6 mois au plus, portés à 1 an notamment en cas d'état alcoolique, d'usage de stupéfiants ou de refus des vérifications (art. L224-2).",
+        "source": "route-L237-4"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": true,
+        "fourriere": true,
+        "precision": "Immobilisation et mise en fourrière à titre provisoire avec l'autorisation du préfet : confiscation obligatoire en récidive (art. L237-3 et L234-12) et ivresse manifeste (art. L325-1-2 I 1° et 4° bis) ; sans autorisation du procureur dans les 7 jours, le véhicule est restitué.",
+        "source": "route-L325-1-2"
+      }
+    },
+    {
+      "natinf": "22909",
+      "titre": "Détecteur de radars dans le véhicule (détention)",
+      "theme": "vitesse",
+      "rang": 31,
+      "motsCles": [
+        "detecteur de radar",
+        "transport detecteur"
+      ],
+      "amende": null,
+      "retention": null,
+      "suspension": {
+        "texte": "Judiciaire : 3 ans au plus (peine complémentaire), aménageable hors activité professionnelle.",
+        "source": "route-R413-15"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation et mise en fourrière avec l'autorisation préalable du procureur lorsque le dispositif est placé sur le véhicule (confiscation encourue, art. R413-15 III). Le dispositif est saisi.",
+        "source": "route-L325-1-1"
+      },
+      "note": "Contravention de 5e classe : amende forfaitaire prévue par l'art. R48-1 II 7° CPP (200 €, majorée 450 € : art. R49 et R49-7 CPP)."
+    },
+    {
+      "natinf": "25434",
+      "titre": "Alcool au volant d'un bus ou d'un car (0,2 g/l ou plus)",
+      "theme": "alcool-stup",
+      "rang": 32,
+      "motsCles": [
+        "transport en commun",
+        "chauffeur de bus",
+        "autocar"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention pour un taux contraventionnel : l'art. L224-1 I 1° vise l'état alcoolique délictuel de l'art. L234-1 (0,80 g/l de sang ou 0,40 mg/l d'air).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Judiciaire : 3 ans au plus (peine complémentaire), aménageable hors activité professionnelle.",
+        "source": "route-R234-1"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation possible (art. R234-1 II) : le véhicule repart dès qu'un conducteur qualifié peut le conduire (art. R325-4) ; à défaut, mise en fourrière possible (art. R325-14).",
+        "source": "route-R234-1"
+      }
+    },
+    {
+      "natinf": "6289",
+      "titre": "Vitesse anormalement réduite (gêne la circulation)",
+      "theme": "vitesse",
+      "rang": 33,
+      "motsCles": [
+        "trop lent",
+        "voie de gauche"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 22,
+        "forfaitaire": 35,
+        "majoree": 75,
+        "source": "cpp-R48-1"
+      },
       "retention": null,
       "suspension": null,
       "immobilisation": null
