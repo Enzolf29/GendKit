@@ -157,6 +157,162 @@
     "penal-132-10": {
       "label": "Code pénal, art. 132-10",
       "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006417367"
+    },
+    "route-R412-6-1": {
+      "label": "Code de la route, art. R412-6-1",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041910422"
+    },
+    "route-R412-6-2": {
+      "label": "Code de la route, art. R412-6-2",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025111520"
+    },
+    "route-R412-1": {
+      "label": "Code de la route, art. R412-1",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411287"
+    },
+    "route-R412-2": {
+      "label": "Code de la route, art. R412-2",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842111"
+    },
+    "route-R412-6": {
+      "label": "Code de la route, art. R412-6",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019277061"
+    },
+    "route-R314-1": {
+      "label": "Code de la route, art. R314-1",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042266112"
+    },
+    "route-R316-3": {
+      "label": "Code de la route, art. R316-3",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032401379"
+    },
+    "route-R316-3-1": {
+      "label": "Code de la route, art. R316-3-1",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042266076"
+    },
+    "route-R318-3": {
+      "label": "Code de la route, art. R318-3",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044944995"
+    },
+    "route-R416-11": {
+      "label": "Code de la route, art. R416-11",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842269"
+    },
+    "route-R313-3": {
+      "label": "Code de la route, art. R313-3",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042266177"
+    },
+    "route-R313-7": {
+      "label": "Code de la route, art. R313-7",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050678264"
+    },
+    "route-R416-19": {
+      "label": "Code de la route, art. R416-19",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030582704"
+    },
+    "route-R233-1": {
+      "label": "Code de la route, art. R233-1",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053304279"
+    },
+    "route-R416-7": {
+      "label": "Code de la route, art. R416-7",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842263"
+    },
+    "route-R412-30": {
+      "label": "Code de la route, art. R412-30",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039478725"
+    },
+    "route-R412-31": {
+      "label": "Code de la route, art. R412-31",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842154"
+    },
+    "route-R415-6": {
+      "label": "Code de la route, art. R415-6",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842245"
+    },
+    "route-R415-7": {
+      "label": "Code de la route, art. R415-7",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842246"
+    },
+    "route-R415-5": {
+      "label": "Code de la route, art. R415-5",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842244"
+    },
+    "route-R415-11": {
+      "label": "Code de la route, art. R415-11",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411323"
+    },
+    "route-R412-19": {
+      "label": "Code de la route, art. R412-19",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045025516"
+    },
+    "route-R412-28": {
+      "label": "Code de la route, art. R412-28",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842149"
+    },
+    "route-R412-22": {
+      "label": "Code de la route, art. R412-22",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025111525"
+    },
+    "route-R412-10": {
+      "label": "Code de la route, art. R412-10",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842127"
+    },
+    "route-R414-6": {
+      "label": "Code de la route, art. R414-6",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842219"
+    },
+    "route-R414-11": {
+      "label": "Code de la route, art. R414-11",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842229"
+    },
+    "route-R414-14": {
+      "label": "Code de la route, art. R414-14",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842233"
+    },
+    "route-R415-10": {
+      "label": "Code de la route, art. R415-10",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842250"
+    },
+    "route-R415-2": {
+      "label": "Code de la route, art. R415-2",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045025530"
+    },
+    "route-R415-12": {
+      "label": "Code de la route, art. R415-12",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842252"
+    },
+    "route-R412-9": {
+      "label": "Code de la route, art. R412-9",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050965688"
+    },
+    "route-R412-7": {
+      "label": "Code de la route, art. R412-7",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794459"
+    },
+    "route-R421-6": {
+      "label": "Code de la route, art. R421-6",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842318"
+    },
+    "route-L325-1": {
+      "label": "Code de la route, art. L325-1",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033813311"
+    },
+    "route-R325-5": {
+      "label": "Code de la route, art. R325-5",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006841882"
+    },
+    "route-R325-11": {
+      "label": "Code de la route, art. R325-11",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042265994"
+    },
+    "cpp-R49-8-5": {
+      "label": "Code de procédure pénale, art. R49-8-5",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049692202"
+    },
+    "cpp-529-7": {
+      "label": "Code de procédure pénale, art. 529-7",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033459168"
     }
   },
   "entries": [
@@ -203,12 +359,35 @@
       "rang": 2,
       "motsCles": [
         "telephone",
-        "portable"
+        "portable",
+        "telephone au volant",
+        "texto",
+        "sms"
       ],
-      "amende": null,
-      "retention": null,
-      "suspension": null,
-      "immobilisation": null
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention pour le téléphone seul. Rétention si, véhicule intercepté, une autre infraction de la liste est établie en même temps : feu rouge ou orange, stop, cédez-le-passage, priorité piéton, ligne continue, bande d'arrêt d'urgence, vitesse, distance de sécurité, dépassement, circulation à gauche, clignotant (art. L224-1 I 7° et R224-19-1) ; ou en cas d'accident ayant causé la mort ou un dommage corporel (6°). Les APJ adjoints peuvent aussi retenir le permis dans le cas du 7° (art. L224-1 III).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention (autre infraction de la liste en même temps, ou accident corporel), il peut aussi la prononcer dans les 72 h : 6 mois au plus, pouvant être portée à 1 an en cas d'accident corporel ou mortel (art. L224-2 I 4°, 5° et II). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
+        "source": "route-R412-6-1"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R412-6-1 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R412-6-1"
+      },
+      "note": "Écouteur ou oreillette : NATINF 31063. L'art. R412-6-1 vise le téléphone tenu en main ; il ne vise pas l'usage sans le tenir en main et sans rien porter à l'oreille."
     },
     {
       "natinf": "25386",
@@ -247,10 +426,45 @@
       }
     },
     {
+      "natinf": "12929",
+      "titre": "Ceinture de sécurité non attachée (conducteur)",
+      "theme": "telephone-equipements",
+      "rang": 4,
+      "motsCles": [
+        "ceinture",
+        "pas de ceinture",
+        "ceinture non bouclee"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R412-1).",
+        "source": "route-R412-1"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R412-1 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R412-1"
+      },
+      "note": "Dispenses (art. R412-1 II) : morphologie manifestement inadaptée, certificat médical d'exemption, intervention d'urgence (véhicule d'intérêt général prioritaire, ambulance), taxi en service, et en agglomération : services publics s'arrêtant fréquemment, livraisons de porte à porte."
+    },
+    {
       "natinf": "11302",
       "titre": "Excès de vitesse de 20 à moins de 30 km/h",
       "theme": "vitesse",
-      "rang": 4,
+      "rang": 5,
       "motsCles": [
         "exces de vitesse 20 km h"
       ],
@@ -282,33 +496,79 @@
       "natinf": "210",
       "titre": "Feu rouge non respecté",
       "theme": "signalisation",
-      "rang": 5,
+      "rang": 6,
       "motsCles": [
-        "feu rouge"
+        "feu rouge",
+        "griller un feu",
+        "feu grille",
+        "brule le feu"
       ],
-      "amende": null,
-      "retention": null,
-      "suspension": null,
-      "immobilisation": null
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention pour cette seule infraction. Rétention si l'usage du téléphone tenu en main est établi en même temps, véhicule intercepté (art. L224-1 I 7° et R224-19-1).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention pour usage simultané du téléphone tenu en main, il peut aussi la prononcer dans les 72 h, 6 mois au plus (art. L224-2 I 5° et II). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
+        "source": "route-R412-30"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R412-30 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R412-30"
+      },
+      "note": "L'arrêt se fait à la ligne d'arrêt ; sans ligne, avant le passage piéton qui précède le feu, sinon à l'aplomb du feu (art. R412-30)."
     },
     {
       "natinf": "203",
       "titre": "Stop non respecté",
       "theme": "signalisation",
-      "rang": 6,
+      "rang": 7,
       "motsCles": [
-        "stop"
+        "stop",
+        "panneau stop",
+        "griller un stop",
+        "arret au stop"
       ],
-      "amende": null,
-      "retention": null,
-      "suspension": null,
-      "immobilisation": null
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention pour cette seule infraction. Rétention si l'usage du téléphone tenu en main est établi en même temps, véhicule intercepté (art. L224-1 I 7° et R224-19-1), ou en cas d'accident ayant causé la mort ou un dommage corporel (art. L224-1 I 6°).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention (téléphone tenu en main en même temps ou accident corporel), il peut aussi la prononcer dans les 72 h : 6 mois au plus, pouvant être portée à 1 an en cas d'accident corporel ou mortel (art. L224-2). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
+        "source": "route-R415-6"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R415-6 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R415-6"
+      },
+      "note": "Arrêt marqué au stop mais priorité refusée ensuite : NATINF 6112."
     },
     {
       "natinf": "13322",
       "titre": "Alcool au volant de 0,5 à moins de 0,8 g/l de sang",
       "theme": "alcool-stup",
-      "rang": 7,
+      "rang": 8,
       "motsCles": [
         "alcoolemie",
         "taux contraventionnel",
@@ -342,7 +602,7 @@
       "natinf": "6163",
       "titre": "Défaut d'assurance",
       "theme": "papiers",
-      "rang": 8,
+      "rang": 9,
       "motsCles": [
         "assurance"
       ],
@@ -355,7 +615,7 @@
       "natinf": "23761",
       "titre": "Conduite après usage de stupéfiants",
       "theme": "alcool-stup",
-      "rang": 9,
+      "rang": 10,
       "motsCles": [
         "stup au volant",
         "cannabis au volant",
@@ -388,7 +648,7 @@
       "natinf": "1247",
       "titre": "Alcool au volant : 0,8 g/l ou plus (0,4 mg/l air)",
       "theme": "alcool-stup",
-      "rang": 10,
+      "rang": 11,
       "motsCles": [
         "alcoolemie delictuelle",
         "taux delictuel",
@@ -420,7 +680,7 @@
       "natinf": "12522",
       "titre": "Voiture sans contrôle technique",
       "theme": "papiers",
-      "rang": 11,
+      "rang": 12,
       "motsCles": [
         "controle technique"
       ],
@@ -430,10 +690,45 @@
       "immobilisation": null
     },
     {
+      "natinf": "11325",
+      "titre": "Franchissement de ligne continue",
+      "theme": "signalisation",
+      "rang": 13,
+      "motsCles": [
+        "ligne continue",
+        "ligne blanche",
+        "franchir la ligne"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention pour cette seule infraction. Rétention si l'usage du téléphone tenu en main est établi en même temps, véhicule intercepté (art. L224-1 I 7° et R224-19-1).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention pour usage simultané du téléphone tenu en main, il peut aussi la prononcer dans les 72 h, 6 mois au plus (art. L224-2 I 5° et II). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
+        "source": "route-R412-19"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R412-19 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R412-19"
+      },
+      "note": "Le chevauchement est autorisé pour dépasser un cycle, un cyclomobile léger ou un engin de déplacement personnel motorisé (art. R412-19)."
+    },
+    {
       "natinf": "11301",
       "titre": "Excès de vitesse de 30 à moins de 40 km/h",
       "theme": "vitesse",
-      "rang": 12,
+      "rang": 14,
       "motsCles": [
         "exces de vitesse 30 km h"
       ],
@@ -465,7 +760,7 @@
       "natinf": "180",
       "titre": "Usage de stupéfiants",
       "theme": "alcool-stup",
-      "rang": 13,
+      "rang": 15,
       "motsCles": [
         "consommation de stupefiant",
         "fumer un joint",
@@ -497,10 +792,117 @@
       }
     },
     {
+      "natinf": "12930",
+      "titre": "Ceinture non attachée par un passager",
+      "theme": "telephone-equipements",
+      "rang": 16,
+      "motsCles": [
+        "ceinture passager",
+        "passager non attache"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R412-1).",
+        "source": "route-R412-1"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R412-1 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R412-1"
+      },
+      "note": "L'amende est due par le passager lui-même (art. R412-1 III). Passager de moins de 18 ans : le conducteur doit aussi s'assurer qu'il est attaché (art. R412-2, NATINF 11065)."
+    },
+    {
+      "natinf": "11065",
+      "titre": "Enfant non attaché ou sans siège auto",
+      "theme": "telephone-equipements",
+      "rang": 17,
+      "motsCles": [
+        "siege auto",
+        "rehausseur",
+        "enfant non attache",
+        "siege bebe",
+        "mineur non attache"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R412-2).",
+        "source": "route-R412-2"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R412-2 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R412-2"
+      },
+      "note": "Véhicule de 9 places au plus : le conducteur doit s'assurer que tout passager de moins de 18 ans est attaché (ceinture ou système de retenue) ; système de retenue adapté obligatoire avant 10 ans, sauf morphologie adaptée à la ceinture, certificat médical d'exemption, taxi ou transport en commun (art. R412-2)."
+    },
+    {
+      "natinf": "202",
+      "titre": "Refus de priorité à un piéton engagé",
+      "theme": "signalisation",
+      "rang": 18,
+      "motsCles": [
+        "pieton",
+        "passage pieton",
+        "passage cloute",
+        "priorite pieton"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention pour cette seule infraction. Rétention si l'usage du téléphone tenu en main est établi en même temps, véhicule intercepté (art. L224-1 I 7° et R224-19-1), ou en cas d'accident ayant causé la mort ou un dommage corporel (art. L224-1 I 6°).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention (téléphone tenu en main en même temps ou accident corporel), il peut aussi la prononcer dans les 72 h : 6 mois au plus, pouvant être portée à 1 an en cas d'accident corporel ou mortel (art. L224-2). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
+        "source": "route-R415-11"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R415-11 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R415-11"
+      },
+      "note": "Piéton qui manifeste clairement l'intention de traverser : NATINF 28031 ; en zone de rencontre ou aire piétonne : NATINF 26959 et 26960."
+    },
+    {
       "natinf": "21527",
       "titre": "Excès de vitesse de 40 à moins de 50 km/h",
       "theme": "vitesse",
-      "rang": 14,
+      "rang": 19,
       "motsCles": [
         "exces de vitesse 40 km h"
       ],
@@ -532,7 +934,7 @@
       "natinf": "6252",
       "titre": "Ivresse publique manifeste (IPM)",
       "theme": "alcool-stup",
-      "rang": 15,
+      "rang": 20,
       "motsCles": [
         "ivresse publique",
         "degrisement",
@@ -562,10 +964,44 @@
       "note": "Mesure de police : conduite au local de police ou en chambre de sûreté après examen médical, jusqu'à ce que la personne ait recouvré la raison (art. L3341-1 CSP)."
     },
     {
+      "natinf": "6111",
+      "titre": "Cédez-le-passage non respecté",
+      "theme": "signalisation",
+      "rang": 21,
+      "motsCles": [
+        "cedez le passage",
+        "refus de priorite cedez",
+        "triangle pointe en bas"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention pour cette seule infraction. Rétention si l'usage du téléphone tenu en main est établi en même temps, véhicule intercepté (art. L224-1 I 7° et R224-19-1), ou en cas d'accident ayant causé la mort ou un dommage corporel (art. L224-1 I 6°).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention (téléphone tenu en main en même temps ou accident corporel), il peut aussi la prononcer dans les 72 h : 6 mois au plus, pouvant être portée à 1 an en cas d'accident corporel ou mortel (art. L224-2). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
+        "source": "route-R415-7"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R415-7 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R415-7"
+      }
+    },
+    {
       "natinf": "21526",
       "titre": "Grand excès de vitesse : 50 km/h ou plus",
       "theme": "vitesse",
-      "rang": 16,
+      "rang": 22,
       "motsCles": [
         "grand exces",
         "exces de vitesse 50 km h",
@@ -597,10 +1033,115 @@
       }
     },
     {
+      "natinf": "6124",
+      "titre": "Pneu lisse ou déchiré",
+      "theme": "telephone-equipements",
+      "rang": 23,
+      "motsCles": [
+        "pneu lisse",
+        "pneu use",
+        "pneumatique use",
+        "toile apparente"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R314-1).",
+        "source": "route-R314-1"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation possible (art. R314-1). Elle peut n'être rendue effective que là où le conducteur pourra faire cesser l'infraction, ou au lieu de réparation (art. R325-5) ; sans justification de la remise en état dans les 48 h, l'officier de police judiciaire peut la transformer en mise en fourrière (art. R325-11).",
+        "source": "route-R314-1"
+      }
+    },
+    {
+      "natinf": "256",
+      "titre": "Circulation en sens interdit",
+      "theme": "signalisation",
+      "rang": 24,
+      "motsCles": [
+        "sens interdit",
+        "contresens",
+        "sens unique"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
+        "source": "route-R412-28"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R412-28 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R412-28"
+      }
+    },
+    {
+      "natinf": "31063",
+      "titre": "Écouteurs ou oreillette au volant",
+      "theme": "telephone-equipements",
+      "rang": 25,
+      "motsCles": [
+        "ecouteur",
+        "oreillette",
+        "casque audio",
+        "kit pieton"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : l'art. L224-1 ne vise que le téléphone tenu en main.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
+        "source": "route-R412-6-1"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R412-6-1 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R412-6-1"
+      },
+      "note": "Exceptions (art. R412-6-1) : appareils correcteurs de surdité ; conducteurs de véhicules d'intérêt général prioritaire ; enseignement et examen du permis deux-roues, tricycles et quadricycles à moteur."
+    },
+    {
       "natinf": "35274",
       "titre": "Excès de vitesse de moins de 5 km/h, limite au-dessus de 50",
       "theme": "vitesse",
-      "rang": 17,
+      "rang": 26,
       "motsCles": [
         "tres petit exces",
         "moins de 5 km h"
@@ -633,7 +1174,7 @@
       "natinf": "35273",
       "titre": "Excès de vitesse de moins de 5 km/h, limite de 50 ou moins",
       "theme": "vitesse",
-      "rang": 18,
+      "rang": 27,
       "motsCles": [
         "tres petit exces"
       ],
@@ -662,10 +1203,46 @@
       }
     },
     {
+      "natinf": "32050",
+      "titre": "Vitres avant trop teintées",
+      "theme": "telephone-equipements",
+      "rang": 28,
+      "motsCles": [
+        "vitre teintee",
+        "vitres surteintees",
+        "film teinte",
+        "transparence"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R316-3-1).",
+        "source": "route-R316-3-1"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation possible (art. R316-3-1). Elle peut n'être rendue effective que là où le conducteur pourra faire cesser l'infraction, ou au lieu de réparation (art. R325-5) ; sans justification de la remise en état dans les 48 h, l'officier de police judiciaire peut la transformer en mise en fourrière (art. R325-11).",
+        "source": "route-R316-3-1"
+      },
+      "note": "Pare-brise et vitres latérales avant : transmission de la lumière d'au moins 70 % (art. R316-3)."
+    },
+    {
       "natinf": "51",
       "titre": "Refus de se soumettre au contrôle d'alcoolémie",
       "theme": "alcool-stup",
-      "rang": 19,
+      "rang": 29,
       "motsCles": [
         "refus de souffler",
         "refus ethylometre",
@@ -694,10 +1271,78 @@
       }
     },
     {
+      "natinf": "11326",
+      "titre": "Chevauchement de ligne continue",
+      "theme": "signalisation",
+      "rang": 30,
+      "motsCles": [
+        "chevauchement",
+        "mordre la ligne",
+        "ligne continue"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention pour cette seule infraction. Rétention si l'usage du téléphone tenu en main est établi en même temps, véhicule intercepté (art. L224-1 I 7° et R224-19-1).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention pour usage simultané du téléphone tenu en main, il peut aussi la prononcer dans les 72 h, 6 mois au plus (art. L224-2 I 5° et II). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
+        "source": "route-R412-19"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R412-19 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R412-19"
+      },
+      "note": "Le chevauchement est autorisé pour dépasser un cycle, un cyclomobile léger ou un engin de déplacement personnel motorisé (art. R412-19)."
+    },
+    {
+      "natinf": "207",
+      "titre": "Refus de priorité à droite",
+      "theme": "signalisation",
+      "rang": 31,
+      "motsCles": [
+        "priorite a droite",
+        "refus de priorite"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention pour cette seule infraction, ni avec le téléphone (l'art. R415-5 n'est pas dans la liste de l'art. R224-19-1). Rétention en cas d'accident ayant causé la mort ou un dommage corporel (art. L224-1 I 6°).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention pour accident corporel ou mortel, il peut aussi la prononcer dans les 72 h : 6 mois au plus, pouvant être portée à 1 an (art. L224-2 I 4° et II). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
+        "source": "route-R415-5"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R415-5 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R415-5"
+      }
+    },
+    {
       "natinf": "31060",
       "titre": "Alcool au volant en permis probatoire (0,2 g/l ou plus)",
       "theme": "alcool-stup",
-      "rang": 20,
+      "rang": 32,
       "motsCles": [
         "jeune permis",
         "permis probatoire",
@@ -731,7 +1376,7 @@
       "natinf": "22988",
       "titre": "Refus de se soumettre au contrôle de stupéfiants",
       "theme": "alcool-stup",
-      "rang": 21,
+      "rang": 33,
       "motsCles": [
         "refus test salivaire",
         "refus depistage stupefiant",
@@ -763,7 +1408,7 @@
       "natinf": "23762",
       "titre": "Stupéfiants et alcool au volant (dès 0,5 g/l ou 0,2 g/l)",
       "theme": "alcool-stup",
-      "rang": 22,
+      "rang": 34,
       "motsCles": [
         "stup et alcool",
         "alcool et cannabis"
@@ -795,7 +1440,7 @@
       "natinf": "41",
       "titre": "Conduite en état d'ivresse manifeste",
       "theme": "alcool-stup",
-      "rang": 23,
+      "rang": 35,
       "motsCles": [
         "ivresse au volant",
         "ivre au volant"
@@ -826,7 +1471,7 @@
       "natinf": "213",
       "titre": "Vitesse non adaptée aux circonstances",
       "theme": "vitesse",
-      "rang": 24,
+      "rang": 36,
       "motsCles": [
         "vitesse excessive",
         "vitesse inadaptee",
@@ -860,7 +1505,7 @@
       "natinf": "6096",
       "titre": "Distance de sécurité non respectée",
       "theme": "vitesse",
-      "rang": 25,
+      "rang": 37,
       "motsCles": [
         "interdistance",
         "coller",
@@ -891,10 +1536,324 @@
       }
     },
     {
+      "natinf": "6118",
+      "titre": "Feu orange (jaune fixe) non respecté",
+      "theme": "signalisation",
+      "rang": 38,
+      "motsCles": [
+        "feu orange",
+        "feu jaune",
+        "orange bien mur"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 22,
+        "forfaitaire": 35,
+        "majoree": 75,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention pour cette seule infraction. Rétention si l'usage du téléphone tenu en main est établi en même temps, véhicule intercepté (art. L224-1 I 7° et R224-19-1).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension judiciaire (art. R412-31). Administrative seulement après une rétention pour usage simultané du téléphone tenu en main : le préfet peut la prononcer dans les 72 h, 6 mois au plus (art. L224-2 I 5° et II).",
+        "source": "route-R412-31"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R412-31 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R412-31"
+      },
+      "note": "Pas d'infraction si, à l'allumage du feu, le conducteur ne pouvait plus s'arrêter dans des conditions de sécurité suffisantes (art. R412-31)."
+    },
+    {
+      "natinf": "6102",
+      "titre": "Dépassement par la droite",
+      "theme": "signalisation",
+      "rang": 39,
+      "motsCles": [
+        "depassement a droite",
+        "doubler par la droite",
+        "double a droite"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention pour cette seule infraction. Rétention si l'usage du téléphone tenu en main est établi en même temps, véhicule intercepté (art. L224-1 I 7° et R224-19-1), ou en cas d'accident ayant causé la mort ou un dommage corporel (art. L224-1 I 6°).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention (téléphone tenu en main en même temps ou accident corporel), il peut aussi la prononcer dans les 72 h : 6 mois au plus, pouvant être portée à 1 an en cas d'accident corporel ou mortel (art. L224-2). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
+        "source": "route-R414-6"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R414-6 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R414-6"
+      },
+      "note": "Le dépassement par la droite est obligatoire pour un véhicule qui a signalé qu'il tournait à gauche (art. R414-6 II)."
+    },
+    {
+      "natinf": "22658",
+      "titre": "Pot d'échappement modifié ou non entretenu",
+      "theme": "telephone-equipements",
+      "rang": 40,
+      "motsCles": [
+        "pot",
+        "echappement",
+        "pot trafique",
+        "pot debride",
+        "silencieux"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R318-3).",
+        "source": "route-R318-3"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation possible (art. R318-3). Elle peut n'être rendue effective que là où le conducteur pourra faire cesser l'infraction, ou au lieu de réparation (art. R325-5) ; sans justification de la remise en état dans les 48 h, l'officier de police judiciaire peut la transformer en mise en fourrière (art. R325-11).",
+        "source": "route-R318-3"
+      }
+    },
+    {
+      "natinf": "217",
+      "titre": "Changement de direction sans clignotant",
+      "theme": "signalisation",
+      "rang": 41,
+      "motsCles": [
+        "clignotant",
+        "pas de clignotant",
+        "sans clignotant"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 22,
+        "forfaitaire": 35,
+        "majoree": 75,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention pour cette seule infraction. Rétention si l'usage du téléphone tenu en main est établi en même temps, véhicule intercepté (art. L224-1 I 7° et R224-19-1).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention pour usage simultané du téléphone tenu en main, il peut aussi la prononcer dans les 72 h, 6 mois au plus (art. L224-2 I 5° et II). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
+        "source": "route-R412-10"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R412-10 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R412-10"
+      }
+    },
+    {
+      "natinf": "26963",
+      "titre": "Écran allumé dans le champ de vision (vidéo, tablette)",
+      "theme": "telephone-equipements",
+      "rang": 42,
+      "motsCles": [
+        "ecran",
+        "video au volant",
+        "tablette",
+        "film au volant"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": null,
+        "forfaitaire": 200,
+        "majoree": 450,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R412-6-2).",
+        "source": "route-R412-6-2"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R412-6-2 ne la prévoit pas (seul l'appareil est saisi) ; la confiscation du véhicule n'est pas encourue (art. L325-1-1) et le cas n'est pas visé par l'art. L325-1-2.",
+        "source": "route-R412-6-2"
+      },
+      "note": "Contravention de 5e classe : amende forfaitaire prévue par l'art. R48-1 II 7° CPP (200 €, majorée 450 € : art. R49 et R49-7 CPP). Minorée non indiquée : le renvoi de l'art. R49-8-5 CPP (R48-1 II 6°) ne vise plus l'art. R412-6-2. L'appareil est saisi ; sa confiscation est de plein droit en cas de condamnation. Les aides à la conduite ou à la navigation (GPS) ne sont pas visées."
+    },
+    {
+      "natinf": "11052",
+      "titre": "Circulation de nuit sans éclairage (sans phares)",
+      "theme": "telephone-equipements",
+      "rang": 43,
+      "motsCles": [
+        "sans phare",
+        "sans lumiere",
+        "tous feux eteints"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
+        "source": "route-R416-11"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R416-11 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R416-11"
+      },
+      "note": "Vise la circulation la nuit, ou le jour par visibilité insuffisante, sans éclairage ni signalisation, dans un lieu sans éclairage public (art. R416-11)."
+    },
+    {
+      "natinf": "22833",
+      "titre": "Feu de croisement absent ou défectueux (phare grillé)",
+      "theme": "telephone-equipements",
+      "rang": 44,
+      "motsCles": [
+        "phare grille",
+        "ampoule grillee",
+        "feu de croisement"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 45,
+        "forfaitaire": 68,
+        "majoree": 180,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R313-3).",
+        "source": "route-R313-3"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation possible la nuit, ou le jour par visibilité insuffisante (art. R313-3). Elle peut n'être rendue effective que là où le conducteur pourra faire cesser l'infraction, ou au lieu de réparation (art. R325-5) ; sans justification de la remise en état dans les 48 h, l'officier de police judiciaire peut la transformer en mise en fourrière (art. R325-11).",
+        "source": "route-R313-3"
+      }
+    },
+    {
+      "natinf": "22837",
+      "titre": "Feu stop absent ou défectueux",
+      "theme": "telephone-equipements",
+      "rang": 45,
+      "motsCles": [
+        "feu stop",
+        "stop grille",
+        "feu de freinage"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 45,
+        "forfaitaire": 68,
+        "majoree": 180,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R313-7).",
+        "source": "route-R313-7"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation possible la nuit, ou le jour par visibilité insuffisante (art. R313-7). Elle peut n'être rendue effective que là où le conducteur pourra faire cesser l'infraction, ou au lieu de réparation (art. R325-5) ; sans justification de la remise en état dans les 48 h, l'officier de police judiciaire peut la transformer en mise en fourrière (art. R325-11).",
+        "source": "route-R313-7"
+      }
+    },
+    {
+      "natinf": "28649",
+      "titre": "Bande d'arrêt d'urgence : ligne franchie sans nécessité",
+      "theme": "signalisation",
+      "rang": 46,
+      "motsCles": [
+        "bau",
+        "bande d arret d urgence",
+        "rouler sur la bau"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention pour cette seule infraction. Rétention si l'usage du téléphone tenu en main est établi en même temps, véhicule intercepté (art. L224-1 I 7° et R224-19-1).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention pour usage simultané du téléphone tenu en main, il peut aussi la prononcer dans les 72 h, 6 mois au plus (art. L224-2 I 5° et II). Judiciaire : 3 ans au plus (peine complémentaire).",
+        "source": "route-R412-22"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R412-22 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R412-22"
+      },
+      "note": "Les lignes de la bande d'arrêt d'urgence ne peuvent être franchies ou chevauchées qu'en cas de nécessité absolue (art. R412-22). Le texte ne prévoit pas de limiter la suspension à la conduite hors activité professionnelle."
+    },
+    {
       "natinf": "8544",
       "titre": "Récidive d'alcool au volant (0,8 g/l ou plus)",
       "theme": "alcool-stup",
-      "rang": 26,
+      "rang": 47,
       "motsCles": [
         "recidive alcool"
       ],
@@ -921,10 +1880,111 @@
       }
     },
     {
+      "natinf": "6091",
+      "titre": "Refus de priorité à l'entrée d'un rond-point",
+      "theme": "signalisation",
+      "rang": 48,
+      "motsCles": [
+        "rond point",
+        "giratoire",
+        "refus de priorite rond point"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention pour cette seule infraction, ni avec le téléphone (l'art. R415-10 n'est pas dans la liste de l'art. R224-19-1). Rétention en cas d'accident ayant causé la mort ou un dommage corporel (art. L224-1 I 6°).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention pour accident corporel ou mortel, il peut aussi la prononcer dans les 72 h : 6 mois au plus, pouvant être portée à 1 an (art. L224-2 I 4° et II). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
+        "source": "route-R415-10"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R415-10 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R415-10"
+      }
+    },
+    {
+      "natinf": "24090",
+      "titre": "Circulation dans un couloir de bus",
+      "theme": "signalisation",
+      "rang": 49,
+      "motsCles": [
+        "couloir de bus",
+        "voie de bus",
+        "voie reservee bus"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R412-7).",
+        "source": "route-R412-7"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R412-7 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R412-7"
+      }
+    },
+    {
+      "natinf": "28031",
+      "titre": "Refus de priorité à un piéton qui veut traverser",
+      "theme": "signalisation",
+      "rang": 50,
+      "motsCles": [
+        "pieton qui attend",
+        "intention de traverser"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention pour cette seule infraction. Rétention si l'usage du téléphone tenu en main est établi en même temps, véhicule intercepté (art. L224-1 I 7° et R224-19-1), ou en cas d'accident ayant causé la mort ou un dommage corporel (art. L224-1 I 6°).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention (téléphone tenu en main en même temps ou accident corporel), il peut aussi la prononcer dans les 72 h : 6 mois au plus, pouvant être portée à 1 an en cas d'accident corporel ou mortel (art. L224-2). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
+        "source": "route-R415-11"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R415-11 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R415-11"
+      }
+    },
+    {
       "natinf": "40246",
       "titre": "Conduite en ayant manifestement consommé des stupéfiants",
       "theme": "alcool-stup",
-      "rang": 27,
+      "rang": 51,
       "motsCles": [
         "stup manifeste",
         "defonce au volant"
@@ -952,10 +2012,77 @@
       }
     },
     {
+      "natinf": "11057",
+      "titre": "Dépassement sans visibilité (virage, sommet de côte)",
+      "theme": "signalisation",
+      "rang": 52,
+      "motsCles": [
+        "depassement dangereux",
+        "doubler dans un virage",
+        "sommet de cote"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention pour cette seule infraction. Rétention si l'usage du téléphone tenu en main est établi en même temps, véhicule intercepté (art. L224-1 I 7° et R224-19-1), ou en cas d'accident ayant causé la mort ou un dommage corporel (art. L224-1 I 6°).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention (téléphone tenu en main en même temps ou accident corporel), il peut aussi la prononcer dans les 72 h : 6 mois au plus, pouvant être portée à 1 an en cas d'accident corporel ou mortel (art. L224-2). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
+        "source": "route-R414-11"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R414-11 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R414-11"
+      }
+    },
+    {
+      "natinf": "10097",
+      "titre": "Dépassement malgré un panneau d'interdiction",
+      "theme": "signalisation",
+      "rang": 53,
+      "motsCles": [
+        "interdiction de depasser",
+        "panneau interdiction de doubler"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention pour cette seule infraction, ni avec le téléphone (l'art. R414-14 n'est pas dans la liste de l'art. R224-19-1). Rétention en cas d'accident ayant causé la mort ou un dommage corporel (art. L224-1 I 6°).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension judiciaire (art. R414-14). Administrative seulement après une rétention pour accident corporel ou mortel : le préfet peut la prononcer dans les 72 h, 6 mois au plus, pouvant être portée à 1 an (art. L224-2 I 4° et II).",
+        "source": "route-R414-14"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R414-14 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R414-14"
+      }
+    },
+    {
       "natinf": "29256",
       "titre": "Récidive de conduite après usage de stupéfiants",
       "theme": "alcool-stup",
-      "rang": 28,
+      "rang": 54,
       "motsCles": [
         "recidive stup"
       ],
@@ -982,10 +2109,116 @@
       }
     },
     {
+      "natinf": "6093",
+      "titre": "Circulation à gauche sur une route à double sens",
+      "theme": "signalisation",
+      "rang": 55,
+      "motsCles": [
+        "rouler a gauche",
+        "circulation a gauche"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention pour cette seule infraction. Rétention si l'usage du téléphone tenu en main est établi en même temps, véhicule intercepté (art. L224-1 I 7° et R224-19-1).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention pour usage simultané du téléphone tenu en main, il peut aussi la prononcer dans les 72 h, 6 mois au plus (art. L224-2 I 5° et II). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
+        "source": "route-R412-9"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R412-9 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R412-9"
+      },
+      "note": "Ne pas confondre avec le fait de ne pas serrer à droite (2e classe, NATINF 6092)."
+    },
+    {
+      "natinf": "10093",
+      "titre": "Intersection bloquée (engagé sans pouvoir dégager)",
+      "theme": "signalisation",
+      "rang": 56,
+      "motsCles": [
+        "bloquer le carrefour",
+        "carrefour bloque",
+        "intersection bloquee"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention pour cette seule infraction, ni avec le téléphone (l'art. R415-2 n'est pas dans la liste de l'art. R224-19-1). Rétention en cas d'accident ayant causé la mort ou un dommage corporel (art. L224-1 I 6°).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension judiciaire (art. R415-2). Administrative seulement après une rétention pour accident corporel ou mortel : le préfet peut la prononcer dans les 72 h, 6 mois au plus, pouvant être portée à 1 an (art. L224-2 I 4° et II).",
+        "source": "route-R415-2"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R415-2 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R415-2"
+      },
+      "note": "Engagement dans le sas entre les deux lignes d'arrêt (sas vélo) : NATINF 22795 (2e classe)."
+    },
+    {
+      "natinf": "11077",
+      "titre": "Refus de priorité à un véhicule prioritaire (sirène)",
+      "theme": "signalisation",
+      "rang": 57,
+      "motsCles": [
+        "vehicule prioritaire",
+        "gyrophare",
+        "sirene",
+        "deux tons",
+        "pompiers",
+        "ambulance"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention pour cette seule infraction, ni avec le téléphone (l'art. R415-12 n'est pas dans la liste de l'art. R224-19-1). Rétention en cas d'accident ayant causé la mort ou un dommage corporel (art. L224-1 I 6°).",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Après une rétention pour accident corporel ou mortel, il peut aussi la prononcer dans les 72 h : 6 mois au plus, pouvant être portée à 1 an (art. L224-2 I 4° et II). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
+        "source": "route-R415-12"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R415-12 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R415-12"
+      }
+    },
+    {
       "natinf": "7557",
       "titre": "Usage d'un détecteur de radars",
       "theme": "vitesse",
-      "rang": 29,
+      "rang": 58,
       "motsCles": [
         "detecteur de radar",
         "anti radar"
@@ -1019,7 +2252,7 @@
       "natinf": "22037",
       "titre": "Récidive de grand excès de vitesse (50 km/h ou plus)",
       "theme": "vitesse",
-      "rang": 30,
+      "rang": 59,
       "motsCles": [
         "recidive grand exces"
       ],
@@ -1049,10 +2282,149 @@
       }
     },
     {
+      "natinf": "26987",
+      "titre": "Absence de gilet jaune dans le véhicule",
+      "theme": "telephone-equipements",
+      "rang": 60,
+      "motsCles": [
+        "gilet jaune",
+        "gilet haute visibilite"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": null,
+        "forfaitaire": 11,
+        "majoree": 33,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R416-19).",
+        "source": "route-R416-19"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R416-19 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R416-19"
+      },
+      "note": "Le gilet doit être à portée de main ; en deux-roues, tricycle ou quadricycle non carrossé, sur soi ou dans un rangement du véhicule (art. R416-19 II). Ne pas le porter en descendant après un arrêt d'urgence : NATINF 26985 (4e classe)."
+    },
+    {
+      "natinf": "26986",
+      "titre": "Absence de triangle de présignalisation",
+      "theme": "telephone-equipements",
+      "rang": 61,
+      "motsCles": [
+        "triangle",
+        "triangle de signalisation"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": null,
+        "forfaitaire": 11,
+        "majoree": 33,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R233-1).",
+        "source": "route-R233-1"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R233-1 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R233-1"
+      },
+      "note": "Non exigé des deux ou trois-roues à moteur et quadricycles à moteur non carrossés (art. R416-19 III)."
+    },
+    {
+      "natinf": "22890",
+      "titre": "Feux de brouillard allumés sans raison",
+      "theme": "telephone-equipements",
+      "rang": 62,
+      "motsCles": [
+        "antibrouillard",
+        "feu de brouillard",
+        "anti brouillard"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R416-7).",
+        "source": "route-R416-7"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R416-7 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R416-7"
+      },
+      "note": "Feux arrière de brouillard : seulement par brouillard ou chute de neige ; feux avant : brouillard, neige ou forte pluie, et sur routes étroites et sinueuses hors agglomération (art. R416-7)."
+    },
+    {
+      "natinf": "6090",
+      "titre": "Conducteur gêné pour conduire (passagers, objets)",
+      "theme": "telephone-equipements",
+      "rang": 63,
+      "motsCles": [
+        "champ de vision",
+        "objet genant",
+        "manoeuvrer",
+        "position de conduite"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 22,
+        "forfaitaire": 35,
+        "majoree": 75,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Pas de suspension : aucune peine complémentaire de suspension n'est prévue (art. R412-6).",
+        "source": "route-R412-6"
+      },
+      "immobilisation": {
+        "possible": true,
+        "provisoire": false,
+        "fourriere": true,
+        "precision": "Immobilisation possible (art. R412-6 IV) ; elle est levée dès que la cause a cessé (passagers, objets ou vitres masquées) ; sans justification de la remise en état dans les 48 h, l'officier de police judiciaire peut la transformer en mise en fourrière (art. R325-11).",
+        "source": "route-R412-6"
+      },
+      "note": "Le nombre ou la position des passagers, les objets transportés ou des objets non transparents sur les vitres ne doivent pas réduire les mouvements ni le champ de vision du conducteur (art. R412-6 II)."
+    },
+    {
       "natinf": "40248",
       "titre": "Ivresse manifeste et stupéfiants manifestes au volant",
       "theme": "alcool-stup",
-      "rang": 31,
+      "rang": 64,
       "motsCles": [
         "ivresse et stup"
       ],
@@ -1082,7 +2454,7 @@
       "natinf": "9009",
       "titre": "Récidive de conduite en état d'ivresse manifeste",
       "theme": "alcool-stup",
-      "rang": 32,
+      "rang": 65,
       "motsCles": [
         "recidive ivresse"
       ],
@@ -1112,7 +2484,7 @@
       "natinf": "22909",
       "titre": "Détecteur de radars dans le véhicule (détention)",
       "theme": "vitesse",
-      "rang": 33,
+      "rang": 66,
       "motsCles": [
         "detecteur de radar",
         "transport detecteur"
@@ -1143,10 +2515,43 @@
       "note": "Amende forfaitaire de 5e classe : éligibilité art. R48-1 II 7° CPP, montants art. R49 (200 €) et R49-7 (450 €) CPP. Minorée non indiquée : le renvoi de l'art. R49-8-5 CPP (R48-1 II 6°) ne vise plus l'art. R413-15."
     },
     {
+      "natinf": "6212",
+      "titre": "Demi-tour ou marche arrière sur autoroute",
+      "theme": "signalisation",
+      "rang": 67,
+      "motsCles": [
+        "demi tour autoroute",
+        "marche arriere autoroute"
+      ],
+      "amende": {
+        "type": "AF",
+        "minoree": 90,
+        "forfaitaire": 135,
+        "majoree": 375,
+        "source": "cpp-R48-1"
+      },
+      "retention": {
+        "possible": false,
+        "precision": "Pas de rétention : cas non prévu à l'art. L224-1.",
+        "source": "route-L224-1"
+      },
+      "suspension": {
+        "texte": "Administrative possible sur PV : le préfet peut la prononcer à titre provisoire (art. L224-7), 6 mois au plus (art. L224-8). Judiciaire : 3 ans au plus (peine complémentaire), pouvant être limitée à la conduite en dehors de l'activité professionnelle.",
+        "source": "route-R421-6"
+      },
+      "immobilisation": {
+        "possible": false,
+        "provisoire": false,
+        "fourriere": false,
+        "precision": "Pas d'immobilisation : l'art. R421-6 ne la prévoit pas et le cas n'est pas visé par l'art. L325-1-2 ; elle n'est possible que dans les cas prévus par le code (art. L325-1, R325-3).",
+        "source": "route-R421-6"
+      }
+    },
+    {
       "natinf": "25434",
       "titre": "Alcool au volant d'un bus ou d'un car (0,2 g/l ou plus)",
       "theme": "alcool-stup",
-      "rang": 34,
+      "rang": 68,
       "motsCles": [
         "transport en commun",
         "chauffeur de bus",
@@ -1180,7 +2585,7 @@
       "natinf": "6289",
       "titre": "Vitesse anormalement réduite (gêne la circulation)",
       "theme": "vitesse",
-      "rang": 35,
+      "rang": 69,
       "motsCles": [
         "trop lent",
         "voie de gauche"
