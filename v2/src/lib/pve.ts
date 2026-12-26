@@ -71,3 +71,13 @@ export const versChampDate = (iso: string) => {
   return new Date(d.getTime() - d.getTimezoneOffset() * 60_000).toISOString().slice(0, 16)
 }
 export const depuisChampDate = (v: string) => new Date(v).toISOString()
+
+/** Fiche créée depuis un calcul : infraction et détail de la mesure déjà remplis. */
+export function ficheDepuisCalcul(
+  now: Date,
+  position: LastPosition | null,
+  natinf: { numero: string; qualification: string },
+  observation: string,
+): PveFiche {
+  return { ...nouvelleFiche(now, position), natinfs: [natinf], observations: observation }
+}

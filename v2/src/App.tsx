@@ -20,6 +20,8 @@ import PveFiche from './screens/PveFiche.tsx'
 import PveScreen from './screens/PveScreen.tsx'
 import ReglagesScreen from './screens/ReglagesScreen.tsx'
 import { useV1Import } from './lib/v1Import.ts'
+import { ficheDepuisCalcul } from './lib/pve.ts'
+import { creerFiche } from './lib/pveStore.ts'
 import './styles/app.css'
 
 const TITLES: Record<TabId, string> = {
@@ -27,11 +29,6 @@ const TITLES: Record<TabId, string> = {
   pve: 'PVE',
   calculs: 'Calculs',
   memos: 'Fiches mémo',
-}
-
-const OTHER_SCREENS: Record<Exclude<TabId, 'infractions' | 'pve'>, () => React.JSX.Element> = {
-  calculs: CalculsScreen,
-  memos: MemosScreen,
 }
 
 export default function App() {
@@ -55,6 +52,18 @@ export default function App() {
   useBackClose(ouvert !== null, () => setOuvert(null))
   useBackClose(pveOuvert !== null, () => setPveOuvert(null))
   const closeOverlay = () => history.back()
+
+  // Un résultat de calcul devient une fiche PVE déjà remplie, ouverte aussitôt.
+  async function envoyerVersPve(inf: { numero: string; qualification: string }, observation: string) {
+    const position =
+      loc.lat !== undefined && loc.lng !== undefined
+        ? { lat: loc.lat, lng: loc.lng, accuracy: loc.accuracy ?? 0, capturedAt: loc.capturedAt ?? Date.now(), address: loc.address }
+        : null
+    loc.refresh()
+    const id = await creerFiche(ficheDepuisCalcul(new Date(), position, inf, observation))
+    setTab('pve')
+    setPveOuvert(id)
+  }
 
   const back = (titre: string) => (
     <header className="screen-header">
@@ -109,7 +118,6 @@ export default function App() {
     )
   }
 
-  const Other = tab === 'infractions' || tab === 'pve' ? null : OTHER_SCREENS[tab]
   return (
     <div className="app">
       <BetaNotice />
@@ -121,8 +129,10 @@ export default function App() {
             <IconGear />
           </button>
         </header>
-        {Other ? (
-          <Other />
+        {tab === 'calculs' ? (
+          <CalculsScreen byNumero={natinf.byNumero} onOpen={setOuvert} onPve={envoyerVersPve} />
+        ) : tab === 'memos' ? (
+          <MemosScreen byNumero={natinf.byNumero} onOpen={setOuvert} />
         ) : tab === 'pve' ? (
           <PveScreen loc={loc} onOpen={setPveOuvert} />
         ) : (

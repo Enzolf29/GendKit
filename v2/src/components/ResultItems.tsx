@@ -34,18 +34,17 @@ export function ResultCard({ r, onOpen }: { r: SearchResult; onOpen: (numero: st
 }
 
 /** Résultat suivant, en ligne compacte : seul le repère de points reste visible. */
-export function ResultRow({ r, onOpen }: { r: SearchResult; onOpen: (numero: string) => void }) {
+export function ResultRow({ r, onOpen, nu }: { r: SearchResult; onOpen: (numero: string) => void; nu?: boolean }) {
   const pts = badgesFor(r.entry).find((b) => b.kind === 'points')
-  return (
-    <li>
-      <button type="button" className="result-row" onClick={() => onOpen(r.entry.numero)}>
-        <span className="result-row-main">
-          <Heading r={r} />
-          <span className="result-row-title">{r.entry.qualification}</span>
-        </span>
-        {pts && <span className={`pts pts-${pts.ton}`}>{pts.valeur} pt{pts.valeur === '−1' || pts.valeur === '0' ? '' : 's'}</span>}
-        <IconChevron size={18} className="chevron" />
-      </button>
-    </li>
+  const row = (
+    <button type="button" className="result-row" onClick={() => onOpen(r.entry.numero)}>
+      <span className="result-row-main">
+        <Heading r={r} />
+        <span className="result-row-title">{r.entry.qualification}</span>
+      </span>
+      {pts && <span className={`pts pts-${pts.ton}`}>{pts.valeur} pt{pts.valeur === '−1' || pts.valeur === '0' ? '' : 's'}</span>}
+      <IconChevron size={18} className="chevron" />
+    </button>
   )
+  return nu ? row : <li>{row}</li>
 }
