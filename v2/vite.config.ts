@@ -77,7 +77,8 @@ export default defineConfig({
         ],
         // Version officielle sous /GendKit/ : la bêta (/GendKit/beta/) garde son propre index et son cache.
         // Le nettoyage automatique de Workbox effacerait le cache de la bêta (son nom contient /GendKit/).
-        navigateFallbackDenylist: canal === 'officiel' ? [/\/beta(\/|$)/] : [],
+        // Le téléchargement de l'APK (/GendKit/GendKit.apk) ne doit jamais recevoir l'index de l'app.
+        navigateFallbackDenylist: canal === 'officiel' ? [/\/beta(\/|$)/, /\.apk$/] : [/\.apk$/],
         cleanupOutdatedCaches: canal !== 'officiel',
       },
     }),

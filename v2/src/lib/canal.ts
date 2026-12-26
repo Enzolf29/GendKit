@@ -24,7 +24,7 @@ export function libellesPour(canal: Canal): { nom: string; court: string; descri
 
 /** Adresse de la version publiée et du dernier APK (vérification de mise à jour de l'APK). */
 export const URL_VERSION = 'https://enzolf29.github.io/GendKit/version.json'
-export const URL_APK = 'https://github.com/Enzolf29/GendKit/releases/latest/download/GendKit.apk'
+export const URL_APK = 'https://enzolf29.github.io/GendKit/GendKit.apk'
 
 /** a est-elle plus récente que b ? (x.y.z ; une préversion -beta.n est plus ancienne que la version finale) */
 export function plusRecente(a: string, b: string): boolean {

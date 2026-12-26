@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -17,6 +17,9 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      # Sans la clé de signature (secrets du dépôt), l'APK est construit pour vérification mais pas publié.
+      HAS_KEY: ${{ secrets.ANDROID_KEYSTORE_BASE64 != '' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -43,6 +46,37 @@ jobs:
           VITE_CANAL: beta
           VITE_BASE_PATH: /${{ github.event.repository.name }}/beta/
       - run: mv v2/dist dist/beta
+      # APK Android, servi par le site lui-même (pas de redirection GitHub) : /<repo>/GendKit.apk
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - run: npm run apk:sync --prefix v2
+      - id: apk
+        working-directory: v2/android
+        run: |
+          VERSION=$(node -p "require('../package.json').version")
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          if [ "$HAS_KEY" = "true" ]; then
+            echo "${{ secrets.ANDROID_KEYSTORE_BASE64 }}" | base64 -d > "$RUNNER_TEMP/gendkit.p12"
+            export KEYSTORE_PATH="$RUNNER_TEMP/gendkit.p12" KEYSTORE_PASSWORD="${{ secrets.ANDROID_KEYSTORE_PASSWORD }}"
+          else
+            echo "::warning::Secrets ANDROID_KEYSTORE_BASE64 et ANDROID_KEYSTORE_PASSWORD absents, APK construit sans signature et non publié."
+          fi
+          chmod +x gradlew
+          VERSION_CODE=${{ github.run_number }} VERSION_NAME=$VERSION ./gradlew assembleRelease --no-daemon
+          if [ "$HAS_KEY" = "true" ]; then cp app/build/outputs/apk/release/app-release.apk ../../dist/GendKit.apk; fi
+      # Copie de l'APK dans les « releases » GitHub (historique des versions).
+      - if: env.HAS_KEY == 'true'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ steps.apk.outputs.version }}
+          name: GendKit ${{ steps.apk.outputs.version }}
+          body: |
+            Application Android GendKit ${{ steps.apk.outputs.version }}.
+            Téléchargement direct : https://enzolf29.github.io/GendKit/GendKit.apk
+          files: dist/GendKit.apk
+          make_latest: true
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
@@ -56,51 +90,3 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
-
-  # APK Android, publié comme « release » GitHub : lien fixe .../releases/latest/download/GendKit.apk
-  # Sans la clé de signature (secrets du dépôt), l'APK est seulement construit pour vérification, pas publié.
-  apk:
-    needs: build
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    env:
-      HAS_KEY: ${{ secrets.ANDROID_KEYSTORE_BASE64 != '' }}
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 24
-          cache: npm
-          cache-dependency-path: v2/package-lock.json
-      - uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: 21
-      - run: npm ci --prefix v2
-      - run: npm run apk:sync --prefix v2
-      - id: build
-        working-directory: v2/android
-        run: |
-          VERSION=$(node -p "require('../package.json').version")
-          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
-          if [ "$HAS_KEY" = "true" ]; then
-            echo "${{ secrets.ANDROID_KEYSTORE_BASE64 }}" | base64 -d > "$RUNNER_TEMP/gendkit.p12"
-            export KEYSTORE_PATH="$RUNNER_TEMP/gendkit.p12" KEYSTORE_PASSWORD="${{ secrets.ANDROID_KEYSTORE_PASSWORD }}"
-          else
-            echo "::warning::Secrets ANDROID_KEYSTORE_BASE64 et ANDROID_KEYSTORE_PASSWORD absents, APK construit sans signature et non publié."
-          fi
-          chmod +x gradlew
-          VERSION_CODE=${{ github.run_number }} VERSION_NAME=$VERSION ./gradlew assembleRelease --no-daemon
-          ls -la app/build/outputs/apk/release/
-          cp app/build/outputs/apk/release/app-release*.apk "$RUNNER_TEMP/GendKit.apk"
-      - if: env.HAS_KEY == 'true'
-        uses: softprops/action-gh-release@v2
-        with:
-          tag_name: v${{ steps.build.outputs.version }}
-          name: GendKit ${{ steps.build.outputs.version }}
-          body: |
-            Application Android GendKit ${{ steps.build.outputs.version }}.
-            Télécharger GendKit.apk sur le téléphone, puis l'ouvrir pour l'installer (autoriser les sources inconnues si Android le demande).
-          files: ${{ runner.temp }}/GendKit.apk
-          make_latest: true
