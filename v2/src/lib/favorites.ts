@@ -27,3 +27,7 @@ export async function toggleFavorite(entry: NatinfEntry): Promise<boolean> {
 export async function setFavoriteFolder(natinf: string, folderId: number | null): Promise<void> {
   await db.favorites.where('natinf').equals(natinf).modify({ folderId })
 }
+
+export async function renameFolder(id: number, name: string): Promise<void> {
+  if (name.trim()) await db.favoriteFolders.update(id, { name: name.trim() })
+}
