@@ -12,13 +12,13 @@ export interface ResultatVitesse {
   natinf: string | null
 }
 
-const arrondi = (v: number) => Math.round(v * 10) / 10
-
 export function evaluerVitesse(relevee: number, limite: number, appareil: Appareil, recidive: boolean): ResultatVitesse {
   const m = data.margins[appareil]
-  const marge = relevee < m.belowThreshold.maxSpeed ? m.belowThreshold.flatKmh : arrondi((relevee * m.aboveThreshold.percent) / 100)
-  const retenue = arrondi(relevee - marge)
-  const diff = arrondi(retenue - limite)
+  // Arrondi en faveur du conducteur : marge au km/h supérieur, vitesse retenue entière (troncature).
+  const marge =
+    relevee < m.belowThreshold.maxSpeed ? m.belowThreshold.flatKmh : Math.ceil((relevee * m.aboveThreshold.percent) / 100 - 1e-9)
+  const retenue = Math.floor(relevee - marge + 1e-9)
+  const diff = retenue - limite
   const exces = Math.max(0, diff)
   let natinf: string | null = null
   if (diff > 0) {

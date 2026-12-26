@@ -142,7 +142,7 @@ function Vitesse(props: Props) {
       </section>
       {r && <Resultat {...props} numero={r.natinf} observation={obs} vide="Pas d'excès retenu après la marge : aucune infraction de vitesse." />}
       <p className="muted small calc-aide">
-        Marges : radar fixe 5 km/h sous 100 km/h, 5 % au-delà ; radar mobile ou embarqué 10 km/h sous 100 km/h, 10 % au-delà.
+        Marges : radar fixe 5 km/h sous 100 km/h, 5 % au-delà ; radar mobile ou embarqué 10 km/h sous 100 km/h, 10 % au-delà. Marge arrondie au km/h supérieur, vitesse retenue arrondie au km/h inférieur.
       </p>
     </div>
   )

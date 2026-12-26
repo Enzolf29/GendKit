@@ -36,6 +36,15 @@ test('vitesse : marge, excès et palier', () => {
   assert.equal(evaluerVitesse(100, 90, 'fixe', true).natinf, '25387')
 })
 
+test('vitesse : marge arrondie au km/h supérieur, vitesse retenue entière', () => {
+  let v = evaluerVitesse(128, 80, 'fixe', false)
+  assert.deepEqual([v.marge, v.retenue, v.exces, v.natinf], [7, 121, 41, '21527'])
+  v = evaluerVitesse(105, 90, 'fixe', false)
+  assert.deepEqual([v.marge, v.retenue, v.exces], [6, 99, 9])
+  v = evaluerVitesse(78.5, 50, 'fixe', false)
+  assert.deepEqual([v.retenue, v.exces], [73, 23])
+})
+
 test('calculs : tous les NATINF existent dans la nomenclature en vigueur', () => {
   const tous = [...NATINF_VITESSE, '13322', '1247', ...SEUILS_RENFORCES.map((s) => s.natinf), ...CAS_PARTICULIERS.map((c) => c.natinf)]
   for (const n of tous) assert.ok(existe(n), n)
