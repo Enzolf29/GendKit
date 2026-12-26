@@ -26,3 +26,5 @@ dev-dist
 
 # v2 : copie de la nomenclature generee par scripts/sync-data.mjs
 v2/public/data/
+# v2 : moteur OCR copie par scripts/sync-data.mjs
+v2/public/ocr/

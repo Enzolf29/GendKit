@@ -43,6 +43,11 @@ export default defineConfig({
       workbox: {
         globPatterns: ['**/*.{js,css,html,png,svg,json,ico,woff2}'],
         maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
+        // Moteur de lecture de plaque (~7 Mo) : téléchargé à la première lecture seulement, puis gardé hors-ligne.
+        globIgnores: ['ocr/**'],
+        runtimeCaching: [
+          { urlPattern: ({ url }) => url.pathname.includes('/ocr/'), handler: 'CacheFirst', options: { cacheName: 'gk2-ocr' } },
+        ],
       },
     }),
   ],

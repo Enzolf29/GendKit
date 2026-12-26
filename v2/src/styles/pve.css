@@ -207,3 +207,27 @@
 .camera-erreur .primary-btn { display: inline-flex; align-items: center; }
 .photo-plein { border: 0; padding: 0; background: rgba(0, 0, 0, 0.92); display: grid; place-items: center; }
 .photo-plein img { max-width: 100%; max-height: 100%; }
+
+/* Lecture de plaque */
+.lecteur-vue { position: relative; flex: 1; min-height: 0; overflow: hidden; }
+.lecteur-vue video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.lecteur-cadre { position: absolute; border: 3px solid #fff; border-radius: 10px; box-shadow: 0 0 0 9999px rgba(0, 0, 0, 0.45); }
+.lecteur-aide { position: absolute; left: 0; right: 0; top: 12px; margin: 0; padding: 0 20px; color: #fff; text-align: center; font-weight: 600; }
+.lecteur-panneau { padding: 12px 20px 0; color: #fff; min-height: 64px; }
+.lecteur-panneau p { margin: 0 0 8px; }
+.lecteur-choix { display: flex; flex-wrap: wrap; gap: 8px; }
+.lecteur-plaque {
+  min-height: 52px;
+  padding: 0 16px;
+  border-radius: 10px;
+  border: 0;
+  background: #fff;
+  color: #111;
+  font: inherit;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+}
+.lecteur-vide { width: 44px; }
+.lire-plaque { margin-top: 8px; }
+.lecteur-vue .camera-erreur { inset: 0; }

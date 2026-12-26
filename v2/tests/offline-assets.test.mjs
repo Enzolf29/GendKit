@@ -12,3 +12,13 @@ test('Aucune ressource tierce au chargement : la police est embarquée (hors-lig
   const config = readFileSync(new URL('../vite.config.ts', import.meta.url), 'utf8')
   assert.match(config, /globPatterns:[^\n]*woff2/, 'les polices doivent être précachées')
 })
+
+test('Moteur de lecture de plaque : servi par l\'app, hors précache, gardé en cache après la première lecture', () => {
+  const config = readFileSync(new URL('../vite.config.ts', import.meta.url), 'utf8')
+  assert.match(config, /globIgnores:[^\n]*ocr\//)
+  assert.match(config, /urlPattern:[^\n]*\/ocr\//)
+  assert.match(config, /CacheFirst/)
+  const ocr = readFileSync(new URL('../src/lib/ocr.ts', import.meta.url), 'utf8')
+  assert.doesNotMatch(ocr, /https?:\/\//, 'aucun appel extérieur')
+  assert.match(ocr, /workerBlobURL:\s*false/)
+})

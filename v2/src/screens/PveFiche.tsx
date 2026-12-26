@@ -2,6 +2,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import '../styles/pve.css'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import Camera from '../components/Camera.tsx'
+import LecteurPlaque from '../components/LecteurPlaque.tsx'
 import InfractionPicker from '../components/InfractionPicker.tsx'
 import { IconCamera, IconClose, IconCopy, IconPlus } from '../components/icons.tsx'
 import { useBackClose } from '../lib/backStack.ts'
@@ -62,6 +63,7 @@ export default function PveFiche({ id, index, byNumero, loc }: Props) {
   const [plaque, setPlaque] = useState('')
   const [picker, setPicker] = useState(false)
   const [camera, setCamera] = useState(false)
+  const [lecteur, setLecteur] = useState(false)
   const [agrandie, setAgrandie] = useState<string | null>(null)
   useBackClose(agrandie !== null, () => setAgrandie(null))
   const [suivreJusqua, setSuivre] = useState(0)
@@ -203,25 +205,30 @@ export default function PveFiche({ id, index, byNumero, loc }: Props) {
         'Plaque',
         'plaque',
         fiche.plaque,
-        <input
-          className="plaque-input"
-          value={plaque}
-          placeholder="AB-123-CD"
-          autoCapitalize="characters"
-          autoComplete="off"
-          spellCheck={false}
-          aria-label="Plaque d'immatriculation"
-          onChange={(e) => {
-            const v = e.target.value.toUpperCase()
-            setPlaque(v)
-            maj((f) => ({ ...f, plaque: v.trim() }))
-          }}
-          onBlur={() => {
-            const v = formatPlaque(plaque)
-            setPlaque(v)
-            maj((f) => ({ ...f, plaque: v }))
-          }}
-        />,
+        <>
+          <input
+            className="plaque-input"
+            value={plaque}
+            placeholder="AB-123-CD"
+            autoCapitalize="characters"
+            autoComplete="off"
+            spellCheck={false}
+            aria-label="Plaque d'immatriculation"
+            onChange={(e) => {
+              const v = e.target.value.toUpperCase()
+              setPlaque(v)
+              maj((f) => ({ ...f, plaque: v.trim() }))
+            }}
+            onBlur={() => {
+              const v = formatPlaque(plaque)
+              setPlaque(v)
+              maj((f) => ({ ...f, plaque: v }))
+            }}
+          />
+          <button type="button" className="ajout-btn lire-plaque" onClick={() => setLecteur(true)}>
+            <IconCamera size={18} /> Lire la plaque avec l'appareil photo
+          </button>
+        </>,
       )}
 
       {bloc(
@@ -343,6 +350,15 @@ export default function PveFiche({ id, index, byNumero, loc }: Props) {
                 : { ...f, natinfs: [...f.natinfs, { numero: e.numero, qualification: e.qualification }] },
             )
           }
+        />
+      )}
+      {lecteur && (
+        <LecteurPlaque
+          onClose={() => setLecteur(false)}
+          onPlaque={(p) => {
+            setPlaque(p)
+            maj((f) => ({ ...f, plaque: p }))
+          }}
         />
       )}
       {camera && (
