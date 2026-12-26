@@ -1,5 +1,6 @@
 .app {
   min-height: 100dvh;
+  padding-top: env(safe-area-inset-top);
   display: flex;
   flex-direction: column;
 }
@@ -10,8 +11,9 @@
   font-size: 12px;
   font-weight: 600;
   text-align: center;
-  padding: calc(4px + env(safe-area-inset-top)) 12px 4px;
+  padding: 4px 12px;
 }
+.maj-apk { display: block; text-decoration: none; background: var(--accent); color: var(--on-accent); font-size: 13px; padding: 8px 12px; }
 
 .content {
   flex: 1;

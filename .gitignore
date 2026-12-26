@@ -28,3 +28,8 @@ dev-dist
 v2/public/data/
 # v2 : moteur OCR copie par scripts/sync-data.mjs
 v2/public/ocr/
+# v2 : icones copiees selon la variante par scripts/sync-data.mjs
+v2/public/icons/
+v2/public/favicon.png
+# Cle de signature de l APK : ne jamais publier
+signature-android/

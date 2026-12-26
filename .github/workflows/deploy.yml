@@ -1,4 +1,4 @@
-name: Déployer GendKit sur GitHub Pages
+name: Déployer GendKit (web et APK)
 
 on:
   push:
@@ -26,18 +26,23 @@ jobs:
           cache-dependency-path: |
             package-lock.json
             v2/package-lock.json
+      # Données juridiques partagées (nomenclature, points, amendes) : contrôlées par les tests du dossier racine.
       - run: npm ci
       - run: npm test
-      - run: npm run build
-        env:
-          VITE_BASE_PATH: /${{ github.event.repository.name }}/
-      # Bêta GendKit v2 (dossier v2/), servie sous /<repo>/beta/.
       - run: npm ci --prefix v2
       - run: npm test --prefix v2
+      # GendKit v2, version officielle (web : iPhone et Android sans APK), servie sous /<repo>/.
       - run: npm run build --prefix v2
         env:
+          VITE_CANAL: officiel
+          VITE_BASE_PATH: /${{ github.event.repository.name }}/
+      - run: mv v2/dist dist
+      # Bêta, servie sous /<repo>/beta/ pour essayer les nouveautés avant tout le monde.
+      - run: npm run build --prefix v2
+        env:
+          VITE_CANAL: beta
           VITE_BASE_PATH: /${{ github.event.repository.name }}/beta/
-      - run: cp -r v2/dist dist/beta
+      - run: mv v2/dist dist/beta
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
@@ -51,3 +56,55 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # APK Android, publié comme « release » GitHub : lien fixe .../releases/latest/download/GendKit.apk
+  apk:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      # Sans la clé de signature (secrets du dépôt), l'APK n'est pas fabriqué ; le site est publié quand même.
+      HAS_KEY: ${{ secrets.ANDROID_KEYSTORE_BASE64 != '' }}
+    steps:
+      - if: env.HAS_KEY != 'true'
+        run: echo "::warning::Secrets ANDROID_KEYSTORE_BASE64 / ANDROID_KEYSTORE_PASSWORD absents : APK non fabriqué."
+      - if: env.HAS_KEY == 'true'
+        uses: actions/checkout@v4
+      - if: env.HAS_KEY == 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: v2/package-lock.json
+      - if: env.HAS_KEY == 'true'
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - if: env.HAS_KEY == 'true'
+        run: npm ci --prefix v2
+      - if: env.HAS_KEY == 'true'
+        run: npm run apk:sync --prefix v2
+      - if: env.HAS_KEY == 'true'
+        id: build
+        working-directory: v2/android
+        run: |
+          echo "${{ secrets.ANDROID_KEYSTORE_BASE64 }}" | base64 -d > "$RUNNER_TEMP/gendkit.p12"
+          VERSION=$(node -p "require('../package.json').version")
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          chmod +x gradlew
+          VERSION_CODE=${{ github.run_number }} VERSION_NAME=$VERSION \
+          KEYSTORE_PATH="$RUNNER_TEMP/gendkit.p12" KEYSTORE_PASSWORD="${{ secrets.ANDROID_KEYSTORE_PASSWORD }}" \
+            ./gradlew assembleRelease --no-daemon
+          cp app/build/outputs/apk/release/app-release.apk "$RUNNER_TEMP/GendKit.apk"
+      - if: env.HAS_KEY == 'true'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ steps.build.outputs.version }}
+          name: GendKit ${{ steps.build.outputs.version }}
+          body: |
+            Application Android GendKit ${{ steps.build.outputs.version }}.
+            Télécharger GendKit.apk sur le téléphone, puis l'ouvrir pour l'installer (autoriser les sources inconnues si Android le demande).
+          files: ${{ runner.temp }}/GendKit.apk
+          make_latest: true

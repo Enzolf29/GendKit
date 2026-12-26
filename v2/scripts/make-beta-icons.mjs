@@ -6,7 +6,7 @@ import { mkdirSync, readdirSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 
 const src = new URL('../../public/', import.meta.url)
-const out = new URL('../public/', import.meta.url)
+const out = new URL('../icones-beta/', import.meta.url)
 mkdirSync(new URL('icons/', out), { recursive: true })
 
 async function withBand(input, output) {

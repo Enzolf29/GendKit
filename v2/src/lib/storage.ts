@@ -1,9 +1,11 @@
 import { useCallback, useState } from 'react'
+import { lireCanal, stockagePour } from './canal.ts'
 
 // La bêta partage l'origine (enzolf29.github.io) avec la v1 : elle ne doit
 // jamais toucher aux clés `gendkit-*` ni à la base IndexedDB `gendkit`.
-export const STORAGE_PREFIX = 'gk2-'
-export const DB_NAME = 'gendkit-beta'
+export const CANAL = lireCanal(import.meta.env?.VITE_CANAL)
+export const STORAGE_PREFIX = stockagePour(CANAL).prefix
+export const DB_NAME = stockagePour(CANAL).db
 
 export function storageKey(name: string): string {
   return STORAGE_PREFIX + name

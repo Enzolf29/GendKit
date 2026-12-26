@@ -19,3 +19,13 @@ for (const f of ['tesseract-core-lstm.wasm.js', 'tesseract-core-simd-lstm.wasm.j
 copyFileSync(nm('tesseract.js/dist/worker.min.js'), new URL('worker.min.js', ocr))
 copyFileSync(nm('@tesseract.js-data/eng/4.0.0_best_int/eng.traineddata.gz'), new URL('eng.traineddata.gz', ocr))
 console.log('moteur OCR copié dans public/ocr')
+
+// Icônes selon la variante : bandeau « BÊTA » pour la bêta, icônes de GendKit sinon.
+import { cpSync, rmSync } from 'node:fs'
+const canal = process.env.VITE_CANAL === 'officiel' || process.env.VITE_CANAL === 'apk' ? process.env.VITE_CANAL : 'beta'
+const sourceIcones = canal === 'beta' ? new URL('../icones-beta/', import.meta.url) : new URL('../../public/', import.meta.url)
+const pub = new URL('../public/', import.meta.url)
+rmSync(new URL('icons/', pub), { recursive: true, force: true })
+cpSync(new URL('icons/', sourceIcones), new URL('icons/', pub), { recursive: true })
+copyFileSync(new URL('favicon.png', sourceIcones), new URL('favicon.png', pub))
+console.log(`icônes : variante ${canal}`)

@@ -1,0 +1,8 @@
+{
+  "appId": "io.github.enzolf29.gendkit",
+  "appName": "GendKit",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  }
+}

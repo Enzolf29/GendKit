@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">GendKit</string>
+    <string name="title_activity_main">GendKit</string>
+    <string name="package_name">io.github.enzolf29.gendkit</string>
+    <string name="custom_url_scheme">io.github.enzolf29.gendkit</string>
+</resources>
