@@ -68,7 +68,8 @@ jobs:
       HAS_KEY: ${{ secrets.ANDROID_KEYSTORE_BASE64 != '' }}
     steps:
       - if: env.HAS_KEY != 'true'
-        run: echo "::warning::Secrets ANDROID_KEYSTORE_BASE64 / ANDROID_KEYSTORE_PASSWORD absents : APK non fabriqué."
+        run: |
+          echo "::warning::Secrets ANDROID_KEYSTORE_BASE64 et ANDROID_KEYSTORE_PASSWORD absents, APK non fabriqué."
       - if: env.HAS_KEY == 'true'
         uses: actions/checkout@v4
       - if: env.HAS_KEY == 'true'
