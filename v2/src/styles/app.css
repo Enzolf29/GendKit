@@ -163,7 +163,7 @@
   min-height: 52px;
   padding: 8px 14px 8px 8px;
   border: 0;
-  border-radius: 999px;
+  border-radius: 22px;
   background: var(--surface);
   box-shadow: var(--shadow);
   text-align: left;
@@ -203,9 +203,9 @@
 .location-main {
   font-size: 15px;
   font-weight: 600;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  /* Adresse complète, sur plusieurs lignes si besoin : elle sert à remplir le PV. */
+  line-height: 1.3;
+  overflow-wrap: anywhere;
 }
 
 .location-sub {
