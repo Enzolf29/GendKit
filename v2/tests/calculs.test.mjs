@@ -5,7 +5,7 @@ import { evaluerAlcool, SEUILS_RENFORCES, CAS_PARTICULIERS } from '../src/lib/al
 import { evaluerVitesse, NATINF_VITESSE } from '../src/lib/vitesse.ts'
 import { ficheDepuisCalcul } from '../src/lib/pve.ts'
 
-const natinf = JSON.parse(readFileSync(new URL('../public/data/natinf.json', import.meta.url), 'utf8')).infractions
+const natinf = JSON.parse(readFileSync(new URL('../../public/data/natinf.json', import.meta.url), 'utf8')).infractions
 const existe = (n) => natinf.some((e) => e.numero.trim() === n)
 
 test('alcool : marge et palier', () => {
